@@ -6,54 +6,6 @@
   },
   "recent_topics": [
     {
-      "date": "2026-11-24",
-      "headline": "버지니아·오리건주, Grok 'Spicy Mode' 딥페이크로 SpaceX 제소"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "Marlowe, 시드 2억7,700만 달러 유치… 기업가치 11억5,000만 달러"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "WP \"젠슨 황, 500억 달러 중국 시장 위해 직접 로비\" 보도"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "엔비디아, 로봇 플랫폼 Isaac 확장… Agile ONE SN·Isaac OS·Lab 3.0"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "보스턴다이내믹스, 바퀴 단 Atlas를 강화학습 시험대로"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "앤트그룹, 5,600억 파라미터 의료 MoE 'LingSante-3.1-flash' 공개"
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "QueryLM \"사전학습에 웹 검색 넣으니 더 큰 모델 앞서\""
-    },
-    {
-      "date": "2026-11-24",
-      "headline": "[업데이트] Unsloth, Thinking Machines 'Inkling-2-Mini' GGUF 양자화판 배포"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Deep Cogito, 4,300만 달러 유치… \"기업이 자기 AI 모델을 소유하게\""
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "Keenable, 시드 2,600만 달러로 스텔스 해제"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "\"주니어 은행원 잡무 대신\"… 금융 AI 스타트업 7,500만 달러 유치"
-    },
-    {
-      "date": "2026-11-26",
-      "headline": "인텔·엔비디아, 국내 기업과 협력 넓혀… 국산 AI 생태계 확장"
-    },
-    {
       "date": "2026-11-27",
       "headline": "OpenAI, 기업용 '프라이빗 인텔리전스' 공개… 데이터 무보존·비공개 추론 내세워"
     },
@@ -64,6 +16,18 @@
     {
       "date": "2026-11-27",
       "headline": "정체불명 모델 'Jev', Qwen 계열 가능성"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "[읽을거리] \"Fable 5.2, 2027년 AI 도약론의 근거\" 주간 칼럼"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "[읽을거리] 'This Week in NLP' 383호 발행"
+    },
+    {
+      "date": "2026-11-29",
+      "headline": "[읽을거리] 11월 AI 투자 월간 정리 갱신"
     }
   ]
 }
