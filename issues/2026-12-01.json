@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-01",
+  "weekday": "화요일",
+  "period": "11/30(월) 아침~12/1(화) 아침",
+  "tagline": "나흘째 날짜 확인된 새 소식은 없었다… 신생 AI 기업 투자와 11월 결산 읽을거리",
+  "key_points": [
+    "지난 24시간을 검색했지만 날짜가 확인된 새 AI 기사는 찾지 못해 축약판으로 낸다.",
+    "노에리 1억1천만 달러 출범, 트래젝토리 시리즈A 등 투자 소식을 제목 수준으로만 소개한다.",
+    "11월 AI 투자·모델 출시 월간 결산 자료가 나오기 시작했다. 놓친 소식을 대조할 기회다."
+  ],
+  "top_story": {
+    "category": "산업·투자·인프라",
+    "grade": "multi",
+    "headline": "[읽을거리] 노에리, 1억1천만 달러로 출범… '스스로 개선하는 AI' 표방",
+    "lead": "신생 AI 기업 노에리(Noeri)가 1억1천만 달러를 들고 출범해 스스로 성능을 끌어올리는 AI 시스템을 만들겠다고 밝혔다는 소식이 두 매체 제목에서 확인됐다. 본문과 발행일은 이번 실행에서 보지 못했다.",
+    "why": "출범 단계에서 1억 달러 넘는 자금을 모은 사례다. 자기 개선형 AI가 투자 주제로 떠오르는지 볼 만하다.",
+    "sources": [
+      {
+        "name": "Let's Data Science",
+        "url": "https://letsdatascience.com/news/noeri-launches-with-110m-to-build-self-improving-ai-systems-aa443e0d",
+        "date": "날짜 미확인(12/1 검색 기준)"
+      },
+      {
+        "name": "The SaaS News",
+        "url": "https://www.thesaasnews.com/news/noeri-raises-110m-unknown/",
+        "date": "날짜 미확인(12/1 검색 기준)"
+      }
+    ],
+    "body": [
+      "이번에도 웹 페이지를 직접 읽는 도구가 없어 검색 결과 제목만 확인할 수 있었다. 검색 8회에서 11/30~12/1로 날짜가 확인된 새 AI 기사는 나오지 않았다.",
+      "1면에는 서로 다른 두 매체 제목에 같은 내용이 잡힌 투자 소식을 올렸다. 투자자, 창업진, 발표일은 확인하지 못했다. 시드인지 시리즈 투자인지도 원문에서 확인해야 한다."
+    ]
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "산업·투자·인프라",
+      "articles": [
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "[읽을거리] 트래젝토리, 기업가치 3억 달러에 4천만 달러 시리즈A",
+          "lead": "스타트업 데이터 서비스 딜룸 뉴스 제목에 트래젝토리(Trajectory)가 기업가치 3억 달러로 4천만 달러 시리즈A를 유치했다는 내용이 올랐다. 회사의 사업 분야와 발행일은 확인하지 못했다.",
+          "why": "초기 단계 AI 기업의 몸값이 시리즈A에서 이미 수억 달러대로 형성되는 흐름과 맞닿아 있다.",
+          "sources": [
+            {
+              "name": "Dealroom",
+              "url": "https://dealroom.co/news/144435-trajectory-raises-40m-series-a-at-300m-valuation/",
+              "date": "날짜 미확인(12/1 검색 기준)"
+            }
+          ]
+        },
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "[읽을거리] '11월 AI 투자 결산' 월간 정리 페이지 공개",
+          "lead": "AI 투자 정리 사이트 aifunding.me가 2026년 11월 AI 투자 라운드업 페이지를 내놓았다. 집계 금액과 건수는 이번 실행에서 보지 못했다.",
+          "why": "지난 호 일정표에 올린 '11월 투자 결산'이 나오기 시작했다. 월간 흐름을 한 번에 훑을 때 쓸 수 있다.",
+          "sources": [
+            {
+              "name": "aifunding.me",
+              "url": "https://aifunding.me/roundups/november-2026",
+              "date": "날짜 미확인(12/1 검색 기준)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "모델·제품 출시",
+      "articles": [
+        {
+          "category": "모델·제품 출시",
+          "grade": "multi",
+          "headline": "[읽을거리] '11월에 나온 AI 모델 전부' 월간 출시 목록 잇따라",
+          "lead": "ThursdAI, NoCode MBA 등이 2026년 11월 한 달간 공개된 AI 모델·제품을 모은 출시 목록을 냈다. 모델별 가격을 정리한 목록도 검색됐다. 목록에 오른 모델과 수치는 확인하지 못했다.",
+          "why": "한 달 출시 흐름을 되짚을 수 있는 자료다. 이번 호가 놓친 발표가 있는지 대조하는 데도 쓸 수 있다.",
+          "sources": [
+            {
+              "name": "ThursdAI",
+              "url": "https://thursdai.news/releases/2026-11",
+              "date": "날짜 미확인(12/1 검색 기준)"
+            },
+            {
+              "name": "NoCode MBA",
+              "url": "https://www.nocode.mba/ai-release-tracker/2026/11",
+              "date": "날짜 미확인(12/1 검색 기준)"
+            },
+            {
+              "name": "Capital and Compute",
+              "url": "https://capitalandcompute.net/md/new-ai-models-november-2026.md",
+              "date": "날짜 미확인(12/1 검색 기준)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [],
+  "briefs": [
+    {
+      "text": "검색에 다시 잡힌 구글 제미나이 4 발표 기사는 9/30~10/1 보도로, 새 소식이 아니어서 싣지 않았다.",
+      "grade": "multi",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://axios.com/2026/09/30/google-gemini-4",
+          "date": "2026-09-30"
+        },
+        {
+          "name": "9to5Google",
+          "url": "https://9to5google.com/2026/09/30/gemini-4-argon-announcement/?extended-comments=1",
+          "date": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "text": "11월 스타트업 판 AI 투자·모델 출시 뉴스 모음 페이지도 갱신됐다. 개별 항목은 확인하지 못했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Mean CEO",
+          "url": "https://blog.mean.ceo/ai-startup-funding-news-november-2026/",
+          "date": "날짜 미확인(12/1 검색 기준)"
+        }
+      ]
+    }
+  ],
+  "social": [],
+  "editorial": {
+    "title": "제목만 읽는 편집국",
+    "body": "나흘째 검색 결과 제목만으로 지면을 꾸렸다. 날짜가 확인되지 않은 소식은 모두 [읽을거리]로 표시했다. 월간 결산 자료가 나왔으니 놓친 소식은 확인되는 대로 업데이트로 싣는다. 페이지 읽기 도구 복구가 급하다."
+  },
+  "calendar": [
+    {
+      "when": "12월 첫 주",
+      "what": "11월 AI 투자·모델 출시 월간 결산 이어서 점검"
+    },
+    {
+      "when": "12월 초(일정 미확인)",
+      "what": "클라우드 업계 연례 행사 시즌, 대형 AI 발표 가능성"
+    }
+  ],
+  "coverage": "웹 검색 8회(제목만 확인), 페이지 읽기 0회. 주요소스·고정 소스 페이지는 열지 못함.",
+  "key_sources_checked": 0,
+  "notes": [
+    "이번 실행에도 웹 페이지 읽기 도구가 없었습니다. 보조 에이전트 금지 지침에 따라 우회하지 않았습니다.",
+    "주요소스 목록 페이지를 열지 못했습니다. last_seen(217)은 그대로 두었습니다.",
+    "검색 8회에서 11/30~12/1 날짜가 확인된 새 AI 기사를 찾지 못했습니다. 실린 항목은 모두 제목만 확인한 읽을거리입니다.",
+    "한국 항목은 날짜가 확인된 새 기사가 없어 비웠습니다(리빌더AI 투자는 11/30호에 이미 실림).",
+    "검색 8회를 썼습니다(예약 작업 상한 8회 안, 저장소 지침 5회 초과)."
+  ]
+}
