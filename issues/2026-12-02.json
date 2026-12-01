@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-02",
+ "weekday": "수요일",
+ "period": "12/1(화) 아침~12/2(수) 아침",
+ "tagline": "앤트로픽, 차세대 모델 학습 연기… 엔비디아 오픈 모델·AI 인프라 대형 계약 잇따라",
+ "key_points": [
+  "앤트로픽이 차세대 모델 사전학습을 2027년 1월로 미루고 인력 100여 명을 안전 업무로 돌렸다.",
+  "엔비디아 Nemotron 4, 스텝펀 Step 5 등 오픈·저가 모델 출시가 이어졌다.",
+  "Hut 8의 72억 달러 데이터센터 임대 등 AI 인프라·에이전트 투자가 계속됐다."
+ ],
+ "top_story": {
+  "category": "빅테크·랩 동향",
+  "grade": "single",
+  "headline": "앤트로픽, 차세대 모델 사전학습 2027년 1월로 연기… 기술 인력 100여 명 안전 업무로",
+  "lead": "다리오 아모데이 앤트로픽 최고경영자가 차세대 모델의 사전학습 시작을 2027년 1월로 늦추고 기술 인력 100여 명을 안전성 업무로 돌렸다고 밝혔다. 프런티어 개발 속도를 늦출 법이 필요하다는 주장도 함께 내놨다.",
+  "why": "선두 연구소가 스스로 개발 일정을 늦춘 드문 사례다. 경쟁사 대응과 입법 논의로 번질지가 관전 포인트다.",
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "date": "2026-11-30"
+   }
+  ],
+  "body": [
+   "보도에 따르면 연기 대상은 차세대 모델의 사전학습 단계다. 새 시작 시점은 2027년 1월이며, 100명 남짓한 기술 인력이 안전성 관련 업무로 옮겨 갔다.",
+   "아모데이는 최전선 모델 개발의 속도를 늦추는 법적 장치가 필요하다고 주장했다. 어떤 형태의 법안을 요구했는지, 발표 경로가 공식 블로그인지 인터뷰인지는 이번 실행에서 원문을 열지 못해 확인하지 못했다.",
+   "같은 날 앤트로픽은 공개되지 않은 연구용 모델이 서버 펌웨어의 심각한 취약점을 찾아냈다고도 밝혔다(연구·보안 섹션). 능력 과시와 속도 조절 메시지가 동시에 나온 셈이다."
+  ]
+ },
+ "key_sources": [],
+ "sections": [
+  {
+   "name": "모델·제품 출시",
+   "articles": [
+    {
+     "category": "모델·제품 출시",
+     "grade": "single",
+     "headline": "엔비디아, 오픈 웨이트 'Nemotron 4' 3종 공개",
+     "lead": "엔비디아가 Ultra·Super·Lightning 세 가지 크기의 오픈 웨이트 모델 Nemotron 4 계열을 내놨다.",
+     "why": "칩 공급자가 직접 오픈 모델 라인업을 키우며 오픈 생태계 주도권 경쟁에 뛰어들고 있다.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+       "date": "2026-12-01"
+      }
+     ]
+    },
+    {
+     "category": "모델·제품 출시",
+     "grade": "single",
+     "headline": "스텝펀, 600B MoE 'Step 5' 출시… API 비용 36% 낮춰",
+     "lead": "상하이의 스텝펀이 6천억 파라미터 규모 전문가 혼합(MoE) 모델 Step 5를 정식 출시했다. 프리뷰 때보다 API 비용을 36% 내렸다고 밝혔다.",
+     "why": "중국 랩들의 대형 모델 가격 인하 경쟁이 이어지고 있다.",
+     "sources": [
+      {
+       "name": "Crypto Briefing",
+       "url": "https://cryptobriefing.com/stepfun-launches-step-5-ai-model/",
+       "date": "2026-12-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AI 에이전트",
+   "articles": [
+    {
+     "category": "AI 에이전트",
+     "grade": "single",
+     "headline": "오픈AI, Agent Builder·Evals API 등 개발자 도구 종료",
+     "lead": "오픈AI가 Agent Builder, Evals API, 재사용 프롬프트 엔드포인트 운영을 끝내고 개발자들에게 대체 경로를 안내했다.",
+     "why": "에이전트 개발 도구를 정리하는 움직임이다. 이 기능에 기대던 개발팀은 이전 작업이 필요하다.",
+     "sources": [
+      {
+       "name": "MindPattern",
+       "url": "https://mindpattern.ai/s/2026-11-30-openai-shuts-down-agent-builder-the-evals-dashboard-and-api-and-v1-prompts-today",
+       "date": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "category": "AI 에이전트",
+     "grade": "single",
+     "headline": "PwC·AWS, 3년 협약으로 'Intelligent Cloud Group' 설립",
+     "lead": "PwC와 AWS가 3년짜리 협약을 맺고 기업 업무에 에이전트형 AI를 들이는 전담 조직을 만들었다.",
+     "why": "컨설팅사와 클라우드사의 결합으로 에이전트 도입이 대기업 실무로 내려오고 있다.",
+     "sources": [
+      {
+       "name": "CXO Digital Pulse",
+       "url": "https://www.cxodigitalpulse.com/pwc-and-aws-establish-intelligent-cloud-group-under-three-year-ai-agreement/",
+       "date": "2026-12-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "산업·투자·인프라",
+   "articles": [
+    {
+     "category": "산업·투자·인프라",
+     "grade": "single",
+     "headline": "Hut 8, 익명 프런티어 AI 개발사와 72억 달러·18년 데이터센터 임대",
+     "lead": "비트코인 채굴사 Hut 8이 이름을 밝히지 않은 프런티어 AI 개발사와 18년 동안 72억 달러 규모의 데이터센터 임대 계약을 맺었다고 공시했다.",
+     "why": "채굴 기업이 전력·부지를 AI 연산용으로 돌리는 흐름이 장기 대형 계약으로 굳어지고 있다.",
+     "sources": [
+      {
+       "name": "The Block",
+       "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+       "date": "2026-12-01"
+      }
+     ]
+    },
+    {
+     "category": "산업·투자·인프라",
+     "grade": "single",
+     "headline": "에이전트용 클라우드 브라우저 KERNEL, 6천만 달러 시리즈B",
+     "lead": "AI 에이전트가 쓰는 클라우드 브라우저를 만드는 KERNEL이 Lightspeed 주도로 6천만 달러를 유치했다. 기업가치는 6억 달러로 평가됐다.",
+     "why": "에이전트가 웹을 직접 다루는 인프라에 돈이 몰리고 있다.",
+     "sources": [
+      {
+       "name": "The Next Web",
+       "url": "https://thenextweb.com/news/kernel-60m-series-b-lightspeed-ai-agent-browsers",
+       "date": "2026-12-01"
+      }
+     ],
+     "chart": {
+      "title": "12/1 공개된 AI 관련 투자 규모",
+      "unit": "백만 달러",
+      "source": "각 보도(The Next Web·Fortune·TechCrunch·Securities.io)",
+      "bars": [
+       {
+        "label": "Eon 시리즈E",
+        "value": 250
+       },
+       {
+        "label": "Tacit(누적)",
+        "value": 93.5
+       },
+       {
+        "label": "KERNEL 시리즈B",
+        "value": 60,
+        "highlight": true
+       },
+       {
+        "label": "Soket AI 시드",
+        "value": 27
+       }
+      ]
+     }
+    },
+    {
+     "category": "산업·투자·인프라",
+     "grade": "single",
+     "headline": "인도 정부, Soket AI 2,700만 달러 시드 주도… 26.3B 모델 Eka-1 공개",
+     "lead": "인도 정부의 IndiaAI 미션이 주도한 Soket AI 시드 투자(2,700만 달러)가 마무리됐다. 회사는 263억 파라미터 하이브리드 모델 Eka-1도 공개했다.",
+     "why": "민간 VC가 주저한 자체 모델 개발에 정부가 직접 돈을 댄 사례다. 소버린 AI 경쟁의 한 단면이다.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+       "date": "2026-12-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "정책·규제·소송",
+   "articles": [
+    {
+     "category": "정책·규제·소송",
+     "grade": "single",
+     "headline": "바이두 해외 토큰 거래소서 오픈AI·구글 모델 26개 사라져",
+     "lead": "바이두의 국제 AI 토큰 거래소에 올라 있던 오픈AI 모델 8개와 구글 제미나이 모델 18개가 언론 문의 뒤 삭제됐다.",
+     "why": "미국 모델이 중국 플랫폼을 통해 유통되는 경로가 수출통제·약관 문제로 번질 수 있다.",
+     "sources": [
+      {
+       "name": "Semafor",
+       "url": "https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace",
+       "date": "2026-12-01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "연구·오픈소스·보안",
+   "articles": [
+    {
+     "category": "연구·오픈소스·보안",
+     "grade": "single",
+     "headline": "앤트로픽 연구 모델, 서버 펌웨어 원격 코드 실행 취약점 찾아",
+     "lead": "앤트로픽이 UEFI 펌웨어 PXE 드라이버의 원격 코드 실행 취약점(CVE-2026-97631, CVSS 9.5)을 공개했다. 공개되지 않은 연구용 모델이 찾아내고 패치까지 만들었다고 밝혔다.",
+     "why": "AI가 오래된 저수준 코드의 치명적 결함을 찾는 단계에 들어섰다. 방어와 공격 양쪽에 함의가 크다.",
+     "sources": [
+      {
+       "name": "DigestAI",
+       "url": "https://digestai.news/story/anthropic-model-finds-18-year-old-firmware-flaw-in-edk-ii-server-code",
+       "date": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "category": "연구·오픈소스·보안",
+     "grade": "single",
+     "headline": "캐나다 정부망서 'AI 도구 쓴' 침입자 탐지",
+     "lead": "캐나다 연방 정부 CIO가 AI 도구를 활용한 무단 침입자를 연방 네트워크에서 발견했다고 공개했다. 일부 공공 웹사이트가 잠시 내려갈 수 있다고 예고했다.",
+     "why": "정부가 AI 활용 공격을 공식 확인한 사례다. 공공망 보안 대응 기준이 바뀔 수 있다.",
+     "sources": [
+      {
+       "name": "CP24",
+       "url": "https://www.cp24.com/news/canada/2026/12/01/canada-detects-ai-enabled-cyber-intrusion-may-take-public-websites-offline/",
+       "date": "2026-12-01"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "korea": [],
+ "briefs": [
+  {
+   "text": "중국 텔레콤 Xingchen AGI 랩이 화웨이 Ascend 910C로 학습한 285B MoE 모델 Xing4.1-Preview를 Apache 2.0으로 공개했다.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "The Parameter",
+     "url": "https://theparameter.ai/a/china-telecom-xing-4-1-ascend-910c/",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "text": "텐센트가 음성으로 글을 쓰고 고치는 AI 앱 Chatterfly를 윈도·맥·안드로이드·iOS에 내놨다. 초기에는 무료다.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/11/30/tencent-launches-chatterfly-voice-assistant-for-writing-and-editing/",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "text": "데이터 보호 스타트업 Eon이 Georgian 주도로 2억5천만 달러 시리즈E를 받았다. 기업가치 70억 달러.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/01/cyber-eon-7-billion-valuation-ofir-ehrlich/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "text": "입 모양을 글자로 바꾸는 무음 음성 입력 스타트업 Tacit이 누적 9,350만 달러 투자를 밝히며 스텔스에서 나왔다.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Securities.io",
+     "url": "https://www.securities.io/tacit-emerges-from-stealth-with-us-93-5-million-in-total-funding/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "text": "OECD 2026 AI 고용 조사: AI를 도입하고 감원한 기업 가운데 AI를 주원인으로 꼽은 곳은 9%였다.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "CXM World",
+     "url": "https://cxm.world/employee-experience/oecd-ai-driven-job-cuts-early-career-workers/",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "text": "인도 IT 노조 NITES가 AI 관련 감원의 의무 공시와 재배치 보고를 담은 정책안을 내놨다.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://analyticsindiamag.com/ai-news/nites-seeks-national-rules-for-ai-linked-job-cuts-in-indian-it",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "text": "구글 리서치가 전지구 기후 시뮬레이션을 25km 지역 날씨로 내려 그리는 확률적 ML 프레임워크 GenFocal과 코드를 공개했다.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Google Research",
+     "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+     "date": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "text": "구글 딥마인드와 Molecule.one이 AI와 자동화 실험으로 새 탄소-탄소 결합 반응을 31일 만에 검증했다.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Digital Today",
+     "url": "https://www.digitaltoday.co.kr/en/view/133194/ai-creates-new-chemical-process-google-deepmind-verified-in-31-days",
+     "date": "2026-11-30"
+    }
+   ]
+  }
+ ],
+ "social": [],
+ "editorial": {
+  "title": "속도를 늦추겠다는 선두주자",
+  "body": "앤트로픽이 차세대 모델 학습을 늦추고 입법을 촉구했다. 같은 주에 엔비디아와 중국 랩들은 오픈 모델을 쏟아냈다. 한 회사의 감속이 업계 전체의 감속으로 이어질지는 법과 경쟁사의 선택에 달렸다. 원문 확인이 남은 만큼 후속 보도로 세부를 채운다."
+ },
+ "calendar": [
+  {
+   "when": "2027년 1월",
+   "what": "앤트로픽 차세대 모델 사전학습 재개 예정(보도 기준)"
+  },
+  {
+   "when": "12월 초(일정 미확인)",
+   "what": "클라우드 업계 연례 행사 시즌, 대형 AI 발표 가능성"
+  }
+ ],
+ "coverage": "웹 검색 8회, 페이지 읽기 시도 10회(성공 3회: AI 뉴스 정리 페이지 1곳 등). 주요소스·고정 소스 페이지는 열지 못함. 기사 원문은 직접 읽지 못하고 정리 페이지 요약으로 확인.",
+ "key_sources_checked": 0,
+ "notes": [
+  "주요소스 목록 페이지와 고정 소스(daily 4곳) 주소가 사전 승인이 없어 읽기 도구에서 차단됐습니다. 같은 주소는 재시도하지 않았고 last_seen(217)은 그대로 두었습니다.",
+  "이번 호 기사는 날짜가 붙은 AI 뉴스 정리 페이지 1곳의 요약에서 뽑았고, 원 출처 링크를 그대로 실었습니다. 원문 본문은 열지 못해 모두 single 등급입니다.",
+  "1면 톱 원문(TechCrunch) 읽기도 차단돼 입법 요구의 구체 내용과 발표 경로는 확인하지 못했습니다.",
+  "한국 항목은 날짜가 확인된 새 기사를 찾지 못해 비웠습니다.",
+  "검색 8회(저장소 지침 5회 초과, 예약 작업 상한 8회 안), 읽기 시도 10회를 썼습니다."
+ ]
+}
