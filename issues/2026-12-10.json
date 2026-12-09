@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-10",
+  "weekday": "목요일",
+  "period": "12/8(화) 아침~12/10(목) 아침 (48시간, 12/9 미발행분 포함)",
+  "tagline": "AI 학습 데이터 소송 전선, 그록으로 넓어지다",
+  "key_points": [
+    "뉴욕타임스가 그록 학습·검색에 기사를 무단 사용했다며 스페이스X AI 부문을 고소했다. 모델·데이터 폐기까지 요구했다.",
+    "코히어가 오픈소스 음성인식 모델을, 로블록스가 문장으로 게임을 만드는 AI 도구를 내놓는 등 제품 출시가 이어졌다.",
+    "오픈AI는 이달 17~20일 서울 성수동에서 첫 한국 챗GPT 팝업을 연다."
+  ],
+  "top_story": {
+    "category": "정책·규제·소송",
+    "grade": "single",
+    "headline": "뉴욕타임스, '그록 학습에 기사 무단 사용' 스페이스X AI 부문 고소",
+    "lead": "뉴욕타임스가 스페이스X의 AI 부문(옛 xAI)을 저작권 침해 혐의로 미국 캘리포니아 북부 연방지방법원에 제소했다. 그록 모델과 학습 데이터 폐기, 영구 금지명령, 손해배상을 함께 청구했다.",
+    "why": "오픈AI에 이어 두 번째 대형 AI 기업이 뉴욕타임스의 소송 상대가 됐다. 학습 데이터 사용뿐 아니라 검색 중 유료 장벽 우회까지 문제 삼아, 판결에 따라 AI 검색 기능 설계에도 영향이 갈 수 있다.",
+    "sources": [
+      {
+        "name": "지디넷코리아",
+        "url": "https://zdnet.co.kr/view/?no=20261209215753",
+        "date": "2026-12-09"
+      }
+    ],
+    "body": [
+      "소장은 12월 7일 접수됐다. 뉴욕타임스는 그록이 자사 기사를 거의 그대로 재현하거나 요약했고, 웹 검색 과정에서 유료 기사 전문을 가져왔다고 주장한다. 저작권 관리 정보를 고의로 지웠다며 디지털밀레니엄저작권법(DMCA) 위반도 함께 걸었다. 배상 청구액은 소장에 적시되지 않았다.",
+      "스페이스X는 올해 2월 xAI를 인수했고 10월 AI 부문 이름을 바꿨다. 피고 측은 아직 공식 입장을 내지 않았다. 뉴욕타임스는 오픈AI·마이크로소프트를 상대로 한 소송도 맨해튼 연방법원에서 이어 가고 있다."
+    ]
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "모델·제품 출시",
+      "articles": [
+        {
+          "category": "모델·제품 출시",
+          "grade": "multi",
+          "headline": "코히어, 오픈소스 음성인식 '트랜스크라이브 2'와 기기용 '나노' 공개",
+          "lead": "코히어가 음성인식 모델 트랜스크라이브 2와 경량 모델 나노를 아파치 2.0 라이선스로 내놨다. 14개 언어를 지원하며, 영어 데이터셋 7개 기준 평균 단어 오류율은 4.39%라고 밝혔다.",
+          "why": "기업용 언어모델에 집중해 온 코히어가 음성 영역을 오픈 웨이트로 넓혔다. 최근 MS 등도 받아쓰기 모델을 잇달아 내놓아 음성인식 경쟁이 다시 붙고 있다.",
+          "sources": [
+            {
+              "name": "Cohere 공식 블로그",
+              "url": "https://cohere.com/blog/transcribe-2",
+              "date": "2026-12-08"
+            },
+            {
+              "name": "지디넷코리아",
+              "url": "https://zdnet.co.kr/view/?no=20261208203150",
+              "date": "2026-12-08"
+            }
+          ],
+          "image_page": "https://cohere.com/blog/transcribe-2",
+          "image_caption": "코히어 트랜스크라이브 2 발표 페이지(코히어 제공)"
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "로블록스, 문장으로 게임 만드는 AI 도구 '빌드' 미국 출시",
+          "lead": "로블록스가 글로 설명만 하면 게임을 만들어 주는 AI 제작 도구 '빌드'를 미국 이용자에게 순차 공개했다. 시험 기간에 약 130만 명이 써 본 도구다.",
+          "why": "코딩 없이 게임을 만드는 이용자층이 커지면 플랫폼의 콘텐츠 공급 구조가 달라진다. 생성형 AI가 게임 제작 도구로 본격 들어온 사례다.",
+          "sources": [
+            {
+              "name": "지디넷코리아",
+              "url": "https://zdnet.co.kr/view/?no=20261209215841",
+              "date": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "일레븐랩스, '플로우'에 영상 편집 기능 추가",
+          "lead": "일레븐랩스가 제작 도구 플로우에 다중 트랙 타임라인 기반 영상 편집 기능을 넣었다. 등장인물 목소리를 일관되게 생성하는 기능도 함께 추가했다.",
+          "why": "음성 생성에서 출발한 회사가 영상 제작 흐름 전체로 영역을 넓히고 있다.",
+          "sources": [
+            {
+              "name": "ElevenLabs 공식 블로그",
+              "url": "https://elevenlabs.io/blog/whats-new-in-flows",
+              "date": "2026-12-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "연구·오픈소스·보안",
+      "articles": [
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "스피릿 AI, 로봇 기술 학습 모델 'v1.8' 오픈소스 공개",
+          "lead": "중국 스피릿 AI가 로봇의 물리 작업을 학습하는 모델 스피릿 v1.8을 공개했다. 처음 접하는 과제 970회 시험에서 성공률 40.4%를 기록했다고 밝혔다.",
+          "why": "범용 로봇 모델이 오픈소스로 풀리면서 연구 진입 장벽이 낮아지고 있다. 다만 성공률은 아직 실사용 수준과 거리가 있다.",
+          "sources": [
+            {
+              "name": "Interesting Engineering",
+              "url": "https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8",
+              "date": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "비두 연구진, 소비자용 GPU에서 1080p 실시간 '인터랙티브 영상' 생성 기술 공개",
+          "lead": "영상 생성 서비스 비두 연구진이 가상 캐릭터, 실시간 영상 편집, 게임용으로 나눈 모델 3종의 기술 보고서를 공개했다. 일반 그래픽카드에서 1080p 영상을 실시간 생성한다고 주장했다.",
+          "why": "영상 생성이 '만들어 놓고 보는' 방식에서 사용자 입력에 즉시 반응하는 방식으로 옮겨 가고 있다. 성능 주장은 아직 외부 검증 전이다.",
+          "sources": [
+            {
+              "name": "arXiv",
+              "url": "https://arxiv.org/abs/2612.05429",
+              "date": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "NeurIPS, '파국적 망각' 완화 2017년 논문에 세즈노프스키-힌턴상",
+          "lead": "NeurIPS가 2026 세즈노프스키-힌턴상을 2017년 파국적 망각 연구 저자들에게 수여한다고 발표했다. 이전 과제에 중요한 가중치가 크게 바뀌지 않도록 묶어 두는 방법을 제시한 논문이다.",
+          "why": "모델이 새 지식을 배우며 옛 지식을 잃는 문제는 지속 학습과 에이전트 개발의 핵심 과제로 여전히 남아 있다.",
+          "sources": [
+            {
+              "name": "NeurIPS 블로그",
+              "url": "https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/",
+              "date": "2026-12-07"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "산업·투자·인프라",
+      "articles": [
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "차이나텔레콤, 홍콩 AI 데이터센터 개소… 해외용 모델 게이트웨이도 출시",
+          "lead": "차이나텔레콤이 계획 용량 100MW 이상의 홍콩 AI 데이터센터를 열었다. 해외 고객이 여러 AI 모델을 한곳에서 쓰는 게이트웨이 '싱천 토큰허브 인터내셔널'도 함께 내놨다.",
+          "why": "중국 통신사가 홍콩을 발판으로 해외 AI 연산·모델 유통에 나섰다. 동남아 등지로 확대되는 중국계 AI 인프라 흐름과 맞물린다.",
+          "sources": [
+            {
+              "name": "Zawya(보도자료)",
+              "url": "https://www.zawya.com/en/press-release/asia-press-releases/china-telecom-hong-kong-ai-data-center-launches-with-three-hubs-powering-next-gen-digital-infrastructure-2835016",
+              "date": "2026-12-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "정책·규제·소송",
+      "articles": [
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "오픈AI, 캐나다 학교 총격 피해자 측 소송 기각 요청",
+          "lead": "오픈AI가 캐나다 학교 총격 사건 피해자 측이 낸 소송을 기각해 달라고 미국 연방법원에 요청했다. 오픈AI는 챗GPT가 가해자 요청을 1800번 넘게 거부했다고 주장했다.",
+          "why": "챗봇이 사용자의 폭력 행위에 어디까지 책임지는지를 다투는 사건이다. 결과는 AI 기업의 안전장치 기준과 책임 범위에 영향을 줄 수 있다.",
+          "sources": [
+            {
+              "name": "지디넷코리아",
+              "url": "https://zdnet.co.kr/view/?no=20261208203103",
+              "date": "2026-12-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "적용·발전 사례",
+      "articles": [
+        {
+          "category": "적용·발전 사례",
+          "grade": "single",
+          "headline": "가와사키중공업, 노인 돌봄 로봇 '홈 레오' 요양시설 시험",
+          "lead": "가와사키중공업이 고베의 한 요양시설에서 돌봄 로봇 홈 레오를 5일간 시험 운영했다. 2028회계연도 상용 출시가 목표다.",
+          "why": "고령화가 빠른 일본에서 돌봄 인력 부족을 로봇으로 메우려는 시도가 현장 시험 단계로 들어섰다.",
+          "sources": [
+            {
+              "name": "IBTimes Japan",
+              "url": "https://jp.ibtimes.com/kawasaki-heavy-industries-tests-home-leo-robot-eldercare-105427",
+              "date": "2026-12-08"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [
+    {
+      "category": "빅테크·랩 동향",
+      "grade": "single",
+      "headline": "오픈AI, 서울 성수동서 첫 한국 '챗GPT 팝업' 연다",
+      "lead": "오픈AI가 12월 17~20일 서울 성수동에서 국내 첫 챗GPT 체험 팝업 공간을 운영한다. 국내 파트너 8곳이 함께한다.",
+      "why": "한국은 챗GPT 유료 이용자가 많은 시장으로 꼽힌다. 오프라인 행사까지 열며 국내 이용자 접점을 넓히려는 움직임이다.",
+      "sources": [
+        {
+          "name": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong",
+          "date": "2026-12-07"
+        }
+      ],
+      "body": [
+        "행사는 나흘간 열리며, 국내 파트너사 8곳의 서비스와 연계한 체험을 내세운다. 참여사 명단과 세부 프로그램은 이번 취재에서 확인하지 못했다."
+      ]
+    },
+    {
+      "category": "빅테크·랩 동향",
+      "grade": "single",
+      "headline": "넥슨, 개발·라이브·AI 조직 거친 강대현에 총괄 맡겨",
+      "lead": "넥슨이 게임 개발, 라이브 운영, AI 조직을 두루 거친 강대현에게 회사 전반의 지휘를 맡긴다고 지디넷코리아가 전했다.",
+      "why": "AI 경력이 있는 경영진이 국내 대형 게임사 전면에 섰다. 게임 제작 전반에 AI 도입이 빨라질지 주목된다.",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261209175046",
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "text": "베트남 AI 서비스 'AI 헤이', 젠트리펀드 주도 추가 투자 유치… 누적 2600만 달러 이상. 이용자는 지난해 7월 이후 약 3배.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "TechNode Global",
+          "url": "https://technode.global/2026/12/07/vietnams-ai-company-ai-hay-raises-new-round-led-by-gentree-funding-totaling-26m/",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "text": "이미지 생성 도구 인보크AI 7.0 출시. 자동 저장·다중 사용자 협업 추가, 파이썬 3.12 필요하고 이전 버전 DB와 호환되지 않음.",
+      "grade": "primary",
+      "sources": [
+        {
+          "name": "InvokeAI 릴리스 노트",
+          "url": "https://invoke.ai/releases/version/invokeai-7-0-0/",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "text": "인도 블루클라우드, 인터넷 상시 연결 없이 돌아가는 정부·기업용 온프레미스 AI 플랫폼 '바라트엣지AI' 출시.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Business Upturn",
+          "url": "https://businessupturn.com/business/corporates/blue-cloud-softech-solutions-launches-bharathedgeai-sovereign-ai-stack-for-government-and-enterprise-customers/",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "text": "오픈HMD, 의료·연구용 독립형 XR 헤드셋 '알파 V2' 공개. 100대 베타 사전 주문, 2027년 2월 첫 출고 예정.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "EIN Presswire(보도자료)",
+          "url": "https://www.einpresswire.com/article/960754484/openhmd-debuts-native-ai-headset-for-healthcare-and-deep-tech-at-unitedxr-brussels-opens-100-unit-beta-program",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "text": "암·항암치료 관련 신경 합병증을 AI로 찾는 연구 검토 논문: 대부분 초기 단계이고 환자 결과 개선 근거는 아직 부족.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "npj Digital Medicine",
+          "url": "https://www.nature.com/articles/s41746-026-03501-9",
+          "date": "2026-12-08"
+        }
+      ]
+    }
+  ],
+  "social": [],
+  "editorial": {
+    "title": "데이터 값 청구서가 쌓인다",
+    "body": "뉴욕타임스의 소송 상대가 오픈AI에서 그록까지 넓어졌다. 이번에는 학습뿐 아니라 검색 중 유료 기사 수집도 문제 삼았다. AI 검색이 언론사 트래픽과 수익을 대체할수록 이런 소송은 늘어날 것이다. 결국 판결보다 사용료 계약이 먼저 표준이 될 가능성이 크다."
+  },
+  "calendar": [
+    {
+      "when": "2026-12-17",
+      "what": "오픈AI 서울 성수동 챗GPT 팝업(~12/20)",
+      "grade": "single"
+    },
+    {
+      "when": "2026-12-21",
+      "what": "앤트로픽 나스닥100 편입",
+      "grade": "multi"
+    },
+    {
+      "when": "2027-02",
+      "what": "오픈HMD 알파 V2 베타 첫 출고 예정",
+      "grade": "single"
+    }
+  ],
+  "coverage": "웹 검색 8회, 페이지 읽기 10회 시도(성공 5회, 이 중 유효 3회: 해외 AI 일간 정리 1곳, 국내 IT 매체 목록 1곳·기사 1건). 주요소스·고정 소스 5곳은 열지 못함.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지와 고정 소스(daily 4곳) 주소가 사전 승인 없음으로 읽기 도구에서 다시 차단됐습니다. 같은 주소는 재시도하지 않았고 last_seen(217)은 그대로 두었습니다. 대화에 주소를 한 번 붙여 주시면 이후 실행에서 열릴 수 있습니다.",
+    "12/9 호가 발행되지 않아 이번 호는 12/8 아침 이후 48시간을 다뤘습니다. 다만 12/9(미국 시간) 해외 일간 정리는 아직 검색되지 않아 해외 기사는 주로 12/7~8 발표분입니다.",
+    "해외 기사는 일간 정리 페이지의 요약 기준이며 원문 링크를 출처로 달았습니다. 개별 원문은 열지 않아 세부 수치는 정리 페이지 값입니다.",
+    "넥슨 기사는 매체 목록의 헤드라인만 확인했고, 직함·발령 시점 등 세부는 확인하지 못했습니다."
+  ]
+}
