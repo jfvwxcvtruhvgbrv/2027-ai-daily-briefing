@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-11",
+ "weekday": "금요일",
+ "period": "12/10(목) 아침~12/11(금) 아침 (24시간)",
+ "tagline": "AI 칩 1위의 숙제, 수출 통제 조사",
+ "key_points": [
+  "엔비디아가 지연된 분기보고서에서 미 정부 기관들의 조사 사실을 밝히고 상당한 벌금 가능성을 경고했다.",
+  "구글은 제미나이 에이전트를 전 세계 워크스페이스로 넓혔고, 오픈AI는 에이전트 발신 전화를 시험 중이다.",
+  "브로드컴 AI 칩 매출이 245% 늘어난 반면, 엔스케일은 앤트로픽용 데이터센터 공사를 멈췄다."
+ ],
+ "top_story": {
+  "category": "빅테크·랩 동향",
+  "grade": "multi",
+  "headline": "엔비디아, 지연된 분기보고서 제출… \"SEC·법무부·상무부 조사, 벌금 클 수 있다\"",
+  "lead": "엔비디아가 미뤄 온 분기보고서(10-Q)를 미국 증권거래위원회(SEC) 마감 직전 제출했다. 보고서에서 SEC·법무부·상무부와 여러 주 정부의 조사를 받고 있다고 밝히고, 특정 고객 1곳과 관련해 상당한 벌금을 낼 수 있다고 경고했다.",
+  "why": "AI 칩 시장 1위 기업이 수출 통제 위반 가능성을 스스로 공시했다. 조사 결과에 따라 대중국 우회 수출 단속과 고객사 실사 기준이 한층 엄격해질 수 있다.",
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "Wired",
+    "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+    "date": "2026-12-09"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+    "date": "2026-12-09"
+   }
+  ],
+  "body": [
+   "보고서에 따르면 엔비디아는 대만을 거쳐 수출 통제 대상 칩이 출하된 경위를 들여다보고 있다. 회사는 이와 관련한 벌금이 중대한 수준일 수 있다고 적었다. 고객사 이름은 공개하지 않았다.",
+   "최근 한 달 새 집단소송 3건과 주주 소송 5건이 제기된 사실도 보고서에 담겼다. 이사회는 젠슨 황 최고경영자(CEO)의 연봉을 2028 회계연도까지 1달러로 낮췄다. 반면 다른 임원 4명에게는 각각 1500만 달러어치 주식을 주기로 했다.",
+   "한편 미국 법무부가 엔비디아 서버의 중국 우회 반입 혐의와 연결지은 중국인 사업가에 대해, 서버 업체 메가스피드는 자사 직원이었던 적이 없다고 밝혔다. 조사 대상 고객이 어디인지는 이번 취재에서 확인하지 못했다."
+  ]
+ },
+ "key_sources": [],
+ "sections": [
+  {
+   "name": "AI 에이전트",
+   "articles": [
+    {
+     "category": "AI 에이전트",
+     "grade": "single",
+     "headline": "구글, '제미나이 에이전트' 전 세계 워크스페이스로 확대… 맞춤형 AI 동료 '미니' 공개",
+     "lead": "구글 클라우드가 업무용 제미나이 에이전트를 전 세계 워크스페이스 사용자에게 열었다. 반복 업무를 맡길 수 있는 맞춤형 AI 동료 '미니'도 함께 선보였다.",
+     "why": "오픈AI·앤트로픽이 기업용 에이전트 시장을 넓히는 가운데, 구글은 이미 쓰고 있는 사무용 도구 안으로 에이전트를 밀어 넣는 전략을 택했다.",
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "category": "AI 에이전트",
+     "grade": "single",
+     "headline": "오픈AI, 'Dots' 에이전트가 직접 전화 거는 기능 시험",
+     "lead": "오픈AI가 일부 이용자를 대상으로 Dots 에이전트가 사람 대신 외부에 전화를 거는 기능을 시험하고 있다. 통화 상대에게는 AI라는 사실을 알린다.",
+     "why": "예약·문의 같은 전화 업무까지 에이전트가 맡는 단계로 넘어가고 있다. AI 신원 고지 방식이 업계 기준으로 자리 잡을지 주목된다.",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "category": "모델·제품 출시",
+     "grade": "single",
+     "headline": "앤트로픽, 동료가 만든 결과물 찾아 쓰는 클로드 '익스플로어' 베타",
+     "lead": "앤트로픽이 같은 조직 구성원이 클로드로 만든 결과물을 찾아보고 자기 작업에 가져다 쓸 수 있는 '익스플로어' 페이지를 베타로 내놨다.",
+     "why": "개인 비서였던 AI 도구가 팀 단위 지식 공유 공간으로 바뀌고 있다. 기업 고객을 붙잡는 협업 기능 경쟁이 이어진다.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+       "date": "2026-12-09"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "산업·투자·인프라",
+   "articles": [
+    {
+     "category": "산업·투자·인프라",
+     "grade": "single",
+     "headline": "브로드컴 4분기 매출 354억 달러… AI 칩 매출 245% 급증",
+     "lead": "브로드컴의 4분기 매출이 354억 달러로 1년 전보다 97% 늘었다. 이 가운데 AI 칩 매출은 223억 달러로 245% 증가해 시장 예상을 웃돌았다.",
+     "why": "빅테크의 자체 AI 칩(맞춤형 가속기) 수요가 엔비디아 GPU 밖에서도 빠르게 커지고 있음을 보여 준다.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+       "date": "2026-12-09"
+      }
+     ],
+     "chart": {
+      "title": "브로드컴 4분기 매출 구성",
+      "unit": "억 달러",
+      "source": "CNBC",
+      "bars": [
+       {
+        "label": "전체 매출",
+        "value": 354
+       },
+       {
+        "label": "AI 칩 매출",
+        "value": 223,
+        "highlight": true
+       }
+      ]
+     }
+    },
+    {
+     "category": "산업·투자·인프라",
+     "grade": "single",
+     "headline": "엔스케일, 앤트로픽용 웨스트버지니아 데이터센터 공사 중단",
+     "lead": "영국 데이터센터 업체 엔스케일이 앤트로픽에 공급할 미국 웨스트버지니아 데이터센터 공사를 자금 문제로 멈췄다. 16억5000만 달러 규모 애니스케일 전액 주식 인수 계획도 철회했다.",
+     "why": "AI 인프라 붐을 탄 신생 클라우드 업체들의 자금 조달이 막히기 시작했다. 앞서 네오클라우드 설비투자 전망이 하향된 흐름과 맞물린다.",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+       "date": "2026-12-09"
+      },
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "category": "산업·투자·인프라",
+     "grade": "single",
+     "headline": "\"오픈웨이트 모델, 토큰 사용 비중 80%로 역전\"",
+     "lead": "모델 중개 플랫폼 오픈라우터 기준으로 오픈웨이트 모델이 처리한 토큰 비중이 2025년 초 약 20%에서 올해 11월 약 80%로 뒤집혔다는 분석이 나왔다.",
+     "why": "값싼 중국산 등 공개 모델이 실사용 물량을 빠르게 가져가고 있다. 오픈AI·앤트로픽 같은 폐쇄형 모델 업체의 가격 전략에 압박이 커진다.",
+     "sources": [
+      {
+       "name": "Wall Street Journal",
+       "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
+       "date": "2026-12-09"
+      }
+     ],
+     "chart": {
+      "title": "오픈라우터 내 오픈웨이트 모델 토큰 비중(약)",
+      "unit": "%",
+      "source": "Wall Street Journal",
+      "bars": [
+       {
+        "label": "2025년 초",
+        "value": 20
+       },
+       {
+        "label": "2026년 11월",
+        "value": 80,
+        "highlight": true
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "정책·규제·소송",
+   "articles": [
+    {
+     "category": "정책·규제·소송",
+     "grade": "single",
+     "headline": "호울리 상원의원, AI 데이터센터 1년 건설 중단 법안 발의",
+     "lead": "공화당 조시 호울리 상원의원이 AI 데이터센터 신규 건설을 1년간 멈추는 법안을 냈다. 전기요금 상승 부담을 이유로 들었다. 공화당 의원이 이런 법안을 낸 것은 처음이다.",
+     "why": "데이터센터 반대 목소리가 진보 진영을 넘어 공화당으로 번졌다. 통과 가능성과 별개로 지역 전력 요금이 AI 인프라의 정치 쟁점이 되고 있다.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "category": "정책·규제·소송",
+     "grade": "single",
+     "headline": "영국 CMA, 메타의 '왓츠앱 내 경쟁 AI 차단' 조사 착수",
+     "lead": "영국 경쟁시장청(CMA)이 메타가 왓츠앱에서 경쟁사 AI 에이전트 접근을 막은 것이 경쟁법 위반인지 조사한다. 임시 조치도 검토하고 있다.",
+     "why": "메신저가 AI 에이전트의 주요 유통 창구로 떠오르면서, 플랫폼의 경쟁사 차단이 새로운 반독점 쟁점이 됐다.",
+     "sources": [
+      {
+       "name": "Bloomberg",
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "category": "정책·규제·소송",
+     "grade": "single",
+     "headline": "오픈AI, 챗GPT 폭력 관련 대화에 경고·대화 종료·계정 제한 도입",
+     "lead": "오픈AI가 챗GPT에서 폭력과 관련된 대화가 감지되면 경고를 띄우고, 대화를 끝내거나 계정을 제한하는 개입 기능을 추가했다.",
+     "why": "챗봇 대화가 실제 폭력 사건과 연결됐다는 소송이 잇따르는 가운데 나온 조치다. 안전 장치의 실효성과 오탐 문제가 함께 거론될 전망이다.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+       "date": "2026-12-09"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "연구·오픈소스·보안",
+   "articles": [
+    {
+     "category": "연구·오픈소스·보안",
+     "grade": "single",
+     "headline": "\"AI 활용 추정\" 사이버공격, 미국 17개 주 실업수당 시스템 강타",
+     "lead": "AI를 활용한 것으로 보이는 사이버공격이 미국 17개 이상 주의 실업수당 시스템을 덮쳤다. 최소 7개 주가 신청 포털을 내렸다.",
+     "why": "AI로 공격 규모와 속도가 커지는 위협이 공공 서비스로 번지고 있다. 공격 주체와 AI 사용 방식은 아직 확인되지 않았다.",
+     "sources": [
+      {
+       "name": "Associated Press",
+       "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+       "date": "2026-12-09"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "korea": [
+  {
+   "category": "빅테크·랩 동향",
+   "grade": "single",
+   "headline": "앤트로픽 '클로드 듀엣' 대기 명단 해제… 국내 유료 이용자도 사용",
+   "lead": "앤트로픽이 클로드 듀엣의 대기 명단을 없앴다. 한국을 포함한 153개국의 프로·맥스·울트라·팀 요금제 가입자가 바로 쓸 수 있다.",
+   "why": "국내 이용자도 해외와 같은 시점에 새 기능을 쓰게 됐다. 기업 팀 단위 도입 경쟁이 국내에서도 붙을 수 있다.",
+   "sources": [
+    {
+     "name": "토큰포스트",
+     "url": "https://www.tokenpost.kr/news/ai/452968",
+     "date": "2026-12-10"
+    }
+   ],
+   "body": [
+    "팀 요금제의 조직 기능은 12월 17일부터 기본으로 켜질 예정이다. 듀엣의 세부 기능과 국내 이용 조건은 이번 취재에서 확인하지 못했다."
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "text": "AI 검색엔진 엑사, 멘로벤처스 주도 시리즈 D로 5억 달러 유치… 기업가치 70억 달러.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "text": "AI 스타트업 매직, 직원 약 3분의 1 감원하고 AI 정렬 연구로 방향 전환. 100억 달러 기업가치 제안은 거절.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Business Insider",
+     "url": "https://www.businessinsider.com/magic-cuts-staff-valuation-ai-safety-2026-12",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "text": "임상시험 AI 에이전트 기업 발카이, 2억5000만 달러 조달… 기업가치 15억 달러.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/innovationrx/2026/12/09/this-29-year-old-founder-is-using-ai-to-fix-the-broken-drug-development-process/",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "text": "기업 AI 도입 지원 업체 브레인코, 클라이너퍼킨스 주도 1억5000만 달러 시리즈 B… 기업가치 10억 달러.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/09/brain-co-productivity-paradox-ai-stanford-parking-pass-kleiner-perkins/",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "text": "리비안, 로보택시 'D2' 공개… 우버 네트워크에 1만 대 배치 계획, 2028년 샌프란시스코·마이애미부터.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/transportation/1052513/rivian-d2-robotaxi-uber-r2-autonomous-suv",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "text": "챗GPT, 2년 연속 미국 아이폰 무료 앱 다운로드 1위. 2위는 제미나이.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "text": "오픈AI, 질의 0.1% 표본 분석 공개… 헤비 이용자·복잡한 코딩 요청이 질의당 물·전력 사용량을 크게 끌어올려.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Wired",
+     "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  {
+   "text": "문장으로 게임 만드는 아스트로케이드, 6000만 달러 추가 유치. 월간 이용자 1500만 명 넘어.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+     "date": "2026-12-09"
+    }
+   ]
+  }
+ ],
+ "social": [
+  {
+   "who": "조시 호울리 미 상원의원(공식 X)",
+   "text": "AI 데이터센터 1년 건설 중단 법안 발의를 알리며 가계 전기요금 부담을 이유로 들었다.",
+   "date": "2026-12-09",
+   "grade": "single",
+   "url": "https://x.com/hawleymo/status/2130747146441757050"
+  }
+ ],
+ "editorial": {
+  "title": "속도의 청구서",
+  "body": "엔비디아는 칩 우회 수출 조사로, 엔스케일은 자금난으로 각각 제동이 걸렸다. 워싱턴에서는 데이터센터 건설 중단 법안까지 나왔다. 수요는 여전히 강하지만 규제·자금·전력이라는 현실의 벽이 동시에 높아지고 있다. 내년 AI 인프라 경쟁의 승부는 칩 성능보다 이 벽을 넘는 능력에서 갈릴 수 있다."
+ },
+ "calendar": [
+  {
+   "when": "2026-12-17",
+   "what": "앤트로픽 클로드 듀엣 팀 조직 기능 기본 활성화",
+   "grade": "single"
+  },
+  {
+   "when": "2026-12-17",
+   "what": "오픈AI 서울 성수동 챗GPT 팝업(~12/20)",
+   "grade": "single"
+  },
+  {
+   "when": "2026-12-21",
+   "what": "앤트로픽 나스닥100 편입",
+   "grade": "multi"
+  },
+  {
+   "when": "2028",
+   "what": "리비안 D2 로보택시, 우버 통해 샌프란시스코·마이애미 운행 시작 예정",
+   "grade": "single"
+  }
+ ],
+ "coverage": "웹 검색 8회, 페이지 읽기 10회 시도(성공 5회: 해외 테크 뉴스 1면 보관본 3구간, 해외 AI 일간 정리 1곳(전 호 반영분), 국내 매체 목록 1곳). 주요소스와 고정 소스 4곳은 열지 못함.",
+ "key_sources_checked": 0,
+ "notes": [
+  "주요소스 목록 페이지와 고정 소스(일간 정리·개발자 커뮤니티·국내 AI 매체) 주소가 사전 승인 없음으로 읽기 도구에서 또 차단됐습니다. 재시도하지 않았고 last_seen(217)은 그대로입니다. 대화에 해당 주소를 한 번 붙여 주시면 이후 실행에서 열릴 수 있습니다.",
+  "해외 기사는 12/9(미국 시간) 발표분으로, 전 호에서 다루지 못한 날짜입니다. 기사 내용은 뉴스 모음 페이지의 요약 기준이며 개별 원문은 열지 않았습니다.",
+  "국내 AI 매체 목록을 읽지 못해 한국 기사는 1건입니다. 대체 검색 2회에서 날짜가 맞는 국내 기사를 찾지 못했습니다.",
+  "엔비디아 조사 대상 고객사, 클로드 듀엣 세부 기능은 확인하지 못했습니다."
+ ]
+}
