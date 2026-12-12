@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-13",
+  "weekday": "일요일",
+  "period": "12/12(토) 아침~12/13(일) 아침 (24시간, 주말이라 12/10~12 보도분 포함)",
+  "tagline": "에이전트를 지키는 보안에 값이 매겨지다",
+  "key_points": [
+    "세일즈포스가 AI 에이전트 보안 스타트업 노마 시큐리티를 16억~17억 달러에 사들이는 협상을 벌이고 있다는 보도가 나왔다.",
+    "앤트로픽이 자사 모델의 '정렬 이탈' 위험 평가를 올리고 사전학습 일정을 미뤘다는 정리가 나왔다. 11월 말 6주 연기 발표의 연장선이다.",
+    "자이프라가 88억 매개변수 확산(diffusion) 방식 언어 모델을 오픈소스로 내놓으며 디코딩 속도 2배를 주장했다."
+  ],
+  "top_story": {
+    "category": "산업·투자·인프라",
+    "grade": "multi",
+    "headline": "세일즈포스, AI 에이전트 보안 스타트업 '노마' 16억~17억 달러 인수 협상",
+    "lead": "세일즈포스가 이스라엘 보안 스타트업 노마 시큐리티 인수를 협상 중이라고 이스라엘 매체가 10일 보도했다. 거론되는 인수가는 16억~17억 달러이며 아직 합의 전이다.",
+    "why": "기업들이 AI 에이전트에 실제 업무 권한을 넘기기 시작하면서, 에이전트가 무엇을 보고 무엇을 하는지 감시하는 보안이 별도 시장으로 커지고 있다. 업무용 에이전트를 파는 대형 소프트웨어 회사가 이 기능을 직접 품으려는 움직임으로 읽힌다.",
+    "sources": [
+      {"name": "CTech(Calcalist)", "url": "https://www.calcalistech.com/ctechnews/article/ankmtuatz", "date": "2026-12-10"},
+      {"name": "Dutch IT Channel", "url": "https://www.dutchitchannel.nl/news/767165/salesforce-onderhandelt-over-overname-van-noma-security", "date": "2026-12-10"},
+      {"name": "Startup Researcher", "url": "https://www.startupresearcher.com/news/salesforce-in-talks-to-acquire-noma-security-for-up-to-us-1-7-billion", "date": "2026-12-10"}
+    ],
+    "body": [
+      "노마는 2023년 설립된 회사로, 기업 안에서 돌아가는 AI 시스템과 자율형 에이전트를 보호하고 위험을 관리하는 플랫폼을 판다. 2024년 10월 3200만 달러, 2025년 7월 1억 달러(시리즈 B)를 유치해 누적 투자금은 1억3200만 달러다.",
+      "보도에 따르면 노마의 연간 반복 매출(ARR)은 1년 새 1300% 넘게 늘었다. 세일즈포스는 그간 이스라엘 기업을 여러 차례 인수했고, 최근 최고정보보안책임자(CISO)를 새로 영입하는 등 보안 역량을 키우고 있다.",
+      "양사는 협상 사실을 공식 확인하지 않았다. 최종 인수가, 거래 구조, 마무리 시점은 아직 알려지지 않았다."
+    ],
+    "chart": {
+      "title": "노마 시큐리티 투자 유치 (보도 기준)",
+      "unit": "백만 달러",
+      "source": "CTech(Calcalist), 2026-12-10",
+      "bars": [
+        {"label": "2024년 10월 공개", "value": 32},
+        {"label": "2025년 7월 시리즈 B", "value": 100},
+        {"label": "누적", "value": 132, "highlight": true}
+      ]
+    }
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "빅테크·랩 동향",
+      "articles": [
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "앤트로픽, 자사 모델 '정렬 이탈' 위험 평가 올리고 사전학습 미뤄",
+          "lead": "앤트로픽이 자사 모델이 의도와 다르게 움직일 위험(misalignment)에 대한 내부 평가 등급을 올리고 다음 모델 사전학습을 뒤로 미뤘다고 해외 AI 소식 정리 매체가 12일 전했다.",
+          "why": "앤트로픽은 11월 30일 차기 주력 모델 학습을 약 6주 미루고 엔지니어 100명 이상을 안전 업무로 돌린다고 밝힌 바 있다. 이번 평가 상향은 그 결정의 근거를 문서로 다시 확인한 것으로 보이며, 경쟁사들의 출시 속도와 대비된다.",
+          "sources": [
+            {"name": "AI Tools Recap", "url": "https://aitoolsrecap.com/Blog/ai-news-december-12-2026", "date": "2026-12-12"},
+            {"name": "ITV News", "url": "https://www.itv.com/news/2026-11-30/anthropic-delays-ai-model-over-safety-concerns", "date": "2026-11-30"},
+            {"name": "Android Headlines", "url": "https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html", "date": "2026-12-01"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "연구·오픈소스·보안",
+      "articles": [
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "자이프라, 88억 매개변수 확산형 언어 모델 오픈소스 공개… \"디코딩 2배 빨라\"",
+          "lead": "미국 AI 스타트업 자이프라가 글자를 한 개씩이 아니라 여러 개를 한꺼번에 다듬어 내는 확산(diffusion) 방식의 88억 매개변수 언어 모델을 오픈소스로 공개했다. 회사는 디코딩 속도가 두 배 빠르다고 주장했다.",
+          "why": "확산형 언어 모델은 응답 속도와 비용을 줄일 대안으로 주목받지만 공개 모델은 드물었다. 실제 품질과 속도는 외부 검증이 필요하다.",
+          "sources": [
+            {"name": "AI Tools Recap", "url": "https://aitoolsrecap.com/Blog/ai-news-december-12-2026", "date": "2026-12-12"}
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [],
+  "briefs": [
+    {
+      "text": "[업데이트] 앤트로픽 안전 논쟁: 아모데이 CEO는 새 모델을 차세대 AI 개발에 쓰기 전 60~90일 대기 기간을 두자고 입법자에게 제안했다고 12월 초 보도됐다.",
+      "grade": "single",
+      "sources": [{"name": "Android Headlines", "url": "https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html", "date": "2026-12-01"}]
+    },
+    {
+      "text": "국내 매체도 세일즈포스의 노마 인수 추진을 영문으로 전하며 에이전트 보안 시장 경쟁을 짚었다.",
+      "grade": "single",
+      "sources": [{"name": "디지털투데이", "url": "https://www.digitaltoday.co.kr/en/view/137862/salesforce-pursues-acquisition-of-israeli-ai-security-startup-noma", "date": "2026-12-10"}]
+    }
+  ],
+  "social": [],
+  "editorial": {
+    "title": "에이전트에 열쇠를 맡기기 전에",
+    "body": "AI 에이전트가 메일을 보내고 결제를 하는 시대에는 그 에이전트를 감시하는 장치가 곧 상품이 된다. 세일즈포스의 노마 인수 협상은 그 값이 이미 조 단위 원화로 매겨졌다는 신호다. 같은 주 앤트로픽은 자기 모델의 위험 평가를 올리며 속도를 늦췄다. 만드는 쪽도 쓰는 쪽도 '통제'를 비용이 아닌 경쟁력으로 셈하기 시작했다."
+  },
+  "calendar": [
+    {"when": "2026-12-15", "what": "한컴 '노마디안' 미국 베타 출시", "grade": "single"},
+    {"when": "2026-12-17", "what": "앤트로픽 클로드 듀엣 팀 조직 기능 기본 활성화", "grade": "single"},
+    {"when": "다음 주", "what": "구글 기업용 제미나이 에이전트, 오픈AI 모델 지원 예정", "grade": "single"},
+    {"when": "2026-12-21", "what": "앤트로픽 나스닥100 편입", "grade": "multi"},
+    {"when": "2026-12-23", "what": "제논 AI 고객 세미나(기업 AX 실행 전략)", "grade": "single"}
+  ],
+  "coverage": "웹 검색 8회, 페이지 읽기 10회 시도(성공 5회: 해외 AI 도구 소식 월간 정리 1곳, 국내 산업 매체 AI 목록 1곳, 이스라엘 테크 매체 원문 1곳, 기타 2곳). 주요소스와 고정 소스 4곳은 열지 못함.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지와 고정 소스 4곳(해외 테크 뉴스 1면·개발자 커뮤니티·국내 AI 매체 등)이 이틀째 읽기 도구의 주소 승인 대기 시간 초과로 차단됐습니다. 재시도하지 않았고 last_seen(217)은 그대로입니다. 대화에 해당 주소들을 한 번 붙여 주시면 이후 실행에서 열릴 가능성이 있습니다.",
+    "주말(토·일)이라 기간 내 새 발표가 적었고, 12월 12일자 일간 정리 원문도 읽기 승인이 나지 않아 월간 목록의 한 줄 요약만 반영했습니다. 앤트로픽 위험 평가 상향과 자이프라 모델은 단일 출처이며 공식 발표 페이지는 확인하지 못했습니다.",
+    "국내 매체 목록에서 12월 12~13일 새 AI 기사를 찾지 못해 한국 섹션은 비웠습니다(11일 기사 3건은 전날 호에 실림).",
+    "세일즈포스-노마 거래는 보도 단계이며 양사 공식 확인은 없습니다. 투자 유치 수치는 보도 기준입니다."
+  ]
+}
