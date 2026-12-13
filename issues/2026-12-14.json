@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-14",
+  "weekday": "월요일",
+  "period": "12/11(금) 아침~12/14(월) 아침 (72시간, 12/10 미국 발표분 일부 포함)",
+  "tagline": "AI의 얼굴이 된 안전론자, 숫자로 증명해야 할 오픈AI",
+  "key_points": [
+    "타임이 다리오 아모데이 앤트로픽 CEO를 2026년 올해의 인물로 선정했다. 앤트로픽은 21일 나스닥100에 편입된다.",
+    "구글 딥마인드 '알파폴드 키놈', 레이턴트 랩스 'Latent-X3' 등 AI 신약·생물학 연구 발표가 잇따랐다.",
+    "미 하원이 국방수권법 심의 규칙을 부결해 AI 칩 수출 규제 처리가 멈췄고, 오픈AI 매출 목표 미달 보도는 이어졌다."
+  ],
+  "top_story": {
+    "category": "빅테크·랩 동향",
+    "grade": "single",
+    "headline": "타임, 앤트로픽 아모데이를 '2026 올해의 인물'로 선정",
+    "lead": "미국 시사주간지 타임이 다리오 아모데이 앤트로픽 최고경영자(CEO)를 2026년 올해의 인물로 골랐다. 선정 기사는 11월 상장 이후 앤트로픽 기업가치가 1조5000억 달러 수준에 이른 점 등을 다뤘다.",
+    "why": "AI 기업 경영자가 한 해를 대표하는 인물로 꼽혔다는 것은 AI가 기술 뉴스를 넘어 경제·정치의 중심 의제가 됐다는 뜻이다. 동시에 '안전'을 앞세워 속도를 늦춰 온 회사의 수장이 상징 인물이 됐다는 점도 눈길을 끈다.",
+    "sources": [
+      {
+        "name": "AI Weekly",
+        "url": "https://aiweekly.co/alerts/time-names-anthropics-dario-amodei-2026-person-of-the-year-after-15t-ipo",
+        "date": "2026-12-10"
+      },
+      {
+        "name": "AI Weekly",
+        "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+        "date": "2026-12-11"
+      }
+    ],
+    "body": [
+      "앤트로픽은 11월 나스닥에 상장했다. 한 경제 매체 정리에 따르면 12월 3일 종가는 121.04달러로, 공모가 83달러보다 약 46% 높았다. 오는 21일에는 나스닥100 지수에 편입된다.",
+      "같은 시기 앤트로픽은 자사 모델의 '정렬 이탈' 위험 평가를 한 단계 올리고 차기 모델 사전학습을 미뤘다. 아모데이는 새 모델을 차세대 AI 개발에 쓰기 전 60~90일을 기다리자고 입법자들에게 제안한 바 있다. 타임 선정 기사 원문은 이번 취재에서 직접 확인하지 못했다."
+    ]
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "연구·오픈소스·보안",
+      "articles": [
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "구글 딥마인드 '알파폴드 키놈' 공개… 키나아제 부위 예측 1억5000만 건 추가",
+          "lead": "구글 딥마인드가 세포 신호 전달을 맡는 효소 키나아제에 특화한 '알파폴드 키놈'을 내놨다. 6개 생물종에 걸친 1억5000만 건 이상의 예측을 알파폴드 단백질 구조 데이터베이스에 더했다.",
+          "why": "키나아제는 항암제 등 표적 치료제의 주요 표적이다. 공개 데이터베이스에 대량 예측이 실리면서 신약 후보 탐색의 출발점이 넓어질 수 있다.",
+          "sources": [
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits",
+              "date": "2026-12-11"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+              "date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "레이턴트 랩스 항체 설계 모델 'Latent-X3'… \"어려운 표적 24개 모두 첫 시도 성공\"",
+          "lead": "AI 신약 스타트업 레이턴트 랩스가 항체 설계 모델 Latent-X3을 공개했다. 까다로운 단백질 표적 24개 전부에서 실험실 반복 없이 첫 설계로 결합에 성공했다고 회사는 밝혔다. 애브비와 여러 과제를 묶은 협력 계약도 맺었다.",
+          "why": "AI로 설계한 항체가 실험 반복 없이 통한다는 주장이 검증되면 신약 개발 초기 기간과 비용이 크게 줄어든다. 대형 제약사와의 계약은 기술이 상업 단계로 들어섰다는 신호다. 성공률은 회사 발표 기준이다.",
+          "sources": [
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/latent-labs-unveils-latent-x3-signs-abbvie-antibody-pact",
+              "date": "2026-12-11"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+              "date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "\"AI가 짠 GPU 코드, 테스트 통과해도 5.9%는 메모리 안전 위반\"… 엔비디아 연구",
+          "lead": "엔비디아 연구진이 AI가 작성해 기존 출력 테스트를 통과한 CUDA 커널 2876개를 다시 살펴보니 5.9%에서 메모리 안전 위반이 나왔다. 기존 테스트 방식으로는 이를 잡아내지 못했다.",
+          "why": "AI 코딩 에이전트가 성능 최적화 코드까지 쓰는 시대에 '결과가 맞으면 통과'라는 검증은 충분하지 않다는 경고다. 보안 점검 도구와 검증 절차를 새로 갖춰야 한다는 요구가 커질 전망이다.",
+          "sources": [
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/nvidia-59-of-ai-written-cuda-kernels-pass-tests-but-are-unsafe",
+              "date": "2026-12-11"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+              "date": "2026-12-11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "산업·투자·인프라",
+      "articles": [
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "블랙 포레스트 랩스, 취리히 로봇 스타트업 '미믹' 인수하고 로봇 부문 신설",
+          "lead": "이미지 생성 모델 '플럭스'로 알려진 독일 블랙 포레스트 랩스가 스위스 취리히의 미믹 로보틱스를 인수했다. 로봇 부문을 새로 만들고 미믹 출신 60여 명을 받아들였다. 거래 규모는 수억 달러대로 전해졌다.",
+          "why": "이미지·영상 생성 회사가 로봇으로 영역을 넓히는 흐름이다. 시각 세계를 이해하는 생성 모델을 실제 물체를 다루는 로봇 제어로 잇겠다는 구상으로 읽힌다.",
+          "sources": [
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/black-forest-labs-buys-zurichs-mimic-robotics-in-nine-figure-deal-launches",
+              "date": "2026-12-10"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+              "date": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "[업데이트] 앤트로픽 나스닥100 편입 확정… 코어위브는 빠져",
+          "lead": "앤트로픽이 나스닥100 지수에 들어가고 AI 클라우드 업체 코어위브가 지수에서 제외된다고 해외 AI 소식 정리 매체가 13일 전했다. 편입일은 21일로 알려져 있다.",
+          "why": "상장 한 달 남짓 만의 대표 지수 편입이다. 지수를 따라 사는 자금이 들어오게 되며, AI 인프라 기업과 모델 기업의 시장 내 위상이 엇갈리는 장면이기도 하다.",
+          "sources": [
+            {
+              "name": "AI Tools Recap",
+              "url": "https://www.aitoolsrecap.com/Month/December",
+              "date": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "젠슨 황, 의회에 사과… 엔비디아는 지역 클라우드 GPU 직접 소유",
+          "lead": "젠슨 황 엔비디아 최고경영자가 미국 의회에 사과했고, 엔비디아가 지역 클라우드 업체에 들어가는 GPU를 직접 보유하는 방식으로 바꾼다는 소식이 10일 전해졌다.",
+          "why": "엔비디아는 수출 통제 칩의 대만 경유 출하 문제로 당국 조사를 받고 있다고 지난주 분기보고서에서 밝혔다. GPU 소유권을 직접 쥐면 칩이 어디로 가는지 관리하기 쉬워지지만, 클라우드 사업자와의 관계에는 변수가 된다. 사과의 구체적 내용은 확인하지 못했다.",
+          "sources": [
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/huang-apologizes-to-congress-nvidia-to-own-regional-cloud-gpus",
+              "date": "2026-12-10"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+              "date": "2026-12-11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "정책·규제·소송",
+      "articles": [
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "미 하원, 국방수권법 심의 규칙 부결… AI 칩 수출 규제 묶음도 멈춰",
+          "lead": "미국 하원이 10일 국방수권법(NDAA) 심의 규칙안을 찬성 197표, 반대 224표로 부결했다. 법안에 함께 실린 AI 칩 수출 규제 조항 처리도 일단 멈췄다.",
+          "why": "중국 등으로의 첨단 AI 칩 유출을 막는 규제가 국방 예산 법안에 얹혀 추진돼 왔다. 처리 일정이 밀리면 반도체 기업과 동맹국의 수출 계획에도 불확실성이 길어진다.",
+          "sources": [
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/house-blocks-ndaa-224-197-stalling-chip-export-bundle",
+              "date": "2026-12-11"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+              "date": "2026-12-11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "빅테크·랩 동향",
+      "articles": [
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "[업데이트] 오픈AI 매출 부진 보도 이어져… \"제품 매출 목표 대비 42% 미달\"",
+          "lead": "오픈AI의 제품 매출이 목표보다 42% 낮았다는 보도가 13일 해외 AI 소식 정리 매체에 올라왔다. 앞서 월스트리트저널은 3일 오픈AI의 11월 말 연환산 매출이 약 500억 달러로 두 달째 제자리이고, 4분기 내부 목표보다 20% 가까이 낮다고 전했다.",
+          "why": "두 수치는 기준이 달라 보이며, 42%는 원 보도를 확인하지 못했다. 최신 모델 GPT-6.2에 대한 반응이 엇갈린 것이 둔화 원인으로 꼽혔다. 내년 상장을 앞둔 오픈AI와 이 회사를 큰 고객으로 둔 칩·클라우드 기업 모두에 부담이다.",
+          "sources": [
+            {
+              "name": "AI Tools Recap",
+              "url": "https://www.aitoolsrecap.com/Month/December",
+              "date": "2026-12-13"
+            },
+            {
+              "name": "Stock Analysis(원 보도 WSJ)",
+              "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+              "date": "2026-12-04"
+            },
+            {
+              "name": "WSJ",
+              "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "\"구글, AI 학습 데이터 업체 머코와 작업 중단\" 보도",
+          "lead": "구글이 AI 학습용 데이터 작업을 맡겨 온 머코(Mercor)와 일을 멈췄다는 보도가 나왔다고 국내 가상자산·AI 매체가 전했다. 중단 이유와 범위는 확인되지 않았다.",
+          "why": "머코는 대형 AI 기업에 전문가 데이터 작업을 공급하며 빠르게 컸다. 메타도 올해 데이터 유출 사고 뒤 머코와 작업을 멈춘 적이 있어, 학습 데이터 공급망의 보안·품질 관리가 다시 쟁점이 될 수 있다.",
+          "sources": [
+            {
+              "name": "토큰포스트",
+              "url": "https://tokenpost.kr/news/ai?tag=aiAPI",
+              "date": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [],
+  "briefs": [
+    {
+      "text": "[업데이트] 앤트로픽 '클로드 듀엣' 대기 명단 해제는 150개국 이상 프로·맥스·울트라·팀 구독자 대상이며, 유럽경제지역·영국·스위스 출시는 진행 중이다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/anthropic-lifts-claude-duet-waitlist-across-150-countries",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "text": "[업데이트] 구글 받아쓰기 모델은 일괄 처리용 '트랜스크라이브 1'과 실시간용 '트랜스크라이브 라이브 1' 두 종이며, 93개 언어와 맞춤 용어 최대 1000개를 지원한다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/google-debuts-gemini-transcribe-1-with-93-languages-22-wer",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "text": "소형 비전 모델 '몰모 3'가 3차원 공간 이해 기능을 공개 모델로 내놨다고 정리 매체가 13일 전했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI Tools Recap",
+          "url": "https://www.aitoolsrecap.com/Month/December",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "text": "골드만삭스가 투자은행 부문 초급 인력 채용을 최소 10% 줄이는 방안을 논의 중이라는 보도가 나왔다. AI 업무 자동화와 맞물린 움직임으로 해석된다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "토큰포스트",
+          "url": "https://tokenpost.kr/news/ai?tag=aiAPI",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "text": "일본 금융청이 검사 경험을 공유하는 방식으로 행정 업무의 AI 전환을 본격화한다고 국내 매체가 전했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "토큰포스트",
+          "url": "https://tokenpost.kr/news/ai?tag=aiAPI",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "text": "[업데이트] 오픈AI는 챗GPT 광고 사업의 연환산 매출이 30억 달러라고 밝혔다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+          "date": "2026-12-04"
+        }
+      ]
+    }
+  ],
+  "social": [],
+  "editorial": {
+    "title": "속도를 늦춘 회사가 받은 상",
+    "body": "올해 AI 업계의 상징은 가장 빨리 달린 회사가 아니라 브레이크를 말한 회사의 수장이 됐다. 같은 주 오픈AI는 매출 목표에 못 미쳤다는 보도에 시달렸다. 기술의 크기만큼 그 기술을 믿게 만드는 능력이 값을 매기는 시대다. 다만 상장 기업이 된 앤트로픽도 이제 신뢰를 숫자로 증명해야 한다."
+  },
+  "calendar": [
+    {
+      "when": "2026-12-15",
+      "what": "한컴 '노마디안' 미국 베타 출시",
+      "grade": "single"
+    },
+    {
+      "when": "2026-12-17",
+      "what": "앤트로픽 클로드 듀엣 팀 조직 기능 기본 활성화",
+      "grade": "single"
+    },
+    {
+      "when": "2026-12-21",
+      "what": "앤트로픽 나스닥100 편입(코어위브 제외)",
+      "grade": "multi"
+    },
+    {
+      "when": "2026-12-23",
+      "what": "제논 AI 고객 세미나(기업 AX 실행 전략)",
+      "grade": "single"
+    }
+  ],
+  "coverage": "웹 검색 8회 시도(성공 7회), 페이지 읽기 10회 시도(성공 4회: 해외 AI 일간 정리 1곳, 월간 정리 1곳, 국내 AI 매체 목록 1곳, 경제 매체 기사 1곳). 주요소스와 고정 소스 4곳은 열지 못함.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지와 고정 소스 4곳(해외 테크 뉴스 1면·일간 뉴스레터·개발자 커뮤니티·국내 AI 매체)이 사흘째 읽기 도구의 주소 승인 대기 시간 초과로 차단됐습니다. 재시도하지 않았고 last_seen(217)은 그대로입니다. 대화에 해당 주소들을 한 번 붙여 주시면 이후 실행에서 열릴 가능성이 있습니다.",
+    "대부분 기사가 해외 일간 정리 페이지의 요약에 기댄 단일 출처이며, 각 사 공식 발표 페이지는 확인하지 못했습니다. 그래서 사진(image_page)은 넣지 않았습니다.",
+    "오픈AI '제품 매출 42% 미달'은 정리 매체 한 줄 요약만 확인했고 원 보도를 찾지 못했습니다. WSJ의 '4분기 목표 대비 약 20% 미달'과 기준이 다를 수 있습니다.",
+    "구글-머코 작업 중단, 골드만삭스 채용 축소, 일본 금융청 소식은 국내 매체 목록의 제목만 확인했습니다.",
+    "국내 매체 목록에서 12월 12~14일 한국 기업·기관 AI 기사를 찾지 못해 한국 섹션은 비웠습니다."
+  ]
+}
