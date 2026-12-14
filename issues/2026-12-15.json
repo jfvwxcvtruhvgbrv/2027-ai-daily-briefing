@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-15",
+  "weekday": "화요일",
+  "period": "12/14(월) 아침~12/15(화) 아침 (24시간, 주말 12/13 미보도분 일부 포함)",
+  "tagline": "엔비디아 없이도 간다는 중국, 화면을 대신 만지는 AI",
+  "key_points": [
+    "딥시크가 7630억 매개변수 모델 'V4.1-Flash-1214'를 MIT 라이선스로 공개했다. 엔비디아 GPU와 화웨이 어센드 칩을 함께 써 학습했다고 밝혔다.",
+    "오픈AI가 음성·텍스트 지시로 컴퓨터를 대신 조작하는 챗GPT 도구 '스카이다이브'를 내놨다. 기존 기능보다 17배 빠르다고 주장했다.",
+    "과기정통부 주도 '모두의 AI'가 15일 정식 출시된다. SKT·카카오·KT가 참여한다."
+  ],
+  "top_story": {
+    "category": "모델·제품 출시",
+    "grade": "single",
+    "headline": "딥시크, 7630억 매개변수 'V4.1-Flash' 공개… 엔비디아·화웨이 칩 섞어 학습",
+    "lead": "중국 딥시크가 14일 혼합전문가(MoE) 구조의 7630억 매개변수 모델 'V4.1-Flash-1214'를 내놨다. 100만 토큰 문맥을 지원하고 MIT 라이선스로 가중치를 풀었다.",
+    "why": "중국 랩이 미국 칩과 자국 칩을 함께 써 최신 모델을 학습했다고 밝힌 것은 수출 규제 아래서도 개발을 이어갈 길을 보여 준다. 같은 날 미국 상원에서는 대중 AI 칩 수출을 전면 금지하는 법안이 나왔다.",
+    "sources": [
+      {
+        "name": "Hugging Face(딥시크 모델 페이지)",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "date": "2026-12-14"
+      },
+      {
+        "name": "AI Weekly",
+        "url": "https://aiweekly.co/alerts/deepseek-v41-flash-1214-co-trained-on-nvidia-and-ascend-950dt",
+        "date": "2026-12-14"
+      }
+    ],
+    "body": [
+      "정리 매체에 따르면 에이전트 코딩 평가인 터미널벤치 4.1 점수는 이전 버전 38.5에서 61.1로 올랐다. 컴퓨터 조작 평가 OSWorld V2.1에서는 83.3을 기록했다고 한다.",
+      "딥시크는 엔비디아 GPU와 화웨이 '어센드 950DT'로 공동 학습했다고 밝혔다. 같은 날 화웨이 부사장은 엔비디아 GPU 없이 어센드 클러스터에서 1조 매개변수급 모델이 이미 학습되고 있으며 2027년에는 10조급을 노린다고 말한 것으로 전해졌다.",
+      "이번 취재에서 모델 카드 원문은 직접 열지 못했다. 수치는 정리 매체 두 곳의 요약에서 일치하는 값만 옮겼다."
+    ],
+    "chart": {
+      "title": "터미널벤치 4.1 점수 (딥시크 발표, 정리 매체 인용)",
+      "unit": "점",
+      "source": "AI Weekly 정리(딥시크 모델 페이지 인용)",
+      "bars": [
+        {
+          "label": "이전 버전",
+          "value": 38.5
+        },
+        {
+          "label": "V4.1-Flash-1214",
+          "value": 61.1,
+          "highlight": true
+        }
+      ]
+    }
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "모델·제품 출시",
+      "articles": [
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "오픈AI '스카이다이브' 출시… 말로 시키면 챗GPT가 컴퓨터 조작",
+          "lead": "오픈AI가 음성이나 문자로 지시하면 챗GPT가 컴퓨터 화면을 직접 다루는 도구 '스카이다이브'를 공개했다. 기존 컴퓨터 사용 기능보다 17배, 최상위 속도 등급은 26배 빠르다고 주장했다. macOS 프로 이용자에게 먼저 풀린다.",
+          "why": "컴퓨터 조작 에이전트의 약점은 느린 속도였다. 속도가 사람 손에 가까워지면 '맡겨 두는 도구'에서 '함께 쓰는 도구'로 성격이 바뀐다.",
+          "sources": [
+            {
+              "name": "The Deep View",
+              "url": "https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "앤트로픽, 기업용 클로드에 모델 자동 선택 '오토 모델'",
+          "lead": "앤트로픽이 클로드 엔터프라이즈에 작업 성격에 따라 클로드 모델을 자동으로 골라 주는 '오토 모델'을 내놨다. 요금 등 세부 조건은 공개되지 않았다.",
+          "why": "기업 고객은 모델을 고르는 부담과 비용을 함께 줄이길 원한다. 자동 배분이 표준이 되면 개별 모델 이름보다 묶음 서비스의 품질이 경쟁 기준이 된다.",
+          "sources": [
+            {
+              "name": "Newsquawk",
+              "url": "https://newsquawk.com/headlines/anthropic-ant-launches-auto-model-for-claude-enterprise",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "클로드, 휴대폰 홈 화면 위젯 만들기 베타",
+          "lead": "앤트로픽이 프로·맥스·울트라 구독자가 아이폰·아이패드·안드로이드 홈 화면 위젯을 클로드로 만들 수 있는 기능을 베타로 열었다. 위젯은 15~60분마다 새로 고쳐지며 사용량 한도에 포함된다.",
+          "why": "채팅 창 밖, 사용자가 하루에 가장 자주 보는 자리로 AI가 나온다는 뜻이다.",
+          "sources": [
+            {
+              "name": "Anthropic(클로드 안내 문서)",
+              "url": "https://claude.com/resources/articles/make-widgets",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "구글 '제미나이 라이브', 통화 끝나도 일 이어 가는 에이전트 기능",
+          "lead": "구글이 음성 대화 서비스 제미나이 라이브에 대화를 마친 뒤에도 작업을 계속 처리하는 에이전트 기능을 넣었다. 70개 이상 언어에서 무료로 쓸 수 있다고 전해졌다.",
+          "why": "음성 비서가 '답하는 도구'에서 '일을 끝내 주는 도구'로 옮겨 가는 흐름이다. 국내에서도 같은 날 개인용 제미나이 에이전트가 무료로 풀렸다.",
+          "sources": [
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
+              "date": "2026-12-14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "빅테크·랩 동향",
+      "articles": [
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "애플, 개인정보 논란에 '시리 리캡' 정식 업데이트서 빼",
+          "lead": "애플이 워치OS 27.3 정식판에서 '시리 리캡'과 '라이브 리와인드' 기능을 제외한다고 밝혔다. 개인정보 논란이 인 뒤 내린 결정이며 베타 테스터는 계속 쓸 수 있다.",
+          "why": "일상을 기록·요약하는 AI 기능은 편리함과 사생활 침해 사이에 있다. 개인정보를 내세워 온 애플조차 출시를 늦춘 것은 이 분야 기준이 아직 정해지지 않았음을 보여 준다.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "아모데이 \"지금 위험해서 못 내놓는 모델은 없다\"… 미 시사 프로그램 인터뷰",
+          "lead": "다리오 아모데이 앤트로픽 CEO가 미국 CBS '60분' 인터뷰에서 현재 자사에 출시하기 위험한 모델은 없다고 말했다. 다만 차세대 모델이 통제를 벗어날 조짐이 보이면 만들지 말아야 한다고 경고했다.",
+          "why": "'올해의 인물' 선정 직후 나온 발언이다. 위험 평가를 올리고 사전학습을 미룬 결정과 함께, 앤트로픽이 안전 기준을 공개적으로 설명하는 방식이 업계 기준이 될지 주목된다.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+              "date": "2026-12-13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "산업·투자·인프라",
+      "articles": [
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "퍼플렉시티 기업가치 350억 달러… 넉 달 새 75% 뛰어",
+          "lead": "AI 검색 기업 퍼플렉시티가 새 투자 유치에서 350억 달러 가치를 인정받았다고 최고경영자가 밝혔다. 8월 200억 달러에서 크게 올랐고, 엔비디아도 참여했다. 매출은 1년 새 4.5배 늘었다고 한다.",
+          "why": "오픈AI 매출 부진 보도가 이어지는 가운데에도 매출이 빠르게 느는 응용 기업에는 돈이 몰리고 있다.",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-14/perplexity-valued-at-35-billion-in-new-funding-round-ceo-says",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "오픈AI, 텍사스 3500에이커 부지에 데이터센터 2곳 이상 계획",
+          "lead": "오픈AI가 텍사스의 한 셰일 업계 가문 소유 부지에 40억 달러 이상 규모 데이터센터를 최소 2곳 짓는 계획을 추진한다. 지역 기금 5000만 달러 조성과 10년 재산세 감면 표결이 조건이며 2027년 여름 착공이 목표다.",
+          "why": "텍사스에서는 데이터센터 사업 3건 중 2건이 고객 없이 추진된다는 분석도 나왔다. 실제 수요가 있는 오픈AI의 투자가 지역 세제 혜택 경쟁을 키울 수 있다.",
+          "sources": [
+            {
+              "name": "Semafor",
+              "url": "https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family",
+              "date": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "category": "산업·투자·인프라",
+          "grade": "multi",
+          "headline": "AI 칩 담보 빚 2320억 달러… 엔스케일은 엔비디아에 보증 요청",
+          "lead": "AI 칩을 담보로 한 대출이 약 2320억 달러에 이르렀고 대부분 올해 조달됐다는 보도가 나왔다. 앤트로픽의 630억 달러 브로드컴 장비 리스가 가장 크다. 같은 날 엔스케일은 웨스트버지니아 앤트로픽 데이터센터 공사를 재개하려고 엔비디아에 잔존가치 보증을 논의 중인 것으로 알려졌다.",
+          "why": "대출은 GPU 값이 유지된다는 가정 위에 서 있다. 칩 세대 교체가 빨라 담보 가치가 떨어지면 데이터센터 금융 전반이 흔들릴 수 있다.",
+          "sources": [
+            {
+              "name": "Startup Fortune(FT 보도 인용)",
+              "url": "https://startupfortune.com/chip-backed-ai-debt-passes-200bn-as-lenders-bet-gpus-hold-their-value/",
+              "date": "2026-12-14"
+            },
+            {
+              "name": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+              "date": "2026-12-14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "정책·규제·소송",
+      "articles": [
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "美 홀리 상원의원, 대중 AI 칩·연구 전면 금지 법안 발의",
+          "lead": "조시 홀리 미 상원의원이 미국산 AI 칩과 기술의 중국 수출·우회 반출을 막고, 미국 기업의 중국 내 AI 연구와 중국 AI 기업 투자까지 금지하는 법안을 냈다.",
+          "why": "국방수권법 심의가 멈춘 상황에서 칩 규제를 따로 밀어붙이는 시도다. 백악관은 같은 주말 조건부로 사우디 블랙웰 칩 판매를 이어 가겠다는 신호를 보내 수출 정책이 엇갈리고 있다.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/",
+              "date": "2026-12-14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "연구·오픈소스·보안",
+      "articles": [
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "multi",
+          "headline": "Vite 치명 취약점 악용… AI 코딩 에이전트 인증정보 노려",
+          "lead": "웹 개발 도구 Vite 개발 서버의 취약점(CVE-2026-140097, CVSS 9.1)을 이용해 클로드 코드·코덱스 등 AI 코딩 도구의 인증정보를 빼 가는 악성코드가 퍼졌다. 20개국 48개 주소에서 공격이 확인됐고 미국 CISA의 악용 취약점 목록에 올랐다.",
+          "why": "코딩 에이전트의 접속 열쇠는 곧 회사 코드와 클라우드의 열쇠다. 개발 서버를 외부에 열어 둔 곳은 즉시 업데이트와 키 교체가 필요하다.",
+          "sources": [
+            {
+              "name": "The Hacker News",
+              "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+              "date": "2026-12-14"
+            },
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/alerts/vite-cve-2026-140097-exploit-harvests-claude-code-codex-antigravity-and-gemini",
+              "date": "2026-12-14"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [
+    {
+      "category": "정책·규제·소송",
+      "grade": "multi",
+      "headline": "전 국민 AI 비서 '모두의 AI' 15일 정식 출시… SKT·카카오·KT 참여",
+      "lead": "정부가 추진하는 보편적 AI 서비스 '모두의 AI'가 15일 정식으로 문을 연다. SKT·카카오·KT가 서비스 사업자로 나선다.",
+      "why": "통신·플랫폼 3사가 함께 국민 누구나 쓰는 에이전트형 AI를 내놓는 첫 사례다. 같은 날 구글도 개인용 제미나이 에이전트를 한국에 무료로 풀어 국내 AI 비서 시장 경쟁이 한꺼번에 붙는다.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218421",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "인공지능신문",
+          "url": "https://www.aitimes.kr/news/articleView.html?idxno=43214",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218437",
+          "date": "2026-12-14"
+        }
+      ],
+      "body": [
+        "국내 매체 문답 기사는 무료 이용 기간, 공공 API 개방, 사고가 났을 때의 책임 소재를 주요 쟁점으로 짚었다.",
+        "이번 취재에서는 기사 제목만 확인했고 본문을 읽지 못해 무료 기간 길이나 요금 같은 세부 조건은 싣지 않았다."
+      ]
+    },
+    {
+      "category": "모델·제품 출시",
+      "grade": "single",
+      "headline": "구글, 개인용 '제미나이 에이전트' 무료 출시… 한국 등 4개국 먼저",
+      "lead": "구글이 개인 이용자용 제미나이 에이전트를 무료로 내놓고 한국을 포함한 4개국에 먼저 제공한다.",
+      "why": "지난주 기업용 제미나이 에이전트에 이어 개인용까지 한국이 우선 출시국에 들었다. 국내 업체의 개인 비서 서비스와 정면으로 맞붙는다.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "category": "연구·오픈소스·보안",
+      "grade": "single",
+      "headline": "SKT, 초개인화 AI 추천 논문 뉴립스·CIKM에 잇따라 채택",
+      "lead": "SK텔레콤의 초개인화 AI 추천 연구가 국제 학회 뉴립스와 CIKM에 연달아 채택됐다.",
+      "why": "'모두의 AI' 사업자로 나선 SKT가 개인 맞춤 기술력을 학계에서 인정받았다는 점을 내세울 수 있게 됐다.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "text": "마이크로소프트 애저 스토리지가 중국을 뺀 전 지역에서 약 7시간 장애를 겪었다. 내부 호스트 에이전트의 메모리 손상이 원인이었다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "text": "화웨이 부사장이 엔비디아 GPU 없이 2027년 10조 매개변수급 모델을 노린다고 밝혔다. 화웨이 AI 칩 출하량이 100만 개를 넘었다는 보도도 나왔다.",
+      "grade": "multi",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/huawei-vp-china-ai-scale-without-nvidia-gpus-llms-1t-to-10t-parameters-ascend-2027/",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218384",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "text": "백악관이 수출 규정 준수를 조건으로 사우디에 엔비디아 블랙웰 칩 판매를 이어 갈 수 있다는 신호를 보냈다. 승인된 약 3만5000개는 아직 인도되지 않았다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64108244/rubio-stephen-miller-signal-nvidia-chip-sales-to-saudi-arabia-can-continue-but-theres-a-catch",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "text": "미국 카이저 소속 간호사 약 2만5000명이 AI 도입 문제로 21일부터 24시간 파업을 예고했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/12/25000-kaiser-nurses-plan-short-strike-over-ai/",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "text": "미드저니가 이미지 생성 모델 'V9'를 출시했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218389",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "text": "오픈AI가 첫 AI 기기 공개를 내년으로 미뤘다는 보도가 나왔다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218383",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "text": "AI 토큰 소비는 89% 늘었지만 지출은 제자리라는 분석이 나왔다. 값이 내려도 총지출이 늘어난다는 '제번스의 역설'이 흔들린다는 해석이다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218435",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "text": "엔비디아 CUDA-Quantum의 REST 서버에서 클릭 없이 원격 코드 실행이 가능한 취약점(CVE-2026-24224, CVSS 9.8)이 공개됐다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Aviatrix",
+          "url": "https://aviatrix.ai/threat-research-center/threatsday-nvidia-cuda-quantum-rce-cve-2026-24224-linux-backdoor-byovd-2026/",
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "social": [],
+  "editorial": {
+    "title": "막을수록 섞는다",
+    "body": "미국 의회가 대중 칩 수출을 아예 끊자는 법안을 내놓은 날, 딥시크는 미국 칩과 화웨이 칩을 섞어 학습한 모델을 공짜로 풀었다. 규제가 촘촘해질수록 중국 랩은 하드웨어를 가리지 않는 기술을 익히고 있다. 한편 국내에서는 '모두의 AI'와 구글 개인 에이전트가 같은 날 맞붙는다. 기술의 국적보다 누가 이용자의 하루를 먼저 차지하느냐가 승부처가 되고 있다."
+  },
+  "calendar": [
+    {
+      "when": "2026-12-15",
+      "what": "'모두의 AI' 정식 출시(SKT·카카오·KT)",
+      "grade": "multi"
+    },
+    {
+      "when": "2026-12-15",
+      "what": "한컴 '노마디안' 미국 베타 출시",
+      "grade": "single"
+    },
+    {
+      "when": "2026-12-17",
+      "what": "앤트로픽 클로드 듀엣 팀 조직 기능 기본 활성화",
+      "grade": "single"
+    },
+    {
+      "when": "2026-12-21",
+      "what": "카이저 간호사 약 2만5000명 24시간 파업 예정",
+      "grade": "single"
+    },
+    {
+      "when": "2026-12-21",
+      "what": "앤트로픽 나스닥100 지수 편입",
+      "grade": "single"
+    },
+    {
+      "when": "2027-04",
+      "what": "H3C 엔비디아 외상 구매 보증 한도 10억 달러로 축소 적용",
+      "grade": "single"
+    }
+  ],
+  "coverage": "웹 검색 5회, 페이지 읽기 10회 시도(성공 5회: 해외 AI 일간 정리 1곳, 속보 알림 1곳, 국내 AI 매체 목록 1곳, 지난해 자료로 확인된 정리 페이지 2곳). 주요소스와 고정 소스 2곳(테크 뉴스 1면·일간 뉴스레터)은 열지 못했고 개발자 커뮤니티는 읽기 한도로 건너뜀.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지와 고정 소스 2곳(해외 테크 뉴스 1면·일간 뉴스레터)이 나흘째 읽기 도구의 주소 승인 대기 시간 초과로 차단됐습니다. 재시도하지 않았고 last_seen(217)은 그대로입니다. 국내 AI 매체는 검색 결과 링크로 열어 읽었습니다. 대화에 막힌 주소들을 한 번 붙여 주시면 이후 실행에서 열릴 가능성이 있습니다.",
+    "날짜 검색으로 찾은 정리 페이지 2곳은 2025년 12월 자료로 확인돼 쓰지 않았습니다.",
+    "딥시크 모델 페이지는 열람이 막혀 정리 매체 두 곳의 요약에서 일치하는 수치만 썼습니다. 사진(image_page)은 공식 페이지를 직접 확인하지 못해 넣지 않았습니다.",
+    "'모두의 AI'·구글 개인용 제미나이 에이전트·SKT 논문은 국내 매체 기사 제목만 확인했습니다.",
+    "오픈AI 스카이다이브의 속도 수치(17배·26배)는 회사 주장을 전한 단일 매체 기준입니다."
+  ]
+}
