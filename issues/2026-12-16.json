@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-16",
+  "weekday": "수요일",
+  "period": "12/15(화) 아침~12/16(수) 아침 (24시간, 12/14 미보도분 일부 포함)",
+  "tagline": "규정을 지킨 칩마저 멈췄다",
+  "key_points": [
+    "엔비디아가 미국 규정에 맞춘 중국용 AI 칩 4종의 출하를 중단한다고 고객사에 알렸다는 보도가 나왔다. RTX 프로 5500 주문만 350억 달러가 넘었던 것으로 전해졌다.",
+    "클라우드플레어가 CPU 부족을 이유로 고객 전산실에서 돌리는 플랫폼을 내놨다. AI발 부품난이 GPU를 넘어 번지고 있다.",
+    "영국은 AI 중심 10년 계획을 발표했고, 경쟁당국은 왓츠앱의 경쟁 AI를 유지하라고 메타에 잠정 명령했다."
+  ],
+  "top_story": {
+    "category": "정책·규제·소송",
+    "grade": "single",
+    "headline": "엔비디아, 중국용 '규제 준수' AI 칩 4종 출하 중단 통보",
+    "lead": "엔비디아가 미국 수출 규정에 맞춰 만든 중국용 AI 칩 4종의 출하를 멈추겠다고 중국 고객사에 알린 것으로 전해졌다. 미 경제 매체가 15일 소식통을 인용해 보도했다.",
+    "why": "규정을 지킨 제품까지 스스로 거둬들였다면 중국 판매를 최대한 지키던 기존 전략이 뒤집힌 것이다. 중국 빅테크의 화웨이 등 자국 칩 전환이 빨라질 수 있다.",
+    "sources": [
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+        "date": "2026-12-15"
+      },
+      {
+        "name": "AI Weekly",
+        "url": "https://aiweekly.co/pt/alerts",
+        "date": "2026-12-15"
+      }
+    ],
+    "body": [
+      "대상은 L20, RTX 프로 5000, RTX 프로 6000D와 이달 출하 예정이던 RTX 프로 5500이다. 바이트댄스·알리바바·텐센트는 RTX 프로 5500만 300만 장 넘게, 금액으로 350억 달러 이상 주문해 둔 것으로 전해졌다.",
+      "미국 여야가 엔비디아의 중국 사업을 조사하고, 칩 밀수 의혹에 연루된 서버 업체 메가스피드와의 관계를 두고 파문이 이어지는 가운데 나온 결정이다. 앞서 홀리 상원의원은 대중 AI 칩 판매를 전면 금지하는 법안을 냈다.",
+      "보도 원문은 이번 취재에서 열지 못해 정리 매체의 요약을 옮겼다. 출하 중단의 구체적 이유와 재개 여부, 엔비디아의 공식 입장은 확인하지 못했다."
+    ]
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "모델·제품 출시",
+      "articles": [
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "콰이쇼우 '클링 4.5 프리뷰'… 45초 영상 한 번에 생성",
+          "lead": "중국 콰이쇼우의 클링 AI가 글이나 이미지로 최대 45초 영상을 한 번에 만드는 '클링 4.5 프리뷰'를 공개했다. 480p 초안으로 싸게 미리 본 뒤 1080p로 최종 출력하는 방식도 넣었다.",
+          "why": "영상 생성은 여러 번 다시 뽑는 비용이 부담이었다. 긴 길이와 값싼 초안은 실제 제작 과정에 맞춘 변화다.",
+          "sources": [
+            {
+              "name": "TechNode",
+              "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "메타 '뮤즈 엠버 1.1', 클로드 하이쿠 5.5의 5분의 1 값",
+          "lead": "메타의 소형 모델 '뮤즈 엠버 1.1'이 지능 지수 41로 클로드 하이쿠 5.5(37)를 앞섰다는 비교 평가가 나왔다. 가격은 100만 토큰당 입력 0.07달러, 출력 0.35달러로 하이쿠의 약 5분의 1이다.",
+          "why": "대량 반복 작업은 최고 성능보다 단가가 중요하다. 소형 모델 시장의 가격 경쟁이 더 세질 전망이다.",
+          "sources": [
+            {
+              "name": "The New Stack",
+              "url": "https://thenewstack.io/muse-ember-claude-haiku/",
+              "date": "2026-12-15"
+            }
+          ],
+          "chart": {
+            "title": "소형 모델 지능 지수 비교",
+            "unit": "점",
+            "source": "The New Stack(정리 매체 인용)",
+            "bars": [
+              {
+                "label": "뮤즈 엠버 1.1",
+                "value": 41,
+                "highlight": true
+              },
+              {
+                "label": "클로드 하이쿠 5.5",
+                "value": 37
+              }
+            ]
+          }
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "바이트댄스, 3D 자산 생성 모델 'Seed3D 3.0' 공개",
+          "lead": "바이트댄스 시드가 참조 이미지 1~6장으로 3D 자산을 만드는 'Seed3D 3.0'을 내놨다. 4K 형상과 8K 질감을 지원하며, 자체 평가에서 전문 모델러 120명이 경쟁 제품 5종보다 높은 점수를 줬다고 한다.",
+          "why": "게임·영상·로봇 시뮬레이션에 쓰는 3D 자산은 제작비가 크다. 다만 우위 주장은 회사 내부 평가 결과다.",
+          "sources": [
+            {
+              "name": "Unite.AI",
+              "url": "https://www.unite.ai/bytedance-seed-releases-seed3d-3-0-with-component-level-refinement/",
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "빅테크·랩 동향",
+      "articles": [
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "하사비스 \"제미나이 일이 나를 과학에서 멀어지게 했다\"",
+          "lead": "데미스 하사비스가 15일 인터뷰에서 구글 딥마인드 최고경영자에서 물러나 알파벳 수석 과학자 겸 딥마인드 회장으로 옮긴 이유를 설명했다. 제미나이 개발을 총괄하느라 멀어진 과학 연구로 돌아가기 위해서라고 했다.",
+          "why": "제품 경쟁과 기초 연구를 한 사람이 이끌기 어려워졌다는 신호다. 딥마인드의 과학 AI 투자 방향에도 영향을 줄 수 있다.",
+          "sources": [
+            {
+              "name": "Business Today",
+              "url": "https://www.businesstoday.in/technology/news/story/gemini-work-took-me-away-from-science-demis-hassabis-explains-why-he-moved-away-from-google-deepmind-ceo-role-573213-2026-12-15",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "오픈AI \"완전한 재귀적 자기개선은 추구하지 않겠다\"",
+          "lead": "오픈AI가 AI가 사람 없이 스스로를 계속 개선하는 '완전한 재귀적 자기개선'을 추구하지 않겠다는 입장을 14일 밝힌 것으로 전해졌다. 사람이 이해할 수 있는 범위를 지키겠다는 취지다.",
+          "why": "선두 기업이 개발의 한계선을 스스로 언급한 사례다. 어디까지를 '완전한' 자기개선으로 볼지 기준이 관건이다.",
+          "sources": [
+            {
+              "name": "AI/TLDR",
+              "url": "https://ai-tldr.dev/releases/openai-preserving-human-understanding/",
+              "date": "2026-12-14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "산업·투자·인프라",
+      "articles": [
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "클라우드플레어, 자사 플랫폼을 고객 전산실로… '에브리웨어' 발표",
+          "lead": "클라우드플레어가 승인받은 기업과 공공기관이 개발 플랫폼 '워커스' 등을 자체 사설 클라우드나 전산실에서 돌릴 수 있는 '클라우드플레어 에브리웨어'를 발표했다. 배경으로는 CPU 부족을 들었다. 전날에는 미국 AI 기업과 86억 달러가 넘는 7년짜리 CPU 컴퓨팅 계약을 맺은 사실도 전해졌다.",
+          "why": "AI 에이전트가 늘면서 GPU에 이어 CPU까지 모자라는 양상이다. 인프라 투자의 무게가 추론과 실행 환경으로 넓어지고 있다.",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/articles/cloudflare-announces-cloudflare-everywhere-bringing-211700936.html",
+              "date": "2026-12-15"
+            },
+            {
+              "name": "AI/TLDR",
+              "url": "https://ai-tldr.dev/releases/cloudflare-8-6b-ai-company-cpu-deal/",
+              "date": "2026-12-14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "정책·규제·소송",
+      "articles": [
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "영국 버넘 총리, AI 중심 10년 국가 계획 발표",
+          "lead": "버넘 영국 총리가 AI를 한가운데 둔 10년 국가 계획을 내놨다. 스코틀랜드·웨일스·잉글랜드 북동부에 지역 AI 거점을 만들고, 내년 지출 심사에서 자국 칩 산업을 키우겠다고 약속했다.",
+          "why": "각국이 AI를 산업 정책의 중심에 놓는 흐름이다. 실제 예산 규모는 내년 심사에서 드러난다.",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/burnham-puts-ai-at-center-of-his-uk-vision-with-chips-pledge",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "[업데이트] 英 당국, 메타에 '왓츠앱 경쟁 AI 유지' 잠정 명령",
+          "lead": "영국 경쟁시장청(CMA)이 조사가 끝날 때까지 왓츠앱에서 경쟁사 AI 에이전트를 계속 쓸 수 있게 하라고 메타에 잠정 명령했다. 앞서 시작한 경쟁법 위반 조사의 후속 조치다.",
+          "why": "메신저는 AI 비서가 이용자를 만나는 핵심 통로다. 플랫폼 주인이 경쟁 AI를 막을 수 있는지 가르는 선례가 될 수 있다.",
+          "sources": [
+            {
+              "name": "AI/TLDR",
+              "url": "https://ai-tldr.dev/releases/uk-cma-meta-whatsapp-rival-ai-agents-interim-order/",
+              "date": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "칩 밀수 혐의 기소된 중국 기업인, 회사직 사임",
+          "lead": "미국 법무부가 엔비디아 칩 25억 달러어치를 중국으로 빼돌린 혐의로 기소한 중국인 사업가가 장쑤성 전자회사 직책에서 물러났다. 사건에 거론된 메가스피드는 그가 자사에서 일한 적이 없다고 부인했다.",
+          "why": "밀수 사건의 파장이 엔비디아의 중국 사업 전반으로 번지고 있다. 혐의는 아직 재판에서 확정되지 않았다.",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling",
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [
+    {
+      "category": "적용·발전 사례",
+      "grade": "multi",
+      "headline": "[업데이트] '모두의 AI' 세 갈래… 전화는 에이닷올, 카톡은 톡톡박사, TV는 이음큐브",
+      "lead": "15일 출시 일정이 잡힌 전 국민 무료 AI '모두의 AI'는 SK텔레콤 '에이닷올', 카카오 '톡톡박사', KT '이음큐브' 세 서비스로 나뉜다. 누구나 무료로 쓸 수 있다.",
+      "why": "세 회사가 저마다 강한 접점을 앞세웠다. 기능보다 생활 속 자리를 누가 잡느냐의 경쟁이다.",
+      "sources": [
+        {
+          "name": "연합뉴스(한민족센터 게재)",
+          "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1451854",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "바이라인네트워크",
+          "url": "https://byline.network/2026/12/2-504/",
+          "date": "2026-12-02"
+        }
+      ],
+      "body": [
+        "에이닷올은 앱·웹뿐 아니라 전화와 문자로도 쓸 수 있고, AI가 전화 업무를 대신하는 기능을 예고했다. 톡톡박사는 카카오톡에서 캐릭터와 대화하며 각종 신청을 돕는다. 이음큐브는 부동산·쇼핑 등 생활 정보를 다루며 TV에서도 쓸 수 있다.",
+        "정부의 목표는 질문에 답하는 수준을 넘어 공공·민간 서비스와 연결해 예약과 결제까지 맡기는 것이다. 출시 당일 이용자 수나 접속 상황은 이번 취재에서 확인하지 못했다."
+      ]
+    },
+    {
+      "category": "연구·오픈소스·보안",
+      "grade": "single",
+      "headline": "KAIST, 시연 10개로 새 작업 익히는 로봇 모델 'TAM'",
+      "lead": "KAIST 연구진이 3차원 점 추적 기술을 로봇 행동 정책으로 바꾼 '트랙 액션 모델(TAM)'을 공개했다. 합성 시연 4만 개로 학습한 뒤 실제 시연 10개만으로 새 작업을 익힌다.",
+      "why": "로봇 학습의 병목은 값비싼 실제 시연 자료다. 연구진은 추가 학습 없는 실환경 시험에서도 비교 모델 두 종을 앞섰다고 밝혔다.",
+      "sources": [
+        {
+          "name": "Hugging Face 논문 페이지",
+          "url": "https://huggingface.co/papers/2612.22942",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "text": "프랑스 경쟁당국이 광고 검증 업체에 불공정한 조건을 강요했다며 메타에 과징금 2억7500만 유로를 물렸다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "EU 회원국들이 기술위원회에서 테슬라 보조운전 시스템을 승인했다. 네덜란드 당국이 EU 전역에 통하는 형식승인을 내줄 수 있게 됐다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "미국의 'MATCH 법안'이 대중 칩 규제에 동참하지 않는 네덜란드와 일본에 불이익을 줄 수 있다는 분석이 나왔다. 중국은 희토류 통제 등으로 맞설 태세다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "CEPA",
+          "url": "https://cepa.org/article/lighting-the-match-us-export-controls-squeeze-allies/",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "아토미코·EQT 등 유럽 투자사들이 42개 협회를 아우르는 로비 단체 '스타트업스 포 유럽'을 브뤼셀에 세웠다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/tech-vcs-create-lobby-firm-to-bolster-startups-influence-in-eu",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "오픈AI가 플러스·프로·비즈니스 요금제에서 챗GPT의 '채팅'과 '워크'를 한 공간으로 합쳤다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI/TLDR",
+          "url": "https://ai-tldr.dev/releases/openai-chatgpt-combined-chat-work/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "text": "앤트로픽 '클로드 플러그인 API'가 베타를 마쳤다. 개발자는 이제 베타용 헤더를 붙이지 않아도 된다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI/TLDR",
+          "url": "https://ai-tldr.dev/releases/anthropic-plugins-api-out-of-beta/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "text": "깃허브가 2027년 2월 28일부터 2단계 인증을 건너뛰는 토큰으로 npm 패키지를 직접 배포하는 방식을 막는다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI/TLDR",
+          "url": "https://ai-tldr.dev/releases/github-npm-ending-bypass-2fa-direct-publishing/",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "text": "맥북의 움직임 감지 센서만으로 사용자가 입력하는 내용을 알아낼 수 있음을 보인 실험 도구 'keytremor'가 공개됐다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI/TLDR",
+          "url": "https://ai-tldr.dev/releases/keytremor-macbook-motion-sensor-keylogger/",
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  ],
+  "social": [],
+  "editorial": {
+    "title": "선을 지켜도 불안한 시장",
+    "body": "엔비디아가 규정에 맞춰 설계한 칩까지 멈췄다는 보도는 수출 규제의 불확실성이 법 조문보다 커졌음을 보여 준다. 오늘 합법인 제품이 내일도 합법일지 알 수 없다면 파는 쪽도 사는 쪽도 계획을 세우기 어렵다. 중국 고객이 자국 칩으로 옮겨 갈 이유는 하나 더 늘었다. 국내 메모리·서버 업계도 중국 수요의 방향을 다시 살필 때다."
+  },
+  "calendar": [
+    {
+      "when": "2026-12-17",
+      "what": "앤트로픽 클로드 듀엣 팀 조직 기능 기본 활성화",
+      "grade": "single"
+    },
+    {
+      "when": "2026-12-21",
+      "what": "앤트로픽 나스닥100 지수 편입",
+      "grade": "single"
+    },
+    {
+      "when": "2026-12-21",
+      "what": "카이저 간호사 약 2만5000명 24시간 파업 예정",
+      "grade": "single"
+    },
+    {
+      "when": "2027-02-28",
+      "what": "npm, 2단계 인증 우회 토큰의 직접 배포 중단",
+      "grade": "single"
+    }
+  ],
+  "coverage": "웹 검색 8회, 페이지 읽기 10회 시도(성공 6회: 해외 테크 뉴스 1면 1회, 해외 AI 속보 정리 2회, AI 출시 기록 1회, 국내 매체 2회). 주요소스와 일간 뉴스레터, 국내 AI 매체 목록, 1면 톱 보도 원문은 열지 못했고 개발자 커뮤니티는 읽기 한도로 건너뜀.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지가 닷새째 읽기 도구의 주소 승인 대기 시간 초과로 막혔습니다. 새 항목 유무를 확인하지 못했으며 last_seen(217)은 그대로입니다. 일간 뉴스레터와 국내 AI 매체 목록도 같은 이유로 열지 못했습니다.",
+    "1면 톱을 비롯한 대부분의 기사는 원 보도를 직접 열지 못하고 정리 매체의 요약으로 작성했습니다. 엔비디아 건은 익명 소식통을 인용한 보도 한 곳이 근거여서 '단일 출처'로 표시했습니다.",
+    "정리 페이지 저장본이 한국 시간 15일 밤 10시쯤 것이어서 그 뒤 나온 소식은 빠졌을 수 있습니다.",
+    "어제 1면의 딥시크 V4.1-Flash 매개변수 수는 출처마다 다릅니다. 어제 7630억 개로 적었으나 5500억 개로 전한 정리 글도 있어, 공식 문서로 확인하지 못한 수치로 봐 주십시오.",
+    "'모두의 AI'는 출시 전 기사로 작성해 15일 당일 실제 개통 상황은 반영하지 못했습니다. 사진은 공식 페이지를 확인하지 못해 넣지 않았습니다."
+  ]
+}
