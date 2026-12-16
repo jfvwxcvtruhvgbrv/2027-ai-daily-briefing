@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-17",
+  "weekday": "목요일",
+  "period": "12/16(수) 아침~12/17(목) 아침 (24시간, 12/15 미보도분 포함)",
+  "tagline": "칩 제국의 주가가 반 토막 났다",
+  "key_points": [
+    "엔비디아 주가가 120달러 아래로 내려가며 10월 최고가 대비 약 50% 하락했다. 줄어든 시가총액은 약 2조9000억 달러로 전해졌다.",
+    "칩 수출 규제의 여파로 오라클이 고객 선급금 133억 달러를 돌려준다. 중국 매체는 트럼프 대통령이 칩 수출 확대 의사를 밝혔다고 전했다.",
+    "정부가 내년 국산 AI 반도체에 4256억 원을 투입한다고 발표했다."
+  ],
+  "top_story": {
+    "category": "산업·투자·인프라",
+    "grade": "single",
+    "headline": "엔비디아 주가 120달러 붕괴… 10월 고점 대비 반 토막",
+    "lead": "엔비디아 주가가 15일(현지시간) 120달러 아래로 떨어졌다. 지난해 5월 이후 가장 낮은 수준이며, 10월 6일 최고가와 비교하면 약 50% 하락했다. 사라진 시가총액은 약 2조9000억 달러로 전해졌다.",
+    "why": "AI 투자 붐을 대표하던 종목이 두 달여 만에 절반이 됐다. 엔비디아 칩을 중심으로 짜인 데이터센터 투자와 자금 조달 계획에도 부담이 될 수 있다.",
+    "sources": [
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html",
+        "date": "2026-12-15"
+      },
+      {
+        "name": "AI Weekly",
+        "url": "https://aiweekly.co/es/alerts",
+        "date": "2026-12-16"
+      }
+    ],
+    "body": [
+      "같은 날 엔비디아가 미국 규정에 맞춘 중국용 칩 4종의 출하를 멈추기로 했다는 보도가 나왔다. 미국 의회의 조사와 대중 판매 금지 법안도 이어지고 있다.",
+      "수출 규제의 여파는 고객사로도 번졌다. 오라클은 계약 취소로 고객 선급금 133억 달러를 돌려주게 됐다고 공시했다. 반면 중국 관영 매체는 트럼프 대통령이 시진핑 주석에게 칩 수출 확대 의사를 밝혔다고 전했다.",
+      "보도 원문은 열지 못해 정리 매체의 요약을 옮겼다. 정확한 종가와 하락 요인별 영향, 엔비디아의 입장은 확인하지 못했다."
+    ]
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "모델·제품 출시",
+      "articles": [
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "알리바바 '해피오이스터 1.5'… 소리까지 실시간으로 만드는 월드 모델",
+          "lead": "알리바바가 720p 영상과 그에 맞는 소리를 실시간으로 생성하는 월드 모델 '해피오이스터 1.5'를 15일 공개했다.",
+          "why": "월드 모델은 게임과 로봇 훈련용 가상 환경의 기반 기술로 꼽힌다. 중국 기업도 실시간 생성 경쟁에 속도를 내고 있다.",
+          "sources": [
+            {
+              "name": "TechNode",
+              "url": "https://technode.com/2026/12/16/alibabas-latest-ai-release-adds-to-the-global-race-for-world-models/",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "엔비디아, 빠른 판단용 공개 모델 '네모트론 3.5 디시전'",
+          "lead": "엔비디아가 매개변수 85억 개의 공개 모델 '네모트론 3.5 디시전'을 내놨다. 응답 지연 중앙값은 약 18밀리초로 전해졌다.",
+          "why": "모든 일을 큰 모델에 맡기면 느리고 비싸다. 짧은 판단을 작은 모델에 나눠 맡기는 구성이 늘 수 있다.",
+          "sources": [
+            {
+              "name": "The New Stack",
+              "url": "https://thenewstack.io/nvidia-nemotron-decision-model/",
+              "date": "2026-12-16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI 에이전트",
+      "articles": [
+        {
+          "category": "AI 에이전트",
+          "grade": "single",
+          "headline": "앤트로픽 사내 에이전트 4만3000개… 직원은 5300명",
+          "lead": "앤트로픽이 지난 10월 사내에서 클로드 에이전트 약 4만3000개가 돌아갔다는 보고서를 냈다. 같은 자료의 직원 수는 5300명으로, 한 사람당 8개꼴이다.",
+          "why": "AI 기업 스스로가 에이전트 중심 조직의 실험장이 되고 있다. 에이전트를 세는 기준은 확인하지 못해 다른 회사와 바로 비교하기는 어렵다.",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/institute/scaling-agents",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "category": "AI 에이전트",
+          "grade": "single",
+          "headline": "오픈AI \"선도 기업의 1인당 AI 출력량, 일반 기업의 8.1배\"",
+          "lead": "오픈AI가 기업 이용 보고서에서 선도 기업의 사용자당 출력 토큰이 일반적인 챗GPT 엔터프라이즈 고객의 8.1배라고 밝혔다. 5월에는 4.9배였다.",
+          "why": "도입 여부보다 얼마나 깊이 쓰느냐에서 격차가 벌어지고 있다. 다만 토큰 사용량이 곧 생산성을 뜻하지는 않는다.",
+          "sources": [
+            {
+              "name": "Gazewire",
+              "url": "https://gazewire.com/technology-innovation/ai-and-automation/openai-data-shows-enterprise-ai-gap-widening-as-agents-go-mainstream",
+              "date": "2026-12-16"
+            }
+          ],
+          "chart": {
+            "title": "선도 기업의 사용자당 출력 토큰(일반 기업 대비)",
+            "unit": "배",
+            "source": "오픈AI 보고서(Gazewire 인용)",
+            "bars": [
+              {
+                "label": "2026년 5월",
+                "value": 4.9
+              },
+              {
+                "label": "2026년 12월 발표",
+                "value": 8.1,
+                "highlight": true
+              }
+            ]
+          }
+        },
+        {
+          "category": "AI 에이전트",
+          "grade": "single",
+          "headline": "[업데이트] 메타 AI 에이전트 '뮤즈', 윈도 앱과 인도로 확장",
+          "lead": "메타가 개인 AI 에이전트 '뮤즈'의 윈도용 앱을 15일 내놨다. 이용자가 원하면 PC 조작도 맡길 수 있다. 같은 날 인도에서도 왓츠앱과 연동되는 아이폰용 서비스를 시작했으며, 무료와 유료 요금제를 함께 운영한다.",
+          "why": "한국 출시에 이어 이용 기기와 지역을 빠르게 넓히고 있다. 오픈AI·구글과의 컴퓨터 조작 에이전트 경쟁도 치열해졌다.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+              "date": "2026-12-15"
+            },
+            {
+              "name": "Online Tech Tips",
+              "url": "https://www.online-tech-tips.com/meta-muse-ai-agent-windows-app-x64-arm64/",
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "산업·투자·인프라",
+      "articles": [
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "오라클, 고객 선급금 133억 달러 환불… 칩 수출 규제로 계약 취소",
+          "lead": "오라클이 고객에게서 미리 받은 133억 달러를 돌려주게 됐다고 밝혔다. 미국의 AI 칩 수출 규제로 계약이 취소된 데 따른 것이다.",
+          "why": "규제 비용이 칩 제조사를 넘어 클라우드 업체의 현금 흐름으로 번진 사례다.",
+          "sources": [
+            {
+              "name": "The Defiant(FT 인용)",
+              "url": "https://thedefiant.io/frontier/ai/oracle-to-refund-13-3b-after-us-ai-chip-curbs",
+              "date": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "ST마이크로, AWS와 수십억 달러대 레이저 공급 계약",
+          "lead": "ST마이크로일렉트로닉스가 아마존웹서비스(AWS)에 레이저를 여러 해 공급하는 수십억 달러 규모 계약을 맺었다. AWS에는 ST 주식을 최대 1360만 주까지 살 수 있는 권리도 준다.",
+          "why": "대형 클라우드 업체가 부품사 지분 참여 권리까지 확보하며 공급망을 묶어 두고 있다.",
+          "sources": [
+            {
+              "name": "CryptoBriefing",
+              "url": "https://cryptobriefing.com/aws-stmicroelectronics-laser-supply-deal/",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "AI 속 들여다보는 굿파이어, 2억 달러 유치",
+          "lead": "AI 해석 연구 기업 굿파이어가 투자 후 기업가치 21억 달러로 2억 달러를 유치했다. 알리바바의 큐웬 모델을 역으로 분석해 작동 원리를 밝히는 데 나선다.",
+          "why": "AI가 왜 그런 답을 내는지 설명하는 기술에도 큰돈이 붙기 시작했다.",
+          "sources": [
+            {
+              "name": "Semafor",
+              "url": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai",
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "정책·보안",
+      "articles": [
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "中 매체 \"트럼프, 시진핑에 칩 수출 확대 의사 밝혀\"",
+          "lead": "도널드 트럼프 미국 대통령이 G20 만찬에서 시진핑 중국 국가주석에게 중국에 칩을 더 수출할 뜻이 있다고 말했다고 중국 관영 매체가 전했다.",
+          "why": "미 의회의 규제 강화 움직임과 방향이 엇갈린다. 중국 측 발표에 근거한 내용이어서 실제 정책으로 이어질지는 지켜봐야 한다.",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner",
+              "date": "2026-12-16"
+            }
+          ]
+        },
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "올스테이트 \"전산 장애, AI 활용한 사이버 공격 탓\"",
+          "lead": "미국 보험사 올스테이트가 대규모 전산 장애의 원인이 AI를 이용한 사이버 공격이었다고 공시했다. 공격은 11월 18일부터 이어진 것으로 알려졌다.",
+          "why": "AI를 쓴 공격이 대기업 공시에 장애 원인으로 적혔다. 다른 보험사들도 비슷한 공격을 받았다는 보도가 있어 업계 전반의 점검이 필요하다.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+              "date": "2026-12-15"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [
+    {
+      "category": "정책·규제·소송",
+      "grade": "single",
+      "headline": "정부, 내년 국산 AI 반도체에 4256억 원 투입",
+      "lead": "과학기술정보통신부가 2027년 국산 AI 반도체 육성에 4256억 원을 투입하는 계획을 16일 발표했다. 미화로는 약 2억9000만 달러다.",
+      "why": "엔비디아 칩의 공급과 규제가 함께 흔들리는 시점이다. 국내 AI 반도체 기업이 실제 사용처를 확보하는 계기가 될지 주목된다.",
+      "sources": [
+        {
+          "name": "서울경제(영문판)",
+          "url": "https://en.sedaily.com/business/2026/12/16/korea-to-invest-4256-billion-won-in-ai-chips-next-year",
+          "date": "2026-12-16"
+        }
+      ],
+      "body": [
+        "이번 취재에서는 총액과 발표 주체까지만 확인했다. 세부 사업별 배분과 지원 대상 기업, 올해 대비 증감은 원문을 열지 못해 싣지 않았다."
+      ]
+    },
+    {
+      "category": "적용·발전 사례",
+      "grade": "multi",
+      "headline": "[업데이트] '모두의 AI' 15일 오전 10시 서비스 개시",
+      "lead": "전 국민 무료 AI '모두의 AI'가 15일 오전 10시 문을 열었다. SK텔레콤·카카오·KT가 각각 운영하며, 안부 전화부터 KTX 결제까지 생활 속 일을 맡길 수 있다고 소개됐다.",
+      "why": "답변을 넘어 결제까지 AI가 처리하는 서비스가 대중에게 열렸다. 앞으로는 이용자가 꾸준히 쓰는지가 관건이다.",
+      "sources": [
+        {
+          "name": "머니투데이",
+          "url": "https://www.mt.co.kr/tech/2026/12/15/2026121413582887985",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "한민족센터",
+          "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1453847",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "text": "앤트로픽·오픈AI·메타가 외국인 남성을 우크라이나 전쟁에 끌어들이려 AI를 쓴 러시아 업체의 모집 조직을 함께 차단했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/15/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say-a812536",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "올해 1~10월 미국의 AI 서버 관련 칩 수출 가운데 말레이시아가 16.2%를 차지했다는 집계가 나왔다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/malaysia-tops-us-exports-of-computer-equipment-linked-to-nvidia-ai-chips",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "text": "미 하원 중국특위가 청문회에서 틱톡 미국 법인을 상대로 바이트댄스가 알고리즘과 광고, 쇼핑을 통제하는지 따졌다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/lawmakers-challenge-tiktok-us-on-bytedance-relationship",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "어질리티 로보틱스가 새 인간형 로봇 '디짓 5'를 CES 2027에서 선보인다. 여러 해에 걸친 주문이 3억 달러를 넘는다고 밝혔다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421416/0/en/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027.html",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "텐센트가 코딩 도구 '코드버디'의 이름을 '워크버디 코드'로 바꾸고 보안 격리 공간과 브라우저 조작을 넣은 5.0판을 냈다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Pandaily",
+          "url": "https://pandaily.com/tencent-workbuddy-code-5-0-security-sandbox-goal-mode-browser-use",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "text": "매니페스트가 AI 에이전트 평가 도구 '하버'를 키우기 위해 초기 투자 6000만 달러를 유치했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "CryptoBriefing",
+          "url": "https://cryptobriefing.com/manifest-60m-seed-harbor-hub-ai-evaluation/",
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  ],
+  "social": [],
+  "editorial": {
+    "title": "한 회사에 기댄 시장의 값",
+    "body": "엔비디아의 주가 하락과 오라클의 환불은 AI 산업이 한 회사의 칩과 한 나라의 규제에 얼마나 기대고 있는지 보여 준다. 정상 간 대화에서 유화적인 말이 나왔다는 보도만으로 계약이 되살아나지는 않는다. 정부의 국산 AI 반도체 투자는 시기상 의미가 있다. 성패는 예산 규모보다 실제로 써 줄 고객을 얼마나 확보하느냐에 달렸다."
+  },
+  "calendar": [
+    {
+      "when": "2026-12-17",
+      "what": "앤트로픽 클로드 듀엣 팀 조직 기능 기본 활성화",
+      "grade": "single"
+    },
+    {
+      "when": "2026-12-21",
+      "what": "앤트로픽 나스닥100 지수 편입",
+      "grade": "single"
+    },
+    {
+      "when": "2027-01",
+      "what": "CES 2027, 어질리티 로보틱스 '디짓 5' 공개 예정",
+      "grade": "single"
+    },
+    {
+      "when": "2027-02-28",
+      "what": "npm, 2단계 인증 우회 토큰의 직접 배포 중단",
+      "grade": "single"
+    }
+  ],
+  "coverage": "웹 검색 8회, 페이지 읽기 10회 시도(성공 2회: 해외 AI 속보 정리 1회, 국내 매체 1회). 주요소스와 고정 뉴스 페이지 4곳, 기사 원문 3건은 열지 못함.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지가 엿새째 읽기 도구의 주소 승인 대기 시간 초과로 막혔습니다. 새 항목 유무를 확인하지 못했으며 last_seen(217)은 그대로입니다. 고정 뉴스 페이지 4곳도 같은 이유로 열지 못했습니다.",
+    "해외 기사와 국산 AI 반도체 기사는 원 보도를 직접 열지 못하고 정리 매체 한 곳의 요약으로 작성했습니다. 출처 링크는 그 요약이 가리킨 원 보도이며, 수치는 원문과 대조하지 못했습니다.",
+    "'모두의 AI' 기사는 검색 결과에 나온 기사 제목만으로 작성했습니다. 이용자 수와 접속 상황은 확인하지 못했습니다.",
+    "정리 페이지 저장본이 한국 시간 16일 저녁 7시쯤 것이어서 그 뒤 나온 소식은 빠졌을 수 있습니다. 앤트로픽 보고서와 네모트론 모델의 출처 날짜는 정리 페이지의 경과 시간으로 추정했습니다.",
+    "국내 매체 목록에서 본 해외 소식 10건은 게재 날짜를 확인할 수 없어 싣지 않았습니다. 사진은 공식 페이지를 확인하지 못해 넣지 않았습니다."
+  ]
+}
