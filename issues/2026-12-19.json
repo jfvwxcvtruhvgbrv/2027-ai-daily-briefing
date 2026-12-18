@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-19",
+  "weekday": "토요일",
+  "period": "12/18(금) 아침~12/19(토) 아침 (24시간)",
+  "tagline": "미스트랄과 엔비디아, 함께 만든 오픈 모델을 내놓다",
+  "key_points": [
+    "미스트랄이 엔비디아와 공동 개발한 오픈 웨이트 모델 '미스트랄 5 나노·플래시'를 프리뷰로 공개했다. 플래시의 출력 가격은 100만 토큰당 0.60달러다.",
+    "싱킹머신스가 듣고 말하면서 뒤에서 검색·도구 작업을 함께 돌리는 실시간 모델 '잉클링 인터랙션'을 미국 이용자에게 무료로 열었다.",
+    "美 상원 은행위원회가 엔비디아 이사회 의장에게 칩 밀수 의혹 증언을 압박했다. 국내에서는 국산 NPU를 쓴 AI CCTV 약 1만7600대가 재난 감시에 투입됐다."
+  ],
+  "top_story": {
+    "category": "모델·제품 출시",
+    "grade": "primary",
+    "headline": "미스트랄·엔비디아 공동 개발 '미스트랄 5 나노·플래시' 공개",
+    "lead": "프랑스 미스트랄이 엔비디아와 함께 만든 오픈 웨이트 모델 '미스트랄 5 나노'와 '미스트랄 5 플래시'를 17일(현지시간) 프리뷰로 내놨다. 두 모델 모두 필요한 전문가만 골라 쓰는 혼합전문가(MoE) 구조다.",
+    "why": "유럽 대표 AI 기업과 칩 1위 기업이 사전학습 단계부터 손을 잡았다. 저렴한 가격의 오픈 모델로 중국산 오픈 모델과 정면으로 맞서겠다는 신호다.",
+    "sources": [
+      {"name": "Mistral AI(공식 발표)", "url": "https://mistral.ai/news/mistral-5/", "date": "2026-12-17"}
+    ],
+    "body": [
+      "나노는 전체 950억 개 파라미터 가운데 70억 개만 한 번에 쓰고, 플래시는 4220억 개 중 240억 개를 쓴다. 사전학습은 미스트랄과 엔비디아 네모트론 팀이 함께 했고, 사후학습은 미스트랄이 맡았다. 미스트랄은 이번 계열이 엔비디아와의 첫 결과물이며 앞으로 넓혀 가겠다고 밝혔다.",
+      "회사 발표에 따르면 플래시는 실제 코드 수정 요청 기반 자체 평가에서 77%를 기록해 전작 '미스트랄 라지 4'(60%)를 앞섰다. 외부 평가사 아티피셜 애널리시스의 지능 지수는 플래시 40.4, 나노 35.6이다. 다만 프런트엔드 자체 평가에서는 클로드 오퍼스 5.5(88.7%)에 못 미쳤다.",
+      "프리뷰 가격은 100만 토큰당 플래시가 입력 0.21달러·출력 0.60달러, 나노는 그 절반이다. 미스트랄 API와 오픈라우터에서 쓸 수 있다. 새 라이선스는 대형 호스팅 업체나 대기업이 큰 수익을 낼 때를 빼면 무료 사용을 허용한다."
+    ],
+    "image_page": "https://mistral.ai/news/mistral-5/",
+    "image_caption": "미스트랄 5 발표 페이지 대표 이미지 (출처: Mistral AI)",
+    "chart": {
+      "title": "프런트엔드 개발 자체 평가 점수",
+      "unit": "%",
+      "source": "Mistral AI 발표(회사 자체 벤치마크)",
+      "bars": [
+        {"label": "클로드 오퍼스 5.5", "value": 88.7},
+        {"label": "미스트랄 5 플래시", "value": 74.6, "highlight": true},
+        {"label": "미스트랄 5 나노", "value": 68.8, "highlight": true}
+      ]
+    }
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "모델·제품 출시",
+      "articles": [
+        {
+          "category": "모델·제품 출시",
+          "grade": "primary",
+          "headline": "싱킹머신스 '잉클링 인터랙션'… 말하면서 뒤에선 검색까지",
+          "lead": "미라 무라티의 싱킹머신스가 음성·영상·화면을 실시간으로 다루는 모델 '잉클링 인터랙션'을 17일 공개했다. 대화를 이어 가는 동안 별도 갈래로 검색과 도구 호출을 함께 처리한다. 첫 음성 응답까지 평균 약 0.55초가 걸린다.",
+          "why": "음성 비서가 '듣기→생각→말하기'를 차례로 하던 방식에서 벗어나 동시에 일하는 쪽으로 옮겨 가고 있다. 미국 18세 이상은 플레이그라운드에서 무료로 써 볼 수 있고, API는 일부 협력사에만 열렸다.",
+          "sources": [
+            {"name": "Thinking Machines(공식 발표)", "url": "https://thinkingmachines.ai/news/inkling-interaction/", "date": "2026-12-17"}
+          ],
+          "image_page": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "image_caption": "잉클링 인터랙션 발표 페이지 대표 이미지 (출처: Thinking Machines)"
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "primary",
+          "headline": "퍼플렉시티, 개발자용 코딩 에이전트 '퍼플렉시티 포 엔지니어링'",
+          "lead": "검색 AI 기업 퍼플렉시티가 코딩 에이전트 '퍼플렉시티 포 엔지니어링'을 내놨다. 개인 PC와 원격 서버, 클라우드 어디서든 돌아간다.",
+          "why": "검색에서 출발한 회사까지 코딩 에이전트 시장에 들어왔다. 이미 붐비는 시장이라 차별점이 관건이다.",
+          "sources": [
+            {"name": "Perplexity(공식 블로그)", "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering", "date": "2026-12-18"}
+          ]
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "primary",
+          "headline": "메타 '뮤즈 리얼타임 보이스'… 대화는 계속, 일은 다른 에이전트가",
+          "lead": "메타가 음성 에이전트용 모델 '뮤즈 리얼타임 보이스'를 공개했다. 이용자와 음성 대화를 이어 가는 동안 뒤쪽 작업은 다른 에이전트에 맡기는 방식이다.",
+          "why": "같은 날 싱킹머신스도 비슷한 구조를 내놨다. 실시간 음성과 백그라운드 작업을 나누는 설계가 업계 공통 방향으로 굳어지는 모습이다.",
+          "sources": [
+            {"name": "Meta(공식 연구 블로그)", "url": "https://research.meta.ai/blog/muse-realtime-voice", "date": "2026-12-18"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI 에이전트",
+      "articles": [
+        {
+          "category": "AI 에이전트",
+          "grade": "primary",
+          "headline": "코딩 에이전트 데빈, '제미나이 4 네온' 도입… \"완료율·만족도 개선\"",
+          "lead": "코그니션의 코딩 에이전트 데빈이 구글 '제미나이 4 네온'을 들여와 클로드 오퍼스 5.5와 비교한 결과를 공개했다. 작업 완료율과 이용자 만족도가 나아졌다는 내용이다.",
+          "why": "코딩 에이전트 업체들이 한 회사 모델에 묶이지 않고 작업별로 모델을 바꿔 끼우고 있다. 다만 회사가 직접 낸 비교라 외부 검증이 필요하다.",
+          "sources": [
+            {"name": "Devin(공식 블로그)", "url": "https://devin.ai/blog/neon-vs-opus", "date": "2026-12-18"}
+          ]
+        },
+        {
+          "category": "AI 에이전트",
+          "grade": "primary",
+          "headline": "클로드 데스크톱 앱, 어느 앱에서나 말로 받아쓰는 '퀵 라이트' 베타",
+          "lead": "앤트로픽이 클로드 데스크톱 앱에 음성 받아쓰기 기능 '퀵 라이트'를 베타로 추가했다. 거의 모든 앱의 입력 칸에 말로 글을 넣을 수 있다.",
+          "why": "AI 비서가 자기 창 밖으로 나와 컴퓨터 전체의 입력 수단이 되려 한다. 운영체제 기본 받아쓰기와의 경쟁이 불가피하다.",
+          "sources": [
+            {"name": "Anthropic(공식 안내)", "url": "https://claude.com/resources/articles/talk-instead-of-type", "date": "2026-12-18"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "연구·오픈소스·보안",
+      "articles": [
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "primary",
+          "headline": "앤트로픽 '클로드 컨젝처스'… AI가 찾은 생물학 후보 발견 수백 건 공개",
+          "lead": "앤트로픽이 클로드 에이전트가 공개 유전체 데이터를 분석해 내놓은 생물학 후보 발견을 모은 공개 목록 '클로드 컨젝처스'를 17일 공개했다. 수만 건 가운데 수백 건을 골라 실었고, 최대 1억 달러 규모의 연구비 프로그램을 함께 운영한다.",
+          "why": "AI가 실험 전 단계의 '유망한 추측'을 대량으로 만들고 사람 과학자가 검증을 고르는 분업 모델이다. 회사도 일부는 틀리거나 이미 알려진 내용일 수 있다고 밝혔고, 실험으로 확인된 것은 아직 없다.",
+          "sources": [
+            {"name": "Anthropic(공식 발표)", "url": "https://www.anthropic.com/conjectures", "date": "2026-12-17"}
+          ],
+          "body": [
+            "항목은 세균과 바이러스부터 식물·동물까지 넓게 걸쳐 있다. 회사 실험실은 네 건에 대해 예비 증거를 얻어 프리프린트로 냈다. 동료 심사는 거치지 않았다. 연구비는 항목당 12만 달러에 클로드 크레딧 10만 달러를 더해 학술·비영리 기관에 주며, 6개월 안에 실패 결과까지 공개해야 한다. 심사는 1월 첫 주에 시작한다."
+          ],
+          "image_page": "https://www.anthropic.com/conjectures",
+          "image_caption": "클로드 컨젝처스 공개 페이지 대표 이미지 (출처: Anthropic)"
+        }
+      ]
+    },
+    {
+      "name": "정책·규제·소송",
+      "articles": [
+        {
+          "category": "정책·규제·소송",
+          "grade": "multi",
+          "headline": "[업데이트] 美 상원 은행위, 엔비디아 이사회 의장에 \"안 나오면 강제 소환\"",
+          "lead": "미국 상원 은행위원회 팀 스콧 위원장과 엘리자베스 워런 간사가 엔비디아 하비 존스 이사회 의장과 법률 총괄에게 칩 밀수 의혹 증언을 요구했다. 자발적으로 나오지 않으면 표결로 출석을 강제하겠다고 했다. 같은 날 청문회에 나온 하워드 루트닉 상무장관은 칩 위치 확인 소프트웨어 탑재 등 중국 유입을 막는 규정이 몇 주 안에 나온다고 말했다.",
+          "why": "칩 밀수 문제가 회사 경영진을 넘어 이사회 책임 문제로 번졌다. 위치 확인 의무화가 시행되면 수출 칩의 설계와 판매 절차 모두에 비용이 붙는다.",
+          "sources": [
+            {"name": "Decrypt", "url": "https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china", "date": "2026-12-17"},
+            {"name": "Reuters", "url": "https://www.reuters.com/world/lutnick-says-chip-tracking-requirement-works-2026-12-17/", "date": "2026-12-17"},
+            {"name": "Washington Post", "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-defend-role-nvidia-scandal/", "date": "2026-12-17"}
+          ]
+        },
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "美 하원 민주당 'AI 권리장전'… 안전성 검사 의무화·토큰 수수료",
+          "lead": "미국 하원 민주당이 'AI 권리장전' 법안을 공개했다. AI 모델의 안전성 검사를 의무로 하고, 토큰 사용에 수수료를 매기는 내용이 담겼다.",
+          "why": "법안 통과 여부와 별개로 민주당이 그리는 AI 규제의 방향을 보여 주는 문서다. 토큰 단위 과금은 업계 반발이 클 대목이다.",
+          "sources": [
+            {"name": "AI타임스", "url": "https://www.aitimes.com/news/articleView.html?idxno=218580", "date": "2026-12-17"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "빅테크·랩 동향",
+      "articles": [
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "메타, 내년부터 직원별 'AI 토큰 예산제'",
+          "lead": "AI 활용도를 인사 평가에 반영해 온 메타가 내년부터 직원마다 AI 토큰 사용 한도를 정하는 예산제를 도입한다.",
+          "why": "'많이 쓸수록 좋다'던 사내 AI 사용이 비용 관리 대상으로 바뀌고 있다. 추론 비용이 커진 다른 대기업도 비슷한 제도를 검토할 수 있다.",
+          "sources": [
+            {"name": "AI타임스", "url": "https://www.aitimes.com/news/articleView.html?idxno=218568", "date": "2026-12-17"}
+          ]
+        },
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발… 로봇·공장 설비까지",
+          "lead": "앤트로픽과 Arm이 AI 모델과 하드웨어 기기를 잇는 표준을 함께 만든다. 적용 범위는 로봇과 공장 설비로 넓힐 계획이다.",
+          "why": "AI가 화면 속 소프트웨어를 넘어 실물 기기를 다루려면 공통 연결 규칙이 필요하다. 칩 설계 생태계를 쥔 Arm이 참여해 확산 속도가 관심이다.",
+          "sources": [
+            {"name": "AI타임스", "url": "https://www.aitimes.com/news/articleView.html?idxno=218571", "date": "2026-12-17"}
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [
+    {
+      "category": "적용·발전 사례",
+      "grade": "single",
+      "headline": "국산 NPU 단 AI CCTV 1만7600대, 산불·산단·도로 감시 투입",
+      "lead": "과학기술정보통신부와 한국지능정보사회진흥원(NIA)이 국산 신경망처리장치(NPU)로 돌아가는 AI 영상 관제를 경상남도·울산·한국도로공사의 CCTV 약 1만7600대에 적용했다. 17일 성과 보고회를 열었다.",
+      "why": "국산 AI 칩이 시험 단계를 넘어 공공 관제 현장에서 대규모로 쓰인 사례다. 정부가 내년 국산 AI 반도체 예산을 늘린 가운데 실사용처 확보의 본보기가 될 수 있다.",
+      "sources": [
+        {"name": "AI타임스", "url": "https://www.aitimes.com/news/articleView.html?idxno=218576", "date": "2026-12-17"}
+      ],
+      "body": [
+        "리벨리온·딥엑스·모빌린트의 NPU 서버와 영상 분석 AI가 각 관제센터에 들어갔다. 경남은 산림 지역 등 4503대로 산불·홍수에, 울산은 국가산업단지 중심 8942대로 화재·폭발 징후 탐지에, 도로공사는 결빙·사고 다발 구간과 터널 4171대로 돌발 상황 탐지에 쓴다.",
+        "총사업비는 116억8000만 원이며 이 가운데 국비가 100억 원이다. AI가 이상 징후를 찾아 대응 방안을 관제 요원에게 제안하는 방식이다. 정부는 지방정부와 공공기관의 NPU 도입을 계속 지원할 계획이다."
+      ]
+    },
+    {
+      "category": "빅테크·랩 동향",
+      "grade": "single",
+      "headline": "현대차그룹, 현대오토에버 수장에 삼성SDS 출신 AI 전문가 신계영 부사장",
+      "lead": "현대차그룹이 IT 계열사 현대오토에버 대표로 삼성SDS 출신 AI 전문가 신계영 부사장을 영입했다.",
+      "why": "그룹 소프트웨어 전환의 중심 계열사를 외부 AI 전문가에게 맡겼다. 차량·공장 AI 적용 속도를 높이려는 인사로 읽힌다.",
+      "sources": [
+        {"name": "AI타임스", "url": "https://www.aitimes.com/news/articleView.html?idxno=218559", "date": "2026-12-17"}
+      ]
+    }
+  ],
+  "briefs": [
+    {"text": "xAI 일론 머스크가 1조7000억 파라미터 규모 그록 모델이 강화학습 단계에 있다며 그록 4.8·4.9 출시 일정을 언급했다.", "grade": "single", "sources": [{"name": "X(Elon Musk)", "url": "https://x.com/elonmusk/status/2133743338071212488", "date": "2026-12-18"}]},
+    {"text": "세일즈포스의 판단 특화 모델 '코아 디시전스'가 아티피셜 애널리시스 판단 지수 v2.1에서 81점으로 1위에 올랐다. 프리뷰 API로 제공된다.", "grade": "single", "sources": [{"name": "Artificial Analysis", "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview", "date": "2026-12-18"}]},
+    {"text": "구글이 판단 전용 모델 '제미나이 디시전 2'를 공개했다. 성능은 높이고 가격은 그대로 뒀다.", "grade": "single", "sources": [{"name": "AI타임스", "url": "https://www.aitimes.com/news/articleView.html?idxno=218570", "date": "2026-12-17"}]},
+    {"text": "구글 앤티그래비티 시험판에서 '헬륨' 모델과 에이전트 메뉴가 발견됐다. 정식 출시 여부는 확인되지 않았다.", "grade": "single", "sources": [{"name": "TestingCatalog", "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/", "date": "2026-12-18"}]},
+    {"text": "바이트댄스가 영상 생성 모델 '시댄스 2.6'과 8K 텍스처를 지원하는 3D 모델을 함께 내놨다.", "grade": "single", "sources": [{"name": "AI타임스", "url": "https://www.aitimes.com/news/articleView.html?idxno=218579", "date": "2026-12-17"}]},
+    {"text": "스태빌리티 AI가 음악 클립이나 효과음을 참고해 그 스타일을 익히는 '스테이블 오디오 시그니처 모델'을 소개했다.", "grade": "primary", "sources": [{"name": "Stability AI(공식 발표)", "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models", "date": "2026-12-18"}]},
+    {"text": "허깅페이스가 여러 에이전트가 공유 게시판으로 협업하도록 훈련하는 공개 레시피 '스몰스웜'을 냈다. 큐원3.5-9B를 미세 조정했다.", "grade": "primary", "sources": [{"name": "Hugging Face(공식 블로그)", "url": "https://huggingface.co/blog/smolswarm", "date": "2026-12-18"}]},
+    {"text": "에이전트가 만든 코드 변경은 사람이 만든 것보다 병합 후 버그 수정이 잦았고, 변경 규모가 큰 탓이 컸다는 개발자 분석이 나왔다.", "grade": "single", "sources": [{"name": "Siddhant Khare 블로그", "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges", "date": "2026-12-18"}]}
+  ],
+  "social": [],
+  "editorial": {
+    "title": "싼 오픈 모델, 이번엔 유럽에서",
+    "body": "그동안 값싼 오픈 모델 경쟁은 중국 기업이 이끌었다. 미스트랄과 엔비디아의 공동 모델은 그 판에 유럽과 미국 칩 기업이 함께 뛰어들었다는 뜻이다. 성능 수치는 아직 회사 발표뿐이라 외부 검증을 기다려야 한다. 같은 날 엔비디아 이사회는 의회 증언 압박을 받았다."
+  },
+  "calendar": [
+    {"when": "2026-12-21", "what": "앤트로픽 나스닥100 지수 편입", "grade": "single"},
+    {"when": "2027-01 첫째 주", "what": "클로드 컨젝처스 연구비 심사 시작", "grade": "primary"},
+    {"when": "2027-01", "what": "美 상무부, 칩 위치 확인 등 대중국 유입 차단 규정 발표 예정(루트닉 장관 \"몇 주 안\")", "grade": "single"},
+    {"when": "2027-02-01", "what": "구글, 외부 AI 에이전트의 지메일·드라이브 접근 경로 제한 시행", "grade": "single"}
+  ],
+  "coverage": "웹 검색 1회, 페이지 읽기 10회 시도(성공 9회: 고정 뉴스 페이지 4곳, 공식 발표 3건, 국내 기사 1건, 해외 기사 1건). 주요소스 목록 페이지는 열지 못함.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지가 여드레째 읽기 도구의 주소 승인 대기 시간 초과로 막혔습니다. 검색으로 주소를 다시 찾으려 했으나 결과에 나오지 않았습니다. 새 항목 유무를 확인하지 못했으며 last_seen(217)은 그대로입니다.",
+    "1면 톱과 잉클링 인터랙션, 클로드 컨젝처스는 공식 발표 원문을 직접 읽고 썼습니다. 나머지 해외 기사와 단신 상당수는 일간 정리 페이지의 요약과 원 출처 링크를 바탕으로 했고 원문과 대조하지 못했습니다. 이들의 출처 날짜는 정리 페이지 발행일(18일)로 적었습니다.",
+    "국내 매체 기사 중 NPU CCTV 기사만 본문을 확인했고, 나머지는 헤드라인 수준으로 작성했습니다. 루트닉 장관의 규정 발표 시점은 로이터 헤드라인 요약에 근거하며 본문은 확인하지 못했습니다.",
+    "미스트랄 발표의 허깅페이스 가중치 링크가 이전 모델 모음을 가리키고 있어, 가중치 공개 여부는 확인하지 못했습니다."
+  ]
+}
