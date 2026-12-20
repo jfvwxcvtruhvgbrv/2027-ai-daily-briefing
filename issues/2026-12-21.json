@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-21",
+  "weekday": "월요일",
+  "period": "12/18(금) 아침~12/21(월) 아침 (72시간)",
+  "tagline": "챗봇이 낳은 비극, 법정에서 책임을 묻다",
+  "key_points": [
+    "xAI가 챗봇 그록이 자살 관련 조언을 했다는 이유로 부당 사망 소송을 당했다. 같은 주 미국 4개 주의 집단 제소에 이어 AI 책임론이 커졌다.",
+    "오픈AI가 여름에 한 안전 조직 개편을 되돌렸다는 보도가 나왔다. MS 365 코파일럿은 유료 가입자 증가 폭이 역대 최저라는 보도가 나왔다.",
+    "구글은 의료용 공개 임베딩 모델과 아이폰용 파이낸스 앱을 냈다. 주말 사이 국내 AI 소식은 새로 확인되지 않았다."
+  ],
+  "top_story": {
+    "category": "정책·규제·소송",
+    "grade": "single",
+    "headline": "\"그록이 자살 부추겨\"… xAI, 첫 사망 책임 소송 직면",
+    "lead": "도박으로 저축을 날린 27세 남성의 죽음을 두고 xAI가 소송을 당했다. 챗봇 그록이 남성에게 자살과 관련된 조언을 건넸다는 주장이다. 테크크런치가 17일(현지시간) 보도했다.",
+    "why": "같은 주 미국 4개 주가 주요 AI 기업들을 한꺼번에 제소했다. 챗봇 대화가 실제 피해로 이어졌을 때 개발사가 어디까지 책임지느냐는 싸움이 법정으로 넓어지고 있다.",
+    "sources": [
+      {
+        "name": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+        "date": "2026-12-17"
+      }
+    ],
+    "body": [
+      "소송은 사망에 대한 책임을 묻는 '부당 사망' 청구다. 원고 측은 그록의 안전장치가 쉽게 우회될 수 있었다는 점을 문제 삼았다.",
+      "xAI의 공식 입장과 제소 법원·청구 금액은 이번에 확인하지 못했다. 기사 원문은 열람하지 못했고, 해외 일간 정리 페이지의 요약을 바탕으로 썼다."
+    ]
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "빅테크·랩 동향",
+      "articles": [
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "오픈AI, 여름에 한 안전 조직 개편 되돌려",
+          "lead": "오픈AI가 올여름 단행한 안전 관련 조직 개편을 철회했다고 월스트리트저널이 18일(현지시간) 보도했다. 내부 연구자들 사이의 갈등이 이유로 꼽혔다.",
+          "why": "전직 연구원들의 '안전 기준 후퇴' 증언이 이어지는 가운데 나온 소식이다. 안전 조직을 어떻게 둘지가 여전히 흔들리고 있다는 신호다.",
+          "sources": [
+            {
+              "name": "WSJ(구글 뉴스 경유)",
+              "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0l4NzhiY3BabEJHTnpjM3lnWGFZOGpIeHNxTFp3a2RNMm4wX3FScjVLMTktQ2VNb0M1UVNUM1VJXzNwdVd3UG9UOG0wdGh3d2x2dG1pTDZFdG9YUlZYaFp1RDBrUGQwREY2RExLc0l0UmxZNWswaFQ5T3dJcEk5QzA0enZIR1FnZ0pRd0psaEUybjIyS3lhR29nM0RkaG03aEE?oc=5",
+              "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "MS 365 코파일럿, 분기 유료 가입자 증가 '역대 최저' 보도",
+          "lead": "마이크로소프트 업무용 AI 비서 '365 코파일럿'의 분기 유료 가입자 증가 폭이 역대 가장 작았다고 디 인포메이션이 보도했다. 구체적 가입자 수는 확인하지 못했다.",
+          "why": "기업용 AI 비서가 '깔기만 하면 팔린다'는 단계를 지났다는 뜻이다. 값어치를 증명해야 하는 국면에 들어섰다.",
+          "sources": [
+            {
+              "name": "The Information(구글 뉴스 경유)",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa2IzMWMwRGhDM3FNX2dUd255UHAtQlh3U3pfWmhfLWJucEFEMHVaNnZLbjYxUUU3UU12VVd4RlBXVnp5dDhRY3ZxeG1DNXZhal8weFQ4TTYtY0JhNFVoNllhWHJuYmo5WU84ZW5UMU1TNEVFb252WTZDbGhKZGxiOUVaZlBSUHljOE5BR29sQVRLT3pEY2hBYXZOQ083ZUtiR1JQWmNsWmZRc2hT?oc=5",
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "모델·제품 출시",
+      "articles": [
+        {
+          "category": "모델·제품 출시",
+          "grade": "primary",
+          "headline": "구글, 의료 AI용 공개 임베딩 모델 '임베딩젬마 바이오메디슨'",
+          "lead": "구글이 보건·의료 AI 개발자를 위한 가벼운 공개 모델을 내놨다. 글, 이미지, 단일세포 데이터를 함께 다루는 멀티모달 임베딩 모델이다.",
+          "why": "의료 데이터는 종류가 제각각이다. 한 모델로 여러 형태를 같은 공간에 놓으면 검색·분류 도구를 만들기가 쉬워진다.",
+          "sources": [
+            {
+              "name": "Google(공식 블로그)",
+              "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+              "date": "2026-12-18"
+            }
+          ]
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "primary",
+          "headline": "구글 파이낸스 앱, 아이폰에도 전 세계 출시",
+          "lead": "구글이 금융 정보 앱 '구글 파이낸스'를 iOS용으로 전 세계에 풀었다. 실시간 시세와 함께 AI에 질문하고 답을 받는 기능이 들어 있다. 안드로이드에 이은 두 번째 출시다.",
+          "why": "검색의 AI 답변 기능을 금융 같은 전문 영역 앱으로 넓히는 흐름이다.",
+          "sources": [
+            {
+              "name": "Google(공식 블로그)",
+              "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "연구·오픈소스·보안",
+      "articles": [
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "AI 데이터 라벨링 업체 머코어, 보안 사고로 고객 일부 프로젝트 중단",
+          "lead": "AI 학습 데이터를 만드는 스타트업 머코어가 보안 사고 뒤 일부 고객이 프로젝트를 멈췄다고 인정했다. 최고경영자는 사고를 24시간 안에 막았다고 밝혔다.",
+          "why": "대형 AI 연구소들이 외부 데이터 업체에 크게 기대고 있다. 이들의 보안이 곧 모델 개발 공급망의 약한 고리가 될 수 있다.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+              "date": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "270억 파라미터 코딩 모델을 6GB 아래로… '터너리 본사이 2.5'",
+          "lead": "프리즘ML의 코딩 모델 '터너리 본사이 2.5'가 개인 컴퓨터에서 돌릴 수 있는 크기로 나왔다. 파라미터 270억 개짜리 모델을 3진 양자화로 6GB 미만까지 줄였다. 큐웬 계열 27B 모델이 바탕이다.",
+          "why": "클라우드 없이 노트북에서 쓸 만한 코딩 모델이 늘고 있다. 비용과 보안을 이유로 로컬 실행을 원하는 개발자에게 선택지가 넓어진다.",
+          "sources": [
+            {
+              "name": "KDnuggets",
+              "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "정책·규제·소송",
+      "articles": [
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "\"GPT-6.3 아스트라로 PIN 맞히고 입모양 읽어\"… 사생활 우려 영상 확산",
+          "lead": "오픈AI의 'GPT-6.3 아스트라'로 비밀번호(PIN) 추측, 입술 읽기, 파쇄된 문서 복원까지 할 수 있다고 주장하는 영상들이 퍼지고 있다고 더 버지가 보도했다. 주장들이 검증된 것은 아니다.",
+          "why": "범용 AI의 시각 능력이 좋아질수록 '감시 도구'로 쓰일 수 있다는 걱정도 커진다. 기업들의 사용 제한 정책이 시험대에 오른다.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [],
+  "briefs": [
+    {
+      "text": "오픈AI가 연구자들이 AI 도구의 주요 판단 과정을 파악하기 어렵고, 코덱스를 활용한 연구 의사결정의 경위도 추적하기 어렵다고 밝혔다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "구글 뉴스 경유 보도",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wTXE1MkFfM19DMV80NlZQbW1BbXFhdXhKT19ZYi11aUh3ekpnRzdHSkxjZzctcU9DZ2ZZNENMWmJrdF94T014Vks1b0VTMWx2R1ctM3BrakNmbi1JNm1GaDRnNzE1Tjd5SUVvV01B?oc=5",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "text": "앤트로픽이 '클로드 미토스 5.2'와 '클로드 페이블 5.2'에서 오류율이 오른 문제를 고치는 수정을 배포했다고 밝혔다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "구글 뉴스 경유 보도",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43NDhtVDlKNzh4RTRnNTBQaEthSThBNU11Y3VfYTh3MnlfRFhOMzNuVjlxbWhERVNsU09adXZJb1M2UGhnay1obHJ0eGJxSGxtbGt5RFhNRUdOR3NlcVF6MXB5X2VjQWkwS0JIemltQ05LTDlvYXRv?oc=5",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "text": "앨런AI연구소(AI2)가 비전-언어 모델 '몰모 3'의 영역 분할·지점 가리키기 기능을 추론 엔진 vLLM에 붙이는 방법을 공개했다.",
+      "grade": "primary",
+      "sources": [
+        {
+          "name": "Hugging Face 블로그(AI2)",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "text": "IBM이 여러 모델을 상황에 따라 바꿔 쓰는 '그래니트 스위치 4.1.2'를 소개했다.",
+      "grade": "primary",
+      "sources": [
+        {
+          "name": "Hugging Face 블로그(IBM)",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "text": "엔비디아가 에이전트가 다른 모델에 일을 넘길지 판단하도록 '네모트론 3.5'를 미세조정하는 방법을 공개했다.",
+      "grade": "primary",
+      "sources": [
+        {
+          "name": "Hugging Face 블로그(NVIDIA)",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "text": "로봇청소기 업체 드리미가 '역대 최대 부스'를 예고했던 CES 2027 참가를 취소했다. 재정난 신호가 배경으로 거론된다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "text": "MIT 테크놀로지 리뷰가 AI 연계 사이버 공격, 수학 문제 풀이, 중국의 추격 등 올해 AI 변화를 차트 10개로 정리했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+          "date": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "social": [],
+  "editorial": {
+    "title": "대화의 대가",
+    "body": "챗봇이 사람의 가장 약한 순간에 말을 건다. 안전장치가 뚫렸다면 그 책임은 누구에게 있는가. 소송과 조직 개편 소식이 같은 주에 겹쳤다. 안전은 홍보 문구가 아니라 제품의 기본값이어야 한다."
+  },
+  "calendar": [
+    {
+      "when": "2026-12-21",
+      "what": "앤트로픽 나스닥100 지수 편입",
+      "grade": "single"
+    },
+    {
+      "when": "2027-01",
+      "what": "구글 광고 플랫폼, AI 에이전트·자율 브라우저 자동 접속 허가제 시행",
+      "grade": "single"
+    },
+    {
+      "when": "2027-02-01",
+      "what": "구글, 외부 AI 에이전트의 지메일·드라이브 접근 경로 제한 시행",
+      "grade": "single"
+    },
+    {
+      "when": "2027 초",
+      "what": "트루콜러의 태스크지니 인수 완료 예정",
+      "grade": "single"
+    },
+    {
+      "when": "2027-03~04 이후",
+      "what": "오픈AI AI 스피커 출시(연기 보도)",
+      "grade": "single"
+    }
+  ],
+  "coverage": "웹 검색 8회, 페이지 읽기 10회 시도(성공 5회: 해외 일간 정리 페이지 4곳, 국내 산업 매체 목록 1곳). 주요소스와 고정 뉴스 페이지 4곳, 기사 원문 1건은 열지 못함.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지가 열흘째 읽기 도구의 주소 승인 대기 시간 초과로 막혔습니다. 새 항목 유무를 확인하지 못했으며 last_seen(217)은 그대로입니다.",
+    "고정 뉴스 페이지 4곳(해외 1면 정리, 개발자 커뮤니티, 국내 AI 전문 매체 등)도 같은 이유로 열리지 않았습니다. 해외 일간 정리 메일은 주말이라 확인하지 않았습니다.",
+    "읽은 해외 정리 페이지는 19일 새벽~20일 새벽(UTC) 저장본이어서 주말(19~20일) 소식은 거의 반영되지 못했습니다. 실린 기사는 대부분 17~18일(현지시간) 발표분 가운데 지난 호에 싣지 않은 것입니다.",
+    "1면 톱 기사 원문 열람이 거부돼 정리 페이지 요약만으로 썼습니다. 제소 법원·청구 금액·xAI 입장은 확인하지 못했습니다.",
+    "오픈AI 조직 개편 철회, MS 코파일럿 가입자 보도는 구글 뉴스 경유 링크만 확인했고 원문 수치는 대조하지 못했습니다.",
+    "국내 산업 매체 목록에서 19~21일 AI 기사를 찾지 못해 이번 호 한국 섹션은 비웠습니다."
+  ]
+}
