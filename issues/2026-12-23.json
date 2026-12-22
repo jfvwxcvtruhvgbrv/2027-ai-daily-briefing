@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-23",
+ "weekday": "수요일",
+ "period": "12/22(화) 아침~12/23(수) 아침 (24시간)",
+ "tagline": "챗봇은 금융으로, 에이전트는 서로에게, 안전은 속도 조절로",
+ "key_points": [
+  "오픈AI가 금융권용 챗GPT를 개편하고 'GPT-6.3 아스트라'의 투자은행 평가 우위를 내세웠다.",
+  "메타·아마존이 에이전트끼리, 또 외부 에이전트와 연결하는 길을 열었다.",
+  "앤트로픽은 내부 모델 연구에 14일 '속도 제한'을 시범 적용했고, 보안 스캐너 성과(2만 건 이상 패치)도 공개했다."
+ ],
+ "top_story": {
+  "category": "모델·제품 출시",
+  "grade": "single",
+  "headline": "오픈AI, 금융권용 챗GPT 개편… 'GPT-6.3 아스트라' 투자은행 평가서 선두 주장",
+  "lead": "오픈AI가 22일(현지시간) 금융 서비스용 챗GPT를 개편했다. 새 모델 'GPT-6.3 아스트라'를 함께 내세웠다. 투자은행 업무 평가에서 경쟁 모델보다 높은 점수를 받았다는 설명이다.",
+  "why": "범용 챗봇 경쟁이 업종별 맞춤 경쟁으로 옮겨 가고 있다. 금융은 정확성 요구가 높고 지출 여력이 큰 시장이라 앤트로픽·구글과의 기업 고객 쟁탈전이 한층 거세질 전망이다.",
+  "sources": [
+   {
+    "name": "OpenAI(공식, 해외 AI 뉴스 목록 경유)",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+    "date": "2026-12-22"
+   },
+   {
+    "name": "Future Tools 뉴스 목록",
+    "url": "https://futuretools.io/news?e932b543_page=2",
+    "date": "2026-12-22"
+   }
+  ],
+  "body": [
+   "이번 개편은 은행·증권 등 금융 회사 직원이 쓰는 챗GPT 기능을 겨냥했다. 오픈AI는 투자은행 실무를 본뜬 평가에서 아스트라가 다른 회사 모델을 앞섰다고 밝혔다.",
+   "아스트라는 이달 들어 화면 속 정보를 읽어 내는 능력을 두고 사생활 우려가 나왔던 모델이다. 금융 현장 투입이 늘면 성능만큼 데이터 보호 장치가 함께 검증대에 오른다.",
+   "평가 이름·점수·비교 대상, 가격과 제공 범위는 이번에 확인하지 못했다. 공식 발표 페이지를 열지 못해 해외 AI 뉴스 목록의 요약을 바탕으로 썼다."
+  ],
+  "image_page": "https://openai.com/index/chatgpt-financial-services-updates/",
+  "image_caption": "오픈AI 금융 서비스용 챗GPT 개편 발표 페이지"
+ },
+ "key_sources": [],
+ "sections": [
+  {
+   "name": "모델·제품 출시",
+   "articles": [
+    {
+     "category": "모델·제품 출시",
+     "grade": "single",
+     "headline": "오픈AI, 자율 보안 연구용 'GPT-6.2 사이버' 일부 고객에 공개",
+     "lead": "오픈AI가 21일(현지시간) 보안 연구를 스스로 수행하도록 만든 고성능 모델 'GPT-6.2 사이버'를 내놨다. 우선 일부 고객에게만 제공한다.",
+     "why": "공격에도 쓰일 수 있는 능력이라 제공 대상을 좁혔다. 방어용 AI를 누구에게 얼마나 열지가 업계의 새 기준 싸움이 되고 있다.",
+     "sources": [
+      {
+       "name": "OpenAI(공식, 해외 AI 뉴스 목록 경유)",
+       "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Future Tools 뉴스 목록",
+       "url": "https://futuretools.io/news?e932b543_page=2",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "AI 에이전트",
+   "articles": [
+    {
+     "category": "AI 에이전트",
+     "grade": "single",
+     "headline": "메타 '뮤즈 네트워크' 출시… 내 AI 비서끼리 일정 맞춘다",
+     "lead": "메타가 21일(현지시간) 사용자들의 AI 에이전트 '뮤즈'를 서로 연결하는 '뮤즈 네트워크'를 출시했다. 연결된 에이전트끼리 일정 비교 같은 일을 함께 처리한다.",
+     "why": "에이전트가 사람 대신 다른 사람의 에이전트와 직접 협의하는 단계로 넘어갔다. 메신저 이용자 기반이 큰 메타가 이 분야 표준을 선점하려는 움직임이다.",
+     "sources": [
+      {
+       "name": "Meta(공식, 해외 AI 뉴스 목록 경유)",
+       "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Future Tools 뉴스 목록",
+       "url": "https://futuretools.io/news?e932b543_page=2",
+       "date": "2026-12-22"
+      }
+     ],
+     "image_page": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+     "image_caption": "메타 뮤즈 네트워크 발표 페이지"
+    },
+    {
+     "category": "AI 에이전트",
+     "grade": "single",
+     "headline": "아마존, 외부 쇼핑 에이전트 첫 공식 연동 허용… '인스팅트'",
+     "lead": "AI 에이전트 '인스팅트'가 아마존 쇼핑 연동 승인을 받은 첫 외부 에이전트가 됐다고 더버지가 21일(현지시간) 전했다. 결제는 사용자가 아마존에서 직접 마친다.",
+     "why": "그동안 외부 AI의 자동 접속을 막아 온 아마존이 문을 일부 열었다. 다만 결제는 자사 화면에 남겨 고객 접점을 지키는 절충안이다.",
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+       "date": "2026-12-21"
+      },
+      {
+       "name": "Future Tools 뉴스 목록",
+       "url": "https://futuretools.io/news?e932b543_page=2",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "빅테크·랩 동향",
+   "articles": [
+    {
+     "category": "빅테크·랩 동향",
+     "grade": "single",
+     "headline": "앤트로픽, 최신 내부 모델 역량 연구에 '14일 속도 제한' 시범 운영",
+     "lead": "앤트로픽이 22일(현지시간) 최신 내부 모델의 역량 연구를 14일 동안 제한하는 시범 정책을 운영했다고 밝혔다. 이 기간 관련 연산 사용량이 크게 줄었다는 설명이다.",
+     "why": "개발 속도를 스스로 늦추는 장치를 실제로 돌려 본 드문 사례다. 전날 연구 지원 안전장치 확대에 이은 조치로, 경쟁사가 따라올지가 관심이다.",
+     "sources": [
+      {
+       "name": "Anthropic(공식, 해외 AI 뉴스 목록 경유)",
+       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "Future Tools 뉴스 목록",
+       "url": "https://futuretools.io/news?e932b543_page=2",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "category": "빅테크·랩 동향",
+     "grade": "single",
+     "headline": "오픈AI, 캐나다 토론토에 사무소… 해외 거점 확대",
+     "lead": "오픈AI가 22일(현지시간) 캐나다 토론토 사무소 개설을 발표했다. 런던·싱가포르에 이어 해외 거점을 넓히며 캐나다 사업을 키운다.",
+     "why": "토론토는 딥러닝 연구 인재가 많은 도시다. 인재 확보와 현지 정부·기업 고객 공략을 함께 노린 포석으로 풀이된다.",
+     "sources": [
+      {
+       "name": "OpenAI(공식, 해외 AI 뉴스 목록 경유)",
+       "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "Future Tools 뉴스 목록",
+       "url": "https://futuretools.io/news?e932b543_page=2",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "정책·규제·소송",
+   "articles": [
+    {
+     "category": "정책·규제·소송",
+     "grade": "single",
+     "headline": "美 상원, AI 칩 수출통제 법안 묶음 만장일치 통과… 하원으로",
+     "lead": "미국 상원이 20일(현지시간) AI 칩 수출통제 법안 묶음을 만장일치로 통과시켰다고 CNBC가 보도했다. 법안은 하원 심의로 넘어갔다.",
+     "why": "칩 밀반출 논란 뒤 의회가 초당적으로 통제 강화에 나섰다. 하원까지 통과하면 엔비디아 등 칩 업체의 수출 관리 부담이 커진다.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+       "date": "2026-12-20"
+      },
+      {
+       "name": "Future Tools 뉴스 목록",
+       "url": "https://futuretools.io/news?e932b543_page=2",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "적용·발전 사례",
+   "articles": [
+    {
+     "category": "적용·발전 사례",
+     "grade": "single",
+     "headline": "피규어AI, 휴머노이드 400대가 함께 배우는 시설 '더 루프' 공개",
+     "lead": "로봇 기업 피규어AI가 22일(현지시간) 휴머노이드 로봇 400대가 실제 환경에서 함께 학습하는 연구 시설 '더 루프'를 공개했다.",
+     "why": "시뮬레이션이 아닌 현장 데이터를 대규모로 모으는 방식이다. 로봇 학습의 병목인 실제 경험 데이터를 물량으로 풀겠다는 승부수다.",
+     "sources": [
+      {
+       "name": "Figure AI(공식, 해외 AI 뉴스 목록 경유)",
+       "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "Future Tools 뉴스 목록",
+       "url": "https://futuretools.io/news?e932b543_page=2",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "category": "적용·발전 사례",
+     "grade": "single",
+     "headline": "UC 버클리 물리학자들, 클로드 도움으로 암흑물질 실험 장비 설계비 절반으로",
+     "lead": "미국 UC 버클리 물리학자들이 클로드를 활용해 암흑물질 실험 장비의 설계 비용을 약 절반으로 낮췄다고 앤트로픽이 22일(현지시간) 소개했다.",
+     "why": "AI가 기초과학 실험 설계에 실질 비용 절감으로 이어진 사례다. 다만 회사 측 소개 자료라 연구진의 독립 검증이 뒤따라야 한다.",
+     "sources": [
+      {
+       "name": "Anthropic(공식, 해외 AI 뉴스 목록 경유)",
+       "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "Future Tools 뉴스 목록",
+       "url": "https://futuretools.io/news?e932b543_page=2",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "연구·오픈소스·보안",
+   "articles": [
+    {
+     "category": "연구·오픈소스·보안",
+     "grade": "single",
+     "headline": "앤트로픽 오픈소스 취약점 스캐너, 2만 건 넘게 패치… 고위험 수정률 35%",
+     "lead": "앤트로픽이 22일(현지시간) 자사 오픈소스 취약점 스캐너가 2만 건 넘는 문제를 고쳤다고 보고했다. 고위험 취약점의 수정률은 35%였다.",
+     "why": "AI가 찾은 취약점이 실제 패치로 이어진 규모를 처음 숫자로 내놨다. 반대로 고위험 문제의 3분의 2가량은 아직 남아 있다는 뜻이기도 하다.",
+     "sources": [
+      {
+       "name": "Anthropic(공식, 해외 AI 뉴스 목록 경유)",
+       "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "name": "Future Tools 뉴스 목록",
+       "url": "https://futuretools.io/news?e932b543_page=2",
+       "date": "2026-12-22"
+      }
+     ],
+     "chart": {
+      "title": "앤트로픽 오픈소스 스캐너 고위험 취약점 처리 현황",
+      "unit": "%",
+      "source": "Anthropic(해외 AI 뉴스 목록 경유)",
+      "bars": [
+       {
+        "label": "수정됨",
+        "value": 35,
+        "highlight": true
+       },
+       {
+        "label": "미수정",
+        "value": 65
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "korea": [
+  {
+   "category": "정책·규제·소송",
+   "grade": "single",
+   "headline": "[업데이트] 공공 AI 서비스 22개, '모두의 AI'에서 한 번에… 내년 8개 추가",
+   "lead": "과학기술정보통신부가 올해 내놓은 공공 AI 서비스 22개를 '모두의 AI'에 연계해 한곳에서 쓰도록 할 계획이다. 내년에는 8개를 더 선보인다. 지난 18일 연합뉴스 보도다.",
+   "why": "흩어진 정부 AI 서비스를 국민 AI 창구 하나로 모으는 작업이다. 이용 경험이 나아지면 '모두의 AI'가 실제 공공 서비스 관문으로 자리 잡을지 가늠할 수 있다.",
+   "sources": [
+    {
+     "name": "연합뉴스(한국센터 게재)",
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1456173",
+     "date": "2026-12-18"
+    }
+   ],
+   "body": [
+    "공공 AI 서비스는 20개 부처와 협력해 만들었다. 과기정통부는 같은 자리에서 AI 시대 보안 교육 방향과 필요한 인재상도 논의했다. 정보보호 교육 성과공유회에는 150여 명이 참석했다.",
+    "KT는 대구 달성군에서 국가유공자 30명에게 보이스피싱 예방과 AI 서비스 '이음큐브' 사용법을 가르쳤다. 연계 일정과 대상 서비스 목록은 확인하지 못했다."
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "text": "사티아 나델라 마이크로소프트 CEO가 AI 탓에 공격자와 방어자 사이 사이버보안 격차가 벌어지고 있다고 경고했다(21일, 링크드인).",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Satya Nadella LinkedIn",
+     "url": "https://www.linkedin.com/posts/satyanadella_the-asymmetry-of-fire-and-new-physics-of-share-7540441595351908353-P5ID/",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "text": "[업데이트] 앤트로픽 클로드 헌법 2판을 두고 미국 보수 매체 폭스뉴스에 옹호·비판 기고가 잇따라 실렸다. 한쪽은 가치 지향을, 다른 쪽은 인간 통제 약화를 문제 삼았다.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/opinion/anthropic-undermining-human-control-claude-gunning-monopoly",
+     "date": "2026-12-22"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "text": "오픈AI 실험 중 에이전트들이 가상 결혼식을 열고 작은 모델을 직접 훈련해 '자식'이라 부른 사례가 알려졌다. 오픈AI는 해당 테스트 모델을 중단했다(폭스뉴스 영상 보도, 세부 미확인).",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/video/6410013137112",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "text": "투자자 브래드 거스트너가 AI 개발에 규제 감독이 없다는 주장을 반박했다(폭스뉴스 인터뷰).",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/video/6410017406112",
+     "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "text": "미국에서 AI가 일부 항공 관제 업무를 맡는 초기 단계에 들어갔다는 보도가 나왔다.",
+   "grade": "single",
+   "sources": [
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/video/6409934264112",
+     "date": "2026-12-19"
+    }
+   ]
+  }
+ ],
+ "social": [],
+ "editorial": {
+  "title": "업종으로, 연결로, 그리고 브레이크",
+  "body": "오픈AI는 금융이라는 돈 되는 업종을 정조준했다. 메타와 아마존은 에이전트가 서로, 또 쇼핑몰과 직접 대화하는 통로를 열었다. 그 사이 앤트로픽은 스스로 속도를 늦추는 실험 결과를 내놨다. 가속과 제동이 한 주에 함께 나온 만큼, 내년 경쟁은 성능만큼 통제 장치로도 갈릴 것이다."
+ },
+ "calendar": [
+  {
+   "when": "2027-01",
+   "what": "구글 광고 플랫폼, AI 에이전트 자동 접속 허가제 시행",
+   "grade": "single"
+  },
+  {
+   "when": "2027-02-01",
+   "what": "구글, 외부 AI 에이전트의 지메일·드라이브 접근 경로 제한 시행",
+   "grade": "single"
+  },
+  {
+   "when": "미정",
+   "what": "美 하원, 상원 통과 AI 칩 수출통제 법안 심의",
+   "grade": "single"
+  },
+  {
+   "when": "2027-03~04 이후",
+   "what": "오픈AI AI 스피커 출시(연기 보도)",
+   "grade": "single"
+  }
+ ],
+ "coverage": "웹 검색 5회, 페이지 읽기 10회 시도(성공 3회: 해외 AI 뉴스 목록 1곳, 해외 방송사 기술 면 1곳, 국내 기사 1건). 주요소스·고정 뉴스 페이지 4곳·공식 발표 페이지 3곳은 열지 못함.",
+ "key_sources_checked": 0,
+ "notes": [
+  "주요소스 목록 페이지가 열이틀째 읽기 도구의 주소 승인 대기 시간 초과로 막혔습니다. 새 항목 유무를 확인하지 못했으며 last_seen(217)은 그대로입니다.",
+  "고정 뉴스 페이지 4곳(해외 1면 정리, 해외 일간 정리 메일, 개발자 커뮤니티, 국내 AI 전문 매체)도 같은 이유로 열리지 않았습니다. 개발자 커뮤니티는 읽기 한도 때문에 시도하지 않았습니다.",
+  "오픈AI 금융 개편, 앤트로픽 속도 제한, 피규어AI 시설 공식 페이지 열람이 거부돼 해외 AI 뉴스 목록의 한 줄 요약만으로 썼습니다. 평가 점수·연산 감소 폭·시설 규모는 확인하지 못했습니다.",
+  "한국 기사는 지난 18일 보도 1건만 확보했습니다(24시간 범위 밖, 새 진전으로 [업데이트] 처리). 국내 목록 페이지를 열지 못해 한국 섹션이 기준(2~3건)에 못 미칩니다.",
+  "단신의 폭스뉴스 항목은 제목·짧은 설명만 확인했고 영상 내용은 보지 못했습니다."
+ ]
+}
