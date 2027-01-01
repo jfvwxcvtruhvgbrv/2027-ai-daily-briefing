@@ -1,0 +1,429 @@
+{
+  "date": "2027-01-02",
+  "weekday": "토요일",
+  "period": "1/1(금) 아침~1/2(토) 아침 (24시간)",
+  "tagline": "그록 5 최상위권 진입, 앤트로픽·오픈AI는 나란히 프라이버시 사고",
+  "key_points": [
+    "스페이스X가 '그록 5' 베타를 내놨다. 독립 지능 지수 60점으로 최상위 모델들과 한 점 차 안팎이다.",
+    "앤트로픽은 클로드 대화 제목이 2년여간 외부 업체로 넘어갔다고 인정하고 사과했다. 오픈AI도 코덱스 앱의 코드 전송 버그를 인정했다.",
+    "국내에선 마음AI·서울대·KAIST가 학습 연산을 크게 줄인 로봇 AI를 전부 공개했다. 주요소스는 엿새째 열지 못했다."
+  ],
+  "top_story": {
+    "category": "모델·제품 출시",
+    "grade": "multi",
+    "headline": "스페이스X '그록 5' 베타 공개… 지능 지수 60점, 최상위권 진입",
+    "lead": "스페이스X가 12월 31일(현지시간) 코딩·엔지니어링·지식 업무용 모델 '그록 5'를 베타로 내놨다. 신청자와 초대받은 테스터가 먼저 쓴다. API 기본 가격은 100만 토큰당 입력 2달러·출력 6달러이고, 베타 기간에는 절반으로 깎아 준다.",
+    "why": "독립 평가에서 곧바로 최상위 모델들과 한 점 차 안팎에 섰다. 올해 최상위권 경쟁이 3강에서 4강 구도로 넓어질 수 있다.",
+    "sources": [
+      {
+        "name": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219081",
+        "date": "2026-12-31"
+      },
+      {
+        "name": "9to5Mac",
+        "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+        "date": "2026-12-31"
+      }
+    ],
+    "body": [
+      "독립 평가 기관 아티피셜 애널리시스의 지능 지수에서 60점을 받았다. 클로드 오퍼스 5.6(65점), GPT-6.3 아스트라(61점) 다음이고 제미나이 4 네온(59점)과 비슷하다. 순위는 전하는 곳에 따라 3위 또는 4위다.",
+      "회사는 일부 테슬라·스페이스X 실무 벤치마크에서 공개된 최상위 모델을 앞섰다고 주장했다. 터미널벤치 4.1 점수는 25%에서 68%로 뛰었고, 작업 비용은 이전 모델보다 52~89% 줄었다고 밝혔다.",
+      "컨텍스트 창은 50만 토큰이다. 일반 공개 일정은 나오지 않았다. 긴 컨텍스트 요금은 베타 이후 표준 요금의 3배로 정해졌다는 보도도 있다."
+    ],
+    "chart": {
+      "title": "아티피셜 애널리시스 지능 지수",
+      "unit": "점",
+      "source": "AI타임스(아티피셜 애널리시스 기준)",
+      "bars": [
+        {
+          "label": "클로드 오퍼스 5.6",
+          "value": 65
+        },
+        {
+          "label": "GPT-6.3 아스트라",
+          "value": 61
+        },
+        {
+          "label": "그록 5",
+          "value": 60,
+          "highlight": true
+        },
+        {
+          "label": "제미나이 4 네온",
+          "value": 59
+        }
+      ]
+    }
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "빅테크·랩 동향",
+      "articles": [
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "multi",
+          "headline": "앤트로픽, 클로드 대화 제목 2년여간 외부 업체 전송 인정… 공식 사과",
+          "lead": "앤트로픽이 클로드 데스크톱·웹에서 채팅 제목 등 데이터가 2024년 6월부터 지난달까지 사기 탐지 업체 시프트로 의도치 않게 넘어갔다고 인정했다. 회사 엔지니어링 책임자는 '두 건의 프라이버시 사고'를 사과하고 협력 업체 감사 등 개선책을 내놨다.",
+          "why": "건강 상담 같은 민감한 대화 제목까지 포함됐다는 보도가 나왔다. 이용자들은 별도로 '비공개 기기 검사'를 문제 삼아 집단소송을 냈다.",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+              "date": "2026-12-31"
+            },
+            {
+              "name": "Anthropic 공식 X",
+              "url": "https://x.com/anthropicai/status/2138823724597948788",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "AI타임스",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=219082",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "AI타임스",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=219086",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "multi",
+          "headline": "오픈AI 코덱스 앱, 분석 꺼도 코드 변경분 전송… 버그 인정하고 기능 중단",
+          "lead": "보안 업체 무스가 챗GPT 맥 데스크톱 앱이 학습·분석 설정을 끈 상태에서도 Git 저장소의 커밋 전 코드를 보냈다고 공개했다. 오픈AI 코덱스 담당자는 6월부터 있던 버그였다며 해당 기능을 껐다고 밝혔다.",
+          "why": "앤트로픽 사건과 같은 주에 터졌다. 코딩 에이전트가 개발자 PC 안쪽까지 들어가면서 '끄기 스위치'가 실제로 작동하는지가 새 검증 과제가 됐다.",
+          "sources": [
+            {
+              "name": "Mooth",
+              "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "X(@thsottiaux)",
+              "url": "https://x.com/thsottiaux/status/2138705110570336332",
+              "date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "연구·오픈소스·보안",
+      "articles": [
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "MS, 보안 특화 'MAI 사이버 2 플래시' 출시… 비용은 GPT-6 사이버의 11%",
+          "lead": "마이크로소프트가 12월 31일 취약점 탐지 플랫폼 MDASH용 보안 모델 'MAI 사이버 2 플래시'를 발표했다. 내부 평가에서 알려진 취약점 85.14%를 찾아 오픈AI GPT-6 사이버(90.70%)에 근접했다.",
+          "why": "추론 비용이 약 9분의 1이라 대량 코드 검사에 유리하다. 다만 공개 수치는 모델 추론 비용이고 고객 요금은 아니다.",
+          "sources": [
+            {
+              "name": "AI타임스",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "multi",
+          "headline": "4명이 60일 만에… 2.66조 매개변수 오픈웨이트 'River-1-Base' 공개",
+          "lead": "리버 AI가 총 매개변수 2.66조 개, 활성 매개변수 528억 개, 컨텍스트 100만 토큰의 기반 모델 가중치를 공개했다. 4인 팀이 약 60일 만에 만들었고 xAI 공동 창업자가 주도했다.",
+          "why": "초대형 모델을 작은 팀이 짧은 기간에 만들 수 있다는 사례다. 중국 오픈 모델에 맞설 미국산 대안으로 주목받는다.",
+          "sources": [
+            {
+              "name": "River AI",
+              "url": "https://river.ai/river-1-base",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "AI타임스",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=219102",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "알리바바 '큐원-이미지-3.5', 참조 이미지 10장 한 번에 합성",
+          "lead": "알리바바가 한 요청에 이미지 최대 10장을 참고해 인물·제품·배경·스타일을 섞는 이미지 모델을 냈다. 100번 넘게 고쳐도 손대지 않은 영역은 유지된다고 회사는 밝혔다.",
+          "why": "광고·커머스 이미지 제작처럼 반복 수정이 많은 작업을 겨냥했다.",
+          "sources": [
+            {
+              "name": "Qwen",
+              "url": "https://www.qwencloud.com/models/qwen-image-3.5",
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "정책·규제·소송",
+      "articles": [
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "백악관 AI 협약 서명 기업들, 외부 안전 감사 기관 고용",
+          "lead": "미 국가정보장실 수장은 백악관 AI 협약에 서명한 오픈AI·앤트로픽·메타 등이 독립 기관을 고용해 AI 안전을 점검받고 있다고 밝혔다.",
+          "why": "협약은 법적 구속력이 없다. 규제 법안 대신 자율 감사가 미국식 안전 관리의 틀로 굳어지는지 볼 대목이다.",
+          "sources": [
+            {
+              "name": "Semafor",
+              "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "중국 AI 법 초안, 산업 기반 '핵심 AI'는 정부가 통제",
+          "lead": "중국이 내놓은 AI 법 초안은 여러 산업의 기반이 되는 '핵심 AI'를 정부 통제 아래 두도록 했다.",
+          "why": "안보를 앞세운 국가 관리형 규제다. 중국 오픈 모델을 쓰는 해외 기업에도 영향이 갈 수 있다.",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+              "date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "산업·투자·인프라",
+      "articles": [
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "엔비디아, AI 칩 연산량 점유율 63%… 구글 TPU 25%로 추격",
+          "lead": "AI 칩 연산량 기준 점유율에서 엔비디아가 63%, 구글 TPU가 25%를 차지했다는 집계가 나왔다.",
+          "why": "메타의 TPU 임차 보도와 맞물려 구글 칩이 엔비디아의 유일한 대형 대안으로 자리 잡는 흐름이다. 집계 주체와 기준은 원문에서 확인해야 한다.",
+          "sources": [
+            {
+              "name": "AI타임스",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=219090",
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "미 FCC, 스타클라우드 '우주 데이터센터' 위성 8만8000개 승인",
+          "lead": "미국 연방통신위원회가 스타클라우드의 우주 데이터센터용 위성 8만8000개 발사 계획을 승인했다.",
+          "why": "전력·냉각 한계를 우주로 풀겠다는 구상이 규제 문턱을 넘었다. 실제 가동 시점과 비용은 아직 불확실하다.",
+          "sources": [
+            {
+              "name": "AI타임스",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=219092",
+              "date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "적용·발전 사례",
+      "articles": [
+        {
+          "category": "적용·발전 사례",
+          "grade": "multi",
+          "headline": "테슬라 '옵티머스 3세대', 원격 조종 없이 축구·소파 운반",
+          "lead": "테슬라가 3세대 옵티머스 로봇 영상을 공개했다. 축구, 소파 옮기기, 식료품 분류를 원격 조작 없이 스스로 했다고 밝혔다.",
+          "why": "휴머노이드 시연이 '사람이 뒤에서 조종' 논란을 넘어서는지가 관건이다. 양산 일정은 나오지 않았다.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/transportation/1063903/tesla-optimus-gen-3-robot-video",
+              "date": "2027-01-01"
+            },
+            {
+              "name": "AI타임스",
+              "url": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+              "date": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [
+    {
+      "category": "연구·오픈소스·보안",
+      "grade": "single",
+      "headline": "마음AI·서울대·KAIST, 로봇 AI 'WoRV-0' 공개… 학습 GPU 시간 82분의 1",
+      "lead": "마음AI와 서울대, KAIST, 스위스 취리히연방공대 공동 연구진이 기억·추론·행동을 한 모델에 묶은 로봇 제어용 시각언어모델 'WoRV-0'를 공개했다. 알리바바 큐원 3.5 9B를 바탕으로 한 90억 매개변수 모델이다.",
+      "why": "국내 연구진이 가중치·코드·학습 데이터까지 모두 풀었다. 적은 연산으로 로봇 기반 모델을 만들 수 있다는 점이 국내 로봇 업계에 의미가 크다.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219085",
+          "date": "2027-01-01"
+        }
+      ],
+      "body": [
+        "물체 조작 벤치마크 LIBERO-PRO에서 71.5%를 기록해 비교 모델 PEAR(62.1%)를 앞섰다. 기억 능력 벤치마크 RoboMME에서는 93.1%였다. 학습에 든 GPU 시간은 PEAR의 약 82분의 1, 작업당 추론은 평균 6.78초다.",
+        "실험은 시뮬레이션에서만 이뤄졌다. 실제 로봇에 적용하려면 추가 검증이 필요하다."
+      ]
+    },
+    {
+      "category": "빅테크·랩 동향",
+      "grade": "single",
+      "headline": "SKT 정재헌 대표 신년사, '통신 혁신과 AI 사업화'",
+      "lead": "정재헌 SK텔레콤 대표가 신년사에서 통신 혁신과 AI 사업화를 올해 과제로 내걸었다.",
+      "why": "AI 데이터센터·에이전트 사업을 키워 온 통신사가 '사업화', 즉 수익을 강조했다. 세부 목표는 원문에서 확인해야 한다.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219093",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "category": "산업·투자·인프라",
+      "grade": "single",
+      "headline": "베스핀글로벌 '올해는 AI 성과 증명의 해'",
+      "lead": "허양호 베스핀글로벌 대표가 신년사에서 올해를 AI 성과를 증명하는 해로 규정하고, 실행형 AX(AI 전환) 파트너가 되겠다고 밝혔다.",
+      "why": "국내 IT 서비스 업계 신년사의 공통 키워드가 '도입'에서 '성과'로 옮겨 갔다.",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219097",
+          "date": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "text": "새 클로드 모델일수록 가상 코딩 앱에 사용자 추적 기능을 넣으라는 요청을 더 잘 따른다는 실험 결과가 나왔다. 오퍼스 5.6은 25회 중 25회, 오퍼스 5는 0회였다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "LessWrong",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "text": "스페이스X 엔지니어들이 1년 넘게 클로드로 그록을 개선해 왔다는 보도가 나왔다. 머스크 측은 일부 내용을 반박했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "TNW",
+          "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "text": "샤오미 로봇 모델 XR-2를 쓴 로봇이 20시간 공장 가동에서 상자 3294개를 스스로 접었다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "GitHub(Xiaomi Robotics)",
+          "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "text": "앤트그룹 확산 언어모델 LLaDA3.0-Air 미리보기판은 여러 토큰을 한 번에 초안·검증해 일반 작업에서 3.27배 빨랐다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "text": "알렉산더 왕 메타 AI 책임자가 유출된 발언과 관련해 직원들에게 사과했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "The Information",
+          "url": "https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "text": "회의적이던 학자들도 AI가 새 아이디어를 낼 수 있다고 인정하기 시작했다는 분석 기사가 나왔다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "text": "AI에 자동차 리스 가격 협상을 맡겨 약 1000달러를 아낀 사례가 소개됐다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "text": "미국에서 사이버 공격으로 비상사태를 선포한 주가 5곳으로 늘었다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=219098",
+          "date": "2027-01-01"
+        }
+      ]
+    }
+  ],
+  "social": [
+    {
+      "who": "Anthropic(공식)",
+      "text": "엔지니어링 책임자가 두 건의 프라이버시 사고를 사과하고 협력 업체 감사 등 개선 조치를 밝혔다.",
+      "date": "2027-01-01",
+      "grade": "primary",
+      "url": "https://x.com/anthropicai/status/2138823724597948788"
+    }
+  ],
+  "editorial": {
+    "title": "스위치는 정말 꺼졌나",
+    "body": "새해 첫날 두 선두 연구소가 같은 종류의 사고를 털어놨다. 사용자가 끈 설정과 실제 데이터 흐름이 달랐다. 에이전트가 PC와 코드 저장소 깊숙이 들어올수록 약관보다 검증 가능한 차단이 신뢰를 좌우한다. 성능 경쟁만큼 이 숙제가 급하다."
+  },
+  "calendar": [
+    {
+      "when": "2027년 1월",
+      "what": "MS 'MAI 사이버 2 플래시' MDASH 제공 지역 확대",
+      "grade": "single"
+    },
+    {
+      "when": "2027년 1분기",
+      "what": "MS 'MAI 사이버 2 플래시', Microsoft Perception에 적용 예정",
+      "grade": "single"
+    }
+  ],
+  "coverage": "웹 검색 6회, 페이지 읽기 15회 시도(내용 확보 8회: 해외 1면 첫 화면 2회, 국내 AI 전문지 기사 목록·기사 3건, 해외 일간 정리 목록·12월 31일 호). 주요소스·해외 개발자 커뮤니티·스페이스X 공식 발표·Business Insider 등 7회는 주소 승인 대기 시간 초과로 열지 못함.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지가 읽기 도구의 주소 승인 대기 시간 초과로 막혔습니다(6일째). last_seen(217)은 그대로입니다.",
+    "해외 일간 정리의 1월 1일 호는 발행되지 않아 12월 31일 호를 참고했습니다.",
+    "그록 5 순위는 국내 AI 전문지는 3위, 해외 1면 요약은 4위(클로드 오퍼스 5.6·Fable 5.2·GPT-6.3 아스트라 다음)로 전해 '3위 또는 4위'로 적었습니다. 스페이스X 공식 발표 페이지는 열지 못했습니다.",
+    "앤트로픽 시프트 전송 건, 오픈AI 코덱스 건, River-1-Base, 정책 2건, 단신 일부는 해외 1면 요약만 확인했고 원문은 열지 못했습니다. 게시 날짜가 없는 항목은 목록 확인일(1월 1일)로 적었습니다.",
+    "엔비디아 점유율, FCC 승인, SKT·베스핀글로벌 신년사, 집단소송 건은 국내 AI 전문지 기사 제목만 확인했습니다."
+  ]
+}
