@@ -1,0 +1,389 @@
+{
+  "date": "2027-01-03",
+  "weekday": "일요일",
+  "period": "1/2(토) 아침~1/3(일) 아침 (24시간, 연휴로 12월 말 보도 일부 포함)",
+  "tagline": "뉴욕 AI 안전법 시행, 그록 '증류' 의혹, 유럽 법원은 메타 AI 안경에 제동",
+  "key_points": [
+    "뉴욕주 RAISE법이 1월 1일 시행돼 대형 AI 개발사는 중대 사고를 72시간 안에 신고해야 한다.",
+    "스페이스X가 앤트로픽 모델로 그록을 증류 학습했다는 보도, 구글 제미나이 코드 유출 공개 등 랩 보안·윤리 논란이 이어졌다.",
+    "국내 재계 총수들은 새해 성장 동력으로 AI·로봇을 한목소리로 내세웠고, 다음 주 CES가 첫 무대다."
+  ],
+  "top_story": {
+    "category": "정책·규제·소송",
+    "grade": "single",
+    "headline": "뉴욕주 'RAISE법' 1월 1일 시행… 프런티어 AI 중대 사고 72시간 내 신고",
+    "lead": "뉴욕주의 프런티어 AI 안전 보고법(RAISE법)이 새해 첫날부터 효력을 냈다. 대형 AI 개발사는 중대한 안전 사고를 72시간 안에 주 당국에 알려야 한다. 첫 위반은 최대 100만 달러, 반복 위반은 최대 300만 달러 벌금이다.",
+    "why": "미국 연방 차원의 AI 안전 법이 없는 가운데 주 정부 규칙이 실제로 작동하기 시작했다. 뉴욕에서 서비스하는 대형 랩은 사고 보고 체계를 바로 갖춰야 한다.",
+    "sources": [
+      {
+        "name": "Gothamist",
+        "url": "https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1",
+        "date": "2026-12-31"
+      }
+    ],
+    "body": [
+      "법은 최상위 성능의 'AI 모델을 만드는 대형 개발사'를 대상으로 한다. 안전 관리 체계를 갖추고 공개하며, 심각한 사고가 나면 정해진 기한 안에 보고하는 것이 뼈대다.",
+      "신고 기한 72시간은 사고를 파악한 시점부터 센다. 벌금은 첫 위반 100만 달러, 이후 위반 300만 달러가 상한이다.",
+      "업계는 주마다 규칙이 달라지는 것을 부담으로 꼽아 왔다. 올해는 각국 AI 규제가 문서에서 현장으로 옮겨 가는 해가 될 전망이다."
+    ],
+    "chart": {
+      "title": "뉴욕 RAISE법 위반 벌금 상한",
+      "unit": "만 달러",
+      "source": "Gothamist",
+      "bars": [
+        {
+          "label": "첫 위반",
+          "value": 100,
+          "highlight": true
+        },
+        {
+          "label": "반복 위반",
+          "value": 300
+        }
+      ]
+    }
+  },
+  "key_sources": [],
+  "sections": [
+    {
+      "name": "빅테크·랩 동향",
+      "articles": [
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "[업데이트] 스페이스X, 앤트로픽 모델로 '그록' 증류 학습 보도",
+          "lead": "스페이스X가 1년 넘게 앤트로픽 모델의 출력을 활용해 그록을 학습시켰다는 보도가 나왔다. 증류는 큰 모델의 답을 작은 모델 훈련에 쓰는 방식이다.",
+          "why": "그록 5가 곧바로 최상위권에 든 직후라 성능의 출처를 둘러싼 논쟁이 커질 수 있다. 앤트로픽 이용 약관은 경쟁 모델 개발을 금지한다.",
+          "sources": [
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "category": "빅테크·랩 동향",
+          "grade": "single",
+          "headline": "메타, 뉴스 콘텐츠 라이선스에 연 1억 달러 넘게 지출",
+          "lead": "법원 제출 자료에서 메타가 AI용 뉴스 라이선스에 해마다 1억 달러 이상을 쓰는 것으로 드러났다. 한 언론사와의 실시간 AI 계약은 1120만 달러, 다른 아카이브 계약은 439만 달러였다.",
+          "why": "AI 학습·검색용 뉴스 값이 구체적으로 공개된 드문 사례다. 다른 언론사의 협상 기준선이 될 수 있다.",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI 에이전트",
+      "articles": [
+        {
+          "category": "AI 에이전트",
+          "grade": "single",
+          "headline": "아마존, 메타·오픈AI 쇼핑 에이전트에 장터 개방 검토",
+          "lead": "아마존이 메타와 오픈AI의 AI 쇼핑 에이전트가 자사 장터에서 물건을 찾고 사도록 허용하는 방안을 두 회사와 논의 중이라고 FT가 전했다.",
+          "why": "그동안 외부 에이전트를 막아 온 최대 온라인 장터가 문을 열면 '에이전트 쇼핑'이 본격화한다. 수수료·데이터 조건이 관건이다.",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "category": "AI 에이전트",
+          "grade": "single",
+          "headline": "구글, 1월부터 광고 플랫폼 'DV360' 접속 AI 에이전트에 사전 허가",
+          "lead": "구글이 디스플레이 광고 도구 DV360을 AI 에이전트로 조작하려면 미리 허가를 받도록 할 계획이다.",
+          "why": "광고비를 직접 쓰는 에이전트가 늘자 플랫폼이 통제 장치를 먼저 세웠다. 광고 대행 자동화 업체에 영향이 크다.",
+          "sources": [
+            {
+              "name": "Search Engine Journal",
+              "url": "https://www.searchenginejournal.com/google-to-require-permission-for-ai-agents-in-display-video-360/602807/",
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "모델·제품 출시",
+      "articles": [
+        {
+          "category": "모델·제품 출시",
+          "grade": "single",
+          "headline": "텐센트 'Hy4.1 플래시' 공개… 사무 작업 비용, 딥시크의 8분의 1",
+          "lead": "텐센트가 사무 업무용 저가 오픈웨이트 모델 Hy4.1 플래시를 내놨다. 컨텍스트 창은 최대 100만 토큰이다. 회사는 작업당 비용이 약 5센트로 딥시크(약 40센트)보다 훨씬 싸다고 주장했다.",
+          "why": "중국 빅테크의 가격 경쟁이 '쓸 만한 성능에 최저가' 구간으로 옮겨 가고 있다. 수치는 회사 측 주장이다.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+              "date": "2026-12-31"
+            }
+          ],
+          "chart": {
+            "title": "사무 작업 1건당 비용(회사 주장)",
+            "unit": "센트",
+            "source": "The Decoder",
+            "bars": [
+              {
+                "label": "Hy4.1 플래시",
+                "value": 5,
+                "highlight": true
+              },
+              {
+                "label": "딥시크",
+                "value": 40
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "정책·규제·소송",
+      "articles": [
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "네덜란드 법원, 메타에 'AI 안경' 판매 즉시 중단 명령",
+          "lead": "암스테르담 법원이 메타에 네덜란드에서 AI 스마트 안경 판매와 관련 녹화 데이터 처리를 멈추라고 명령했다. 1월 18일부터 어기면 하루 10만 유로, 최대 1000만 유로의 강제금이 붙는다.",
+          "why": "주변 사람을 찍는 AI 기기에 유럽 법원이 처음으로 판매 금지라는 강한 조치를 냈다. 다른 EU 국가로 번질 수 있다.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+              "date": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "category": "정책·규제·소송",
+          "grade": "single",
+          "headline": "미 정부, AI가 결함 찾아내자 '구형 암호 퇴출 서둘러라'",
+          "lead": "AI가 기존 암호 체계의 약점을 찾아낸 뒤 미국 정부가 기관과 기업에 오래된 암호 방식을 더 빨리 바꾸라고 촉구했다고 WSJ가 보도했다.",
+          "why": "AI가 공격 도구의 속도를 바꾸면서 보안 전환 일정도 앞당겨지고 있다. 세부 지침은 원문 확인이 필요하다.",
+          "sources": [
+            {
+              "name": "Wall Street Journal",
+              "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "연구·오픈소스·보안",
+      "articles": [
+        {
+          "category": "연구·오픈소스·보안",
+          "grade": "single",
+          "headline": "구글 \"해커가 제미나이 모델 2종 코드 훔쳐 갔다\"",
+          "lead": "구글이 해커의 침입으로 제미나이 관련 모델 두 종의 코드가 유출됐다고 공개했다.",
+          "why": "앤트로픽·오픈AI의 데이터 유출 논란에 이어 구글까지 보안 사고를 밝혔다. 연말 랩들의 보안 관리가 줄줄이 시험대에 올랐다.",
+          "sources": [
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "산업·투자·인프라",
+      "articles": [
+        {
+          "category": "산업·투자·인프라",
+          "grade": "single",
+          "headline": "미 연방항공청, AI 항공교통 도구 업체 지분 최대 10% 확보 계약",
+          "lead": "미 연방항공청(FAA)이 AI 항공교통 관리 도구를 만드는 에어스페이스 인텔리전스와 지분 최대 10%를 얻을 수 있는 워런트 계약을 맺었다.",
+          "why": "미국 정부가 전략 기술 기업 지분을 사들이는 흐름이 항공 AI까지 넓어졌다.",
+          "sources": [
+            {
+              "name": "Wall Street Journal",
+              "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+              "date": "2026-12-31"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "korea": [
+    {
+      "category": "빅테크·랩 동향",
+      "grade": "single",
+      "headline": "재계 총수들 새해 화두는 'AI'… 삼성 로봇·SK 'AI 플라이휠'·현대차 아틀라스",
+      "lead": "국내 주요 그룹 총수들이 2027년 성장 동력으로 일제히 AI를 내세웠다. 이재용 삼성전자 회장은 로봇·반도체·AI 데이터센터용 공조를 꼽았다.",
+      "why": "반도체 호황을 AI 서비스·로봇으로 잇는 것이 올해 재계 공통 과제가 됐다. 다음 주 CES에서 구체적인 제품이 나온다.",
+      "sources": [
+        {
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261230/koreas-business-leaders-turn-to-ai-for-new-growth-in-2027",
+          "date": "2026-12-30"
+        }
+      ],
+      "body": [
+        "삼성은 CES에서 휴머노이드 로봇 두 종을 공개할 것으로 보인다. 이 회장은 1월 4일 기흥 반도체 사업장에서 직원 타운홀을 연다. 최태원 SK 회장은 반도체에서 AI 모델·서비스·데이터센터·에너지로 이어지는 'AI 플라이휠'을 강조했다.",
+        "정의선 현대차그룹 회장은 CES 2027에서 로봇·자율주행 사업을 점검한다. 보스턴 다이내믹스 아틀라스의 공장 투입과 로보택시 상용화를 서두르고 있다. 구광모 LG 회장은 신년 영상에서 계열사 협업과 엔비디아·MS 협력을 언급했다."
+      ]
+    },
+    {
+      "category": "정책·규제·소송",
+      "grade": "single",
+      "headline": "정부, 공공기관에 'AI 에이전트 전화 응대' 지침… 끊어도 된다",
+      "lead": "정부가 AI 에이전트가 걸어오는 전화를 공공기관이 어떻게 받을지 정한 지침을 내놨다. 해외 매체는 필요하면 전화를 끊어도 된다는 점을 짚었다.",
+      "why": "사람 대신 에이전트가 민원 전화를 거는 시대에 대비한 첫 행정 기준이다. 세부 조항은 원문 확인이 필요하다.",
+      "sources": [
+        {
+          "name": "The Decoder",
+          "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "category": "연구·오픈소스·보안",
+      "grade": "single",
+      "headline": "술레이만 \"내년 말 인간보다 똑똑한 지능\"… 국내서도 '자기개선 AI' 경고",
+      "lead": "무스타파 술레이만 MS AI 수장이 12월 30일 '2027년 AI 15가지 예측'을 내고 스스로 성능을 높이는 AI의 속도 조절을 주문했다고 경향신문이 전했다. 스스로 돈을 벌어 연산 비용을 내는 자율 에이전트는 당장 금지해야 한다고 했다.",
+      "why": "국내 AI리터러시협회 보고서도 'AI가 AI를 만드는' 재귀적 자기개선을 올해 핵심 변화로 꼽았다. 안전 논의가 한국에서도 정책 의제로 올라올 전망이다.",
+      "sources": [
+        {
+          "name": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612311532001",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261228110316",
+          "date": "2026-12-28"
+        }
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "text": "GPT-6.3 아스트라·제미나이 네온·클로드 사용자들 사이에서 최근 답변 품질이 뚜렷이 떨어졌다는 불만이 나왔다. 일부 근거도 함께 제시됐다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/are-frontier-ai-models-getting-dumber-gpt-6-3-astra-gemini-neon-claude-users-report-sharp-quality-drops-with-some-evidence-to-back-them-up/",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "text": "유고브의 서방 6개국 조사에서 AI에 비관적인 응답이 39~53%로 낙관(17~24%)보다 많았다. AI 기업이 책임 있게 개발할 것이라 믿지 않는 응답은 62~80%.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "text": "악기 업체 펜더가 AI 쇼핑 에이전트용 안내 파일에 자사 상품을 우대하라는 지시를 넣었다가 '프롬프트 주입' 비판을 받고 삭제했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Search Engine Journal",
+          "url": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "text": "영업 특화 모델 ACT-1이 자체 벤치마크에서 범용 최상위 모델과 0.8%포인트 차이까지 따라붙었다고 액티블리 AI가 주장했다. 비용은 약 29분의 1.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Business of GTM",
+          "url": "https://businessofgtm.com/articles/actively-ai-sales-model-salesbench-claim",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "text": "사무직 온라인 대화에서 '일자리 대체' 언급은 47% 줄고, AI 에이전트 실수의 책임을 묻는 논의는 41% 늘었다는 분석이 나왔다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "text": "메타의 알렉산드르 왕이 직원들에게 사과하며 사람을 '대체 가능한 존재'로 보지 않는다고 말했다고 디 인포메이션이 전했다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "Techmeme(The Information 인용)",
+          "url": "https://www.techmeme.com/261231/p18",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "text": "AI 비서 앱 '피클'의 일간 이용자가 11월 중순 약 13만5천 명에서 12월 중순 약 120만 명으로 한 달 새 9배가량 늘었다.",
+      "grade": "single",
+      "sources": [
+        {
+          "name": "지디넷코리아",
+          "url": "https://zdnet.co.kr/view/?no=20261228110316",
+          "date": "2026-12-28"
+        }
+      ]
+    }
+  ],
+  "social": [],
+  "editorial": {
+    "title": "규칙이 먼저 도착한 새해",
+    "body": "새해 첫 뉴스는 신제품이 아니라 규칙이었다. 뉴욕은 사고 신고 의무를, 네덜란드 법원은 AI 안경 판매 금지를, 구글은 에이전트 사전 허가를 꺼냈다. 연말 잇단 유출·증류 논란이 그 배경이다. 올해 경쟁력은 성능만큼 '믿을 수 있는가'에서 갈릴 것이다."
+  },
+  "calendar": [
+    {
+      "when": "2027년 1월 4일",
+      "what": "이재용 삼성전자 회장, 기흥 반도체 사업장 직원 타운홀",
+      "grade": "single"
+    },
+    {
+      "when": "2027년 1월 초",
+      "what": "CES 2027 개막(삼성 휴머노이드 공개 전망, 정의선 회장 참석)",
+      "grade": "single"
+    },
+    {
+      "when": "2027년 1월",
+      "what": "구글 DV360, AI 에이전트 사전 허가제 시작",
+      "grade": "single"
+    },
+    {
+      "when": "2027년 1월 18일",
+      "what": "네덜란드, 메타 AI 안경 판매 중단 명령 위반 시 강제금 부과 시작",
+      "grade": "single"
+    }
+  ],
+  "coverage": "웹 검색 8회(1회 검색 도구 거부), 페이지 읽기 12회 시도(내용 확보 5회: 해외 1면 12월 31일 페이지, 해외 주간 AI 정리, 국내 기사 2건, 해외 영문 국내 기사 1건). 주요소스·해외 1면 첫 화면·해외 일간 정리·개발자 커뮤니티·국내 AI 전문지 목록 등 7회는 주소 승인 대기 시간 초과로 열지 못함.",
+  "key_sources_checked": 0,
+  "notes": [
+    "주요소스 목록 페이지가 읽기 도구의 주소 승인 대기 시간 초과로 막혔습니다(7일째). last_seen(217)은 그대로입니다. 검색으로도 해당 주소가 나오지 않습니다.",
+    "국내 AI 전문지 목록, 해외 1면 첫 화면, 해외 일간 정리(1월 2일 호)도 같은 이유로 열지 못해, 검색 결과에 나온 12월 31일자 해외 1면 페이지와 해외 주간 정리(12월 31일자)를 출발점으로 썼습니다.",
+    "1면 톱과 섹션 기사 대부분은 해외 주간 정리의 요약만 확인했고 원문은 열지 못했습니다. 게시 날짜가 없는 항목은 정리 게시일(12월 31일)로 적었습니다.",
+    "스페이스X 증류 보도와 구글 코드 유출은 공식 발표 원문을 확인하지 못했습니다. 회사 반응은 싣지 않았습니다.",
+    "새해 연휴로 1월 2일 당일 새 발표는 확인하지 못했습니다."
+  ]
+}
